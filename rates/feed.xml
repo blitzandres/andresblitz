@@ -6,8 +6,48 @@
 <atom:link href="https://andresblitz.com/rates/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Tipos de cambio de Venezuela, Argentina, Colombia, México, Perú y Chile, bitcoin, USD/CAD y tasas de política monetaria, con fuente y hora de cada dato.</description>
 <language>es</language>
-<lastBuildDate>Sat, 28 Nov 2026 13:29:50 GMT</lastBuildDate>
+<lastBuildDate>Sat, 28 Nov 2026 21:14:32 GMT</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>Argentina: USDT P2P (ARS): 1.738,5 ARS por USDT</title>
+<link>https://andresblitz.com/dolar-cripto/</link>
+<guid isPermaLink="false">usdt-ar:2026-11-28T21:14:32.000Z:1738.5</guid>
+<pubDate>Sat, 28 Nov 2026 21:14:32 GMT</pubDate>
+<description>Argentina: USDT P2P (ARS): 1.738,5 ARS por USDT · brecha +6.98 % vs. Dólar oficial. Fuente: CriptoYa (mediana P2P). Dato del 2026-11-28T21:14:32Z.</description>
+<source url="https://andresblitz.com/rates/feed.xml">CriptoYa (mediana P2P)</source>
+</item>
+<item>
+<title>Venezuela: USDT P2P (VES): 1.087,75 VES por USDT</title>
+<link>https://andresblitz.com/dolar-cripto/</link>
+<guid isPermaLink="false">usdt-ve:2026-11-28T21:14:21.000Z:1087.75</guid>
+<pubDate>Sat, 28 Nov 2026 21:14:21 GMT</pubDate>
+<description>Venezuela: USDT P2P (VES): 1.087,75 VES por USDT · brecha +22.32 % vs. Tasa BCV. Fuente: CriptoYa (mediana P2P). Dato del 2026-11-28T21:14:21Z.</description>
+<source url="https://andresblitz.com/rates/feed.xml">CriptoYa (mediana P2P)</source>
+</item>
+<item>
+<title>Colombia: USDT P2P (COP): 3.454,625 COP por USDT</title>
+<link>https://andresblitz.com/dolar-cripto/</link>
+<guid isPermaLink="false">usdt-co:2026-11-28T21:14:19.000Z:3454.625</guid>
+<pubDate>Sat, 28 Nov 2026 21:14:19 GMT</pubDate>
+<description>Colombia: USDT P2P (COP): 3.454,625 COP por USDT · brecha -1.25 % vs. TRM. Fuente: CriptoYa (mediana P2P). Dato del 2026-11-28T21:14:19Z.</description>
+<source url="https://andresblitz.com/rates/feed.xml">CriptoYa (mediana P2P)</source>
+</item>
+<item>
+<title>Bitcoin (BTC/USD): 59.300 USD</title>
+<link>https://www.coingecko.com/es/monedas/bitcoin</link>
+<guid isPermaLink="false">bitcoin:2026-11-28T21:14:14.000Z:59300</guid>
+<pubDate>Sat, 28 Nov 2026 21:14:14 GMT</pubDate>
+<description>Bitcoin (BTC/USD): 59.300 USD (-0.83 % en 24 h) · CAD 84617. Fuente: CoinGecko. Dato del 2026-11-28T21:14:14Z.</description>
+<source url="https://andresblitz.com/rates/feed.xml">CoinGecko</source>
+</item>
+<item>
+<title>Argentina: Dólar blue: 1.695 ARS por USD</title>
+<link>https://andresblitz.com/dolar-argentina/</link>
+<guid isPermaLink="false">dolar-argentina-blue:2026-11-28T20:55:00.000Z:1695</guid>
+<pubDate>Sat, 28 Nov 2026 20:55:00 GMT</pubDate>
+<description>Argentina: Dólar blue: 1.695 ARS por USD. Fuente: dolarapi.com. Dato del 2026-11-28T20:55:00Z.</description>
+<source url="https://andresblitz.com/rates/feed.xml">dolarapi.com</source>
+</item>
 <item>
 <title>Venezuela: USDT P2P (VES): 1.096,5 VES por USDT</title>
 <link>https://andresblitz.com/dolar-cripto/</link>
@@ -367,46 +407,6 @@
 <pubDate>Thu, 26 Nov 2026 12:11:04 GMT</pubDate>
 <description>Argentina: USDT P2P (ARS): 1.760,125 ARS por USDT · brecha +7.98 % vs. Dólar oficial. Fuente: CriptoYa (mediana P2P). Dato del 2026-11-26T12:11:04Z.</description>
 <source url="https://andresblitz.com/rates/feed.xml">CriptoYa (mediana P2P)</source>
-</item>
-<item>
-<title>Venezuela: USDT P2P (VES): 1.105,2247 VES por USDT</title>
-<link>https://andresblitz.com/dolar-cripto/</link>
-<guid isPermaLink="false">usdt-ve:2026-11-26T12:11:03.000Z:1105.2247</guid>
-<pubDate>Thu, 26 Nov 2026 12:11:03 GMT</pubDate>
-<description>Venezuela: USDT P2P (VES): 1.105,2247 VES por USDT · brecha +24.29 % vs. Tasa BCV. Fuente: CriptoYa (mediana P2P). Dato del 2026-11-26T12:11:03Z.</description>
-<source url="https://andresblitz.com/rates/feed.xml">CriptoYa (mediana P2P)</source>
-</item>
-<item>
-<title>Bitcoin (BTC/USD): 60.750 USD</title>
-<link>https://www.coingecko.com/es/monedas/bitcoin</link>
-<guid isPermaLink="false">bitcoin:2026-11-26T12:10:11.000Z:60750</guid>
-<pubDate>Thu, 26 Nov 2026 12:10:11 GMT</pubDate>
-<description>Bitcoin (BTC/USD): 60.750 USD (+3.94 % en 24 h) · CAD 86464. Fuente: CoinGecko. Dato del 2026-11-26T12:10:11Z.</description>
-<source url="https://andresblitz.com/rates/feed.xml">CoinGecko</source>
-</item>
-<item>
-<title>Chile: Dólar de cierre de mercado: 1.038,07 CLP por USD</title>
-<link>https://andresblitz.com/dolar-chile/</link>
-<guid isPermaLink="false">dolar-chile:2026-11-26T12:01:13.692Z:1038.07</guid>
-<pubDate>Thu, 26 Nov 2026 12:01:13 GMT</pubDate>
-<description>Chile: Dólar de cierre de mercado: 1.038,07 CLP por USD. Fuente: cl.dolarapi.com. Dato del 2026-11-26T12:01:13.692Z.</description>
-<source url="https://andresblitz.com/rates/feed.xml">cl.dolarapi.com</source>
-</item>
-<item>
-<title>Tasa de política: Banco de Inglaterra (Bank Rate): 4,00 %</title>
-<link>https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate</link>
-<guid isPermaLink="false">boe-bank-rate:2026-11-26T12:00:00.000Z:4</guid>
-<pubDate>Thu, 26 Nov 2026 12:00:00 GMT</pubDate>
-<description>Tasa de política: Banco de Inglaterra (Bank Rate): 4,00 %. Fuente: Bank of England Database (IUDBEDR). Dato del 2026-11-26T12:00:00Z.</description>
-<source url="https://andresblitz.com/rates/feed.xml">Bank of England Database (IUDBEDR)</source>
-</item>
-<item>
-<title>Argentina: Dólar blue: 1.710 ARS por USD</title>
-<link>https://andresblitz.com/dolar-argentina/</link>
-<guid isPermaLink="false">dolar-argentina-blue:2026-11-26T11:59:00.000Z:1710</guid>
-<pubDate>Thu, 26 Nov 2026 11:59:00 GMT</pubDate>
-<description>Argentina: Dólar blue: 1.710 ARS por USD. Fuente: dolarapi.com. Dato del 2026-11-26T11:59:00Z.</description>
-<source url="https://andresblitz.com/rates/feed.xml">dolarapi.com</source>
 </item>
 </channel>
 </rss>
