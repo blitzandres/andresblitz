@@ -6,8 +6,48 @@
 <atom:link href="https://andresblitz.com/rates/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Tipos de cambio de Venezuela, Argentina, Colombia, México, Perú y Chile, bitcoin, USD/CAD y tasas de política monetaria, con fuente y hora de cada dato.</description>
 <language>es</language>
-<lastBuildDate>Sun, 29 Nov 2026 10:54:55 GMT</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 19:06:23 GMT</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>Colombia: USDT P2P (COP): 3.456,975 COP por USDT</title>
+<link>https://andresblitz.com/dolar-cripto/</link>
+<guid isPermaLink="false">usdt-co:2026-11-29T19:06:23.000Z:3456.975</guid>
+<pubDate>Sun, 29 Nov 2026 19:06:23 GMT</pubDate>
+<description>Colombia: USDT P2P (COP): 3.456,975 COP por USDT · brecha -1.19 % vs. TRM. Fuente: CriptoYa (mediana P2P). Dato del 2026-11-29T19:06:23Z.</description>
+<source url="https://andresblitz.com/rates/feed.xml">CriptoYa (mediana P2P)</source>
+</item>
+<item>
+<title>Argentina: USDT P2P (ARS): 1.740,3 ARS por USDT</title>
+<link>https://andresblitz.com/dolar-cripto/</link>
+<guid isPermaLink="false">usdt-ar:2026-11-29T19:06:20.000Z:1740.3</guid>
+<pubDate>Sun, 29 Nov 2026 19:06:20 GMT</pubDate>
+<description>Argentina: USDT P2P (ARS): 1.740,3 ARS por USDT · brecha +7.1 % vs. Dólar oficial. Fuente: CriptoYa (mediana P2P). Dato del 2026-11-29T19:06:20Z.</description>
+<source url="https://andresblitz.com/rates/feed.xml">CriptoYa (mediana P2P)</source>
+</item>
+<item>
+<title>Venezuela: USDT P2P (VES): 1.085,6725 VES por USDT</title>
+<link>https://andresblitz.com/dolar-cripto/</link>
+<guid isPermaLink="false">usdt-ve:2026-11-29T19:06:20.000Z:1085.6725</guid>
+<pubDate>Sun, 29 Nov 2026 19:06:20 GMT</pubDate>
+<description>Venezuela: USDT P2P (VES): 1.085,6725 VES por USDT · brecha +22.09 % vs. Tasa BCV. Fuente: CriptoYa (mediana P2P). Dato del 2026-11-29T19:06:20Z.</description>
+<source url="https://andresblitz.com/rates/feed.xml">CriptoYa (mediana P2P)</source>
+</item>
+<item>
+<title>Bitcoin (BTC/USD): 60.640 USD</title>
+<link>https://www.coingecko.com/es/monedas/bitcoin</link>
+<guid isPermaLink="false">bitcoin:2026-11-29T19:05:13.000Z:60640</guid>
+<pubDate>Sun, 29 Nov 2026 19:05:13 GMT</pubDate>
+<description>Bitcoin (BTC/USD): 60.640 USD (+2.01 % en 24 h) · CAD 86389. Fuente: CoinGecko. Dato del 2026-11-29T19:05:13Z.</description>
+<source url="https://andresblitz.com/rates/feed.xml">CoinGecko</source>
+</item>
+<item>
+<title>Argentina: Dólar blue: 1.695 ARS por USD</title>
+<link>https://andresblitz.com/dolar-argentina/</link>
+<guid isPermaLink="false">dolar-argentina-blue:2026-11-29T17:57:00.000Z:1695</guid>
+<pubDate>Sun, 29 Nov 2026 17:57:00 GMT</pubDate>
+<description>Argentina: Dólar blue: 1.695 ARS por USD. Fuente: dolarapi.com. Dato del 2026-11-29T17:57:00Z.</description>
+<source url="https://andresblitz.com/rates/feed.xml">dolarapi.com</source>
+</item>
 <item>
 <title>Venezuela: USDT P2P (VES): 1.087,8825 VES por USDT</title>
 <link>https://andresblitz.com/dolar-cripto/</link>
@@ -366,46 +406,6 @@
 <guid isPermaLink="false">usdt-ve:2026-11-27T04:01:58.000Z:1088.9995</guid>
 <pubDate>Fri, 27 Nov 2026 04:01:58 GMT</pubDate>
 <description>Venezuela: USDT P2P (VES): 1.088,9995 VES por USDT · brecha +22.46 % vs. Tasa BCV. Fuente: CriptoYa (mediana P2P). Dato del 2026-11-27T04:01:58Z.</description>
-<source url="https://andresblitz.com/rates/feed.xml">CriptoYa (mediana P2P)</source>
-</item>
-<item>
-<title>Bitcoin (BTC/USD): 61.360 USD</title>
-<link>https://www.coingecko.com/es/monedas/bitcoin</link>
-<guid isPermaLink="false">bitcoin:2026-11-27T04:01:52.000Z:61360</guid>
-<pubDate>Fri, 27 Nov 2026 04:01:52 GMT</pubDate>
-<description>Bitcoin (BTC/USD): 61.360 USD (+1 % en 24 h) · CAD 87392. Fuente: CoinGecko. Dato del 2026-11-27T04:01:52Z.</description>
-<source url="https://andresblitz.com/rates/feed.xml">CoinGecko</source>
-</item>
-<item>
-<title>Chile: Dólar observado (Banco Central de Chile): 1.037,91 CLP por USD</title>
-<link>https://andresblitz.com/dolar-chile/</link>
-<guid isPermaLink="false">dolar-chile:2026-11-27T03:00:00.000Z:1037.91</guid>
-<pubDate>Fri, 27 Nov 2026 03:00:00 GMT</pubDate>
-<description>Chile: Dólar observado (Banco Central de Chile): 1.037,91 CLP por USD. Fuente: mindicador.cl (dólar observado, Banco Central de Chile). Dato del 2026-11-27T03:00:00Z.</description>
-<source url="https://andresblitz.com/rates/feed.xml">mindicador.cl (dólar observado, Banco Central de Chile)</source>
-</item>
-<item>
-<title>Perú: Dólar de referencia (mercado internacional): 3,4698 PEN por USD</title>
-<link>https://andresblitz.com/dolar-peru/</link>
-<guid isPermaLink="false">dolar-peru:2026-11-27T00:02:31.000Z:3.469812</guid>
-<pubDate>Fri, 27 Nov 2026 00:02:31 GMT</pubDate>
-<description>Perú: Dólar de referencia (mercado internacional): 3,4698 PEN por USD. Fuente: open.er-api.com (ExchangeRate-API, tasa de mercado de referencia). Dato del 2026-11-27T00:02:31Z.</description>
-<source url="https://andresblitz.com/rates/feed.xml">open.er-api.com (ExchangeRate-API, tasa de mercado de referencia)</source>
-</item>
-<item>
-<title>Venezuela: USDT P2P (VES): 1.096,4 VES por USDT</title>
-<link>https://andresblitz.com/dolar-cripto/</link>
-<guid isPermaLink="false">usdt-ve:2026-11-26T21:51:24.000Z:1096.4</guid>
-<pubDate>Thu, 26 Nov 2026 21:51:24 GMT</pubDate>
-<description>Venezuela: USDT P2P (VES): 1.096,4 VES por USDT · brecha +23.29 % vs. Tasa BCV. Fuente: CriptoYa (mediana P2P). Dato del 2026-11-26T21:51:24Z.</description>
-<source url="https://andresblitz.com/rates/feed.xml">CriptoYa (mediana P2P)</source>
-</item>
-<item>
-<title>Colombia: USDT P2P (COP): 3.518,8125 COP por USDT</title>
-<link>https://andresblitz.com/dolar-cripto/</link>
-<guid isPermaLink="false">usdt-co:2026-11-26T21:51:20.000Z:3518.8125</guid>
-<pubDate>Thu, 26 Nov 2026 21:51:20 GMT</pubDate>
-<description>Colombia: USDT P2P (COP): 3.518,8125 COP por USDT · brecha -3.09 % vs. TRM. Fuente: CriptoYa (mediana P2P). Dato del 2026-11-26T21:51:20Z.</description>
 <source url="https://andresblitz.com/rates/feed.xml">CriptoYa (mediana P2P)</source>
 </item>
 </channel>

@@ -2,7 +2,7 @@
 title: "How Many Days Has Bitcoin Closed Above $50,000? (1,163 Days)"
 description: "Bitcoin has closed above $50,000 on 1,163 of 4,456 days since Sep 17, 2014 (26.1%). First close above: Feb 17, 2021. Most recent: Nov 28, 2026. Yahoo Finance BTC-USD daily closes."
 url: "https://andresblitz.com/bitcoin/above-50k/"
-last_updated: "2026-11-28"
+last_updated: "2026-11-29"
 lang: "en"
 ---
 
