@@ -32,6 +32,7 @@ move something.
 | Email alerts (brain) | `google-sheets/alerts.gs` | Google Apps Script in a Google Sheet: sign-ups, cron, emails, PDFs |
 | AI API worker | `worker/` | Cloudflare Worker `andresblitz-ai-api`. Read-only and used by agents; leave as is |
 | Analytics dashboard | `dashboard/` | Data written daily by `.github/workflows/analytics.yml` |
+| Security | `SECURITY.md`, `scripts/lib/security-meta.mjs`, `.well-known/security.txt` | CSP / referrer meta on every HTML page; Cloudflare header plan (do not apply without approval) |
 
 ## Automation (GitHub Actions)
 
@@ -50,6 +51,13 @@ Data those jobs publish, which other parts read:
 `scripts/build-ai.mjs` writes the public `AGENTS.md`, `llms.txt`, `llms-full.txt`, `full.md`, `agent.json`,
 `api/site.json`, `api/page/*.json`, `sitemap-ai.json`, `sitemap-md.xml` and `ai/index.html`.
 To change them, change the script or the page it reads from. Never hand-edit those outputs.
+
+
+## Security
+
+See [SECURITY.md](../SECURITY.md) for the audit, the Content-Security-Policy (including why `'unsafe-inline'` is required), and the Cloudflare header / TLS / CAA / DNSSEC list that still needs approval. Do not change DNS, nameservers, or Cloudflare settings without that approval.
+
+New HTML pages must include the two tags from `scripts/lib/security-meta.mjs` immediately after the charset meta. If you add a new third-party script, font, frame or API, update that module and SECURITY.md or the page will break.
 
 ## Email alerts
 
