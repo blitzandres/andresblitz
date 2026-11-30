@@ -2,7 +2,7 @@
 title: "Blitzy's World — Odyssey: 3D Space Game (v1.0) | Andrés Blitz"
 description: "Blitzy's World v1.0 — fly an orb of light through 8 sectors built on real space phenomena: gravity assists, planetary rings, comets, binary stars, a pulsar, wormholes and a black hole. WebGL, procedural shaders, synthesised sound."
 url: "https://andresblitz.com/projects/blitzys-world/play/3d/"
-last_updated: "2026-11-14"
+last_updated: "2026-11-29"
 lang: "en-CA"
 ---
 

@@ -53,7 +53,7 @@ export const site = {
       "kind": "page",
       "lang": "en",
       "summary": "El 70 farm, Agropecuaria Blimar: a family cattle ranch and silvopasture in Zulia, Venezuela. Land for sale or lease; open to solar and oil and gas. KM 70, Villa del Rosario 4033.",
-      "last_updated": "2026-11-25",
+      "last_updated": "2026-11-29",
       "topics": [
         "El 70",
         "El 70 farm",
@@ -84,7 +84,7 @@ export const site = {
       "kind": "page",
       "lang": "es-VE",
       "summary": "Agropecuaria Blimar · El 70 farm: finca familiar de ganadería y silvopastoreo en KM 70 Carretera, Villa del Rosario 4033, Zulia. Abiertos a ofertas serias de compra o arrendamiento.",
-      "last_updated": "2026-11-25",
+      "last_updated": "2026-11-29",
       "topics": [
         "El 70",
         "El 70 farm",
@@ -134,7 +134,7 @@ export const site = {
       "kind": "page",
       "lang": "en-CA",
       "summary": "Email alerts and downloads from andresblitz.com: Bitcoin bracket alerts, the daily Tasa BCV, crypto dollar gap alerts, weekly LatAm rates, PDF guides and more.",
-      "last_updated": "2026-11-09",
+      "last_updated": "2026-11-29",
       "topics": [
         "email alerts",
         "PDF downloads",
@@ -150,7 +150,7 @@ export const site = {
       "json": "https://andresblitz.com/api/page/bitcoin-above-100k.json",
       "kind": "page",
       "lang": "en",
-      "summary": "Bitcoin has closed above $100,000 on 217 of 4,456 days since Sep 17, 2014 (4.9%). First close above: Dec 8, 2024. Most recent: Nov 12, 2025. Yahoo Finance BTC-USD daily closes.",
+      "summary": "Bitcoin has closed above $100,000 on 217 of 4,457 days since Sep 17, 2014 (4.9%). First close above: Dec 8, 2024. Most recent: Nov 12, 2025. Yahoo Finance BTC-USD daily closes.",
       "last_updated": "2026-11-29",
       "topics": [
         "Bitcoin",
@@ -160,13 +160,13 @@ export const site = {
     },
     {
       "slug": "bitcoin-above-50k",
-      "title": "How Many Days Has Bitcoin Closed Above $50,000? (1,163 Days)",
+      "title": "How Many Days Has Bitcoin Closed Above $50,000? (1,164 Days)",
       "url": "https://andresblitz.com/bitcoin/above-50k/",
       "md": "https://andresblitz.com/bitcoin/above-50k/index.md",
       "json": "https://andresblitz.com/api/page/bitcoin-above-50k.json",
       "kind": "page",
       "lang": "en",
-      "summary": "Bitcoin has closed above $50,000 on 1,163 of 4,456 days since Sep 17, 2014 (26.1%). First close above: Feb 17, 2021. Most recent: Nov 28, 2026. Yahoo Finance BTC-USD daily closes.",
+      "summary": "Bitcoin has closed above $50,000 on 1,164 of 4,457 days since Sep 17, 2014 (26.1%). First close above: Feb 17, 2021. Most recent: Nov 29, 2026. Yahoo Finance BTC-USD daily closes.",
       "last_updated": "2026-11-29",
       "topics": [
         "Bitcoin",
@@ -182,7 +182,7 @@ export const site = {
       "json": "https://andresblitz.com/api/page/bitcoin-above-70k.json",
       "kind": "page",
       "lang": "en",
-      "summary": "Bitcoin has closed above $70,000 on 631 of 4,456 days since Sep 17, 2014 (14.2%). First close above: Mar 11, 2024. Most recent: Nov 12, 2026. Yahoo Finance BTC-USD daily closes.",
+      "summary": "Bitcoin has closed above $70,000 on 631 of 4,457 days since Sep 17, 2014 (14.2%). First close above: Mar 11, 2024. Most recent: Nov 12, 2026. Yahoo Finance BTC-USD daily closes.",
       "last_updated": "2026-11-29",
       "topics": [
         "Bitcoin",
@@ -198,7 +198,7 @@ export const site = {
       "json": "https://andresblitz.com/api/page/bitcoin-above-90k.json",
       "kind": "page",
       "lang": "en",
-      "summary": "Bitcoin has closed above $90,000 on 348 of 4,456 days since Sep 17, 2014 (7.8%). First close above: Nov 13, 2024. Most recent: Jan 19, 2026. Yahoo Finance BTC-USD daily closes.",
+      "summary": "Bitcoin has closed above $90,000 on 348 of 4,457 days since Sep 17, 2014 (7.8%). First close above: Nov 13, 2024. Most recent: Jan 19, 2026. Yahoo Finance BTC-USD daily closes.",
       "last_updated": "2026-11-29",
       "topics": [
         "Bitcoin",
@@ -214,7 +214,7 @@ export const site = {
       "json": "https://andresblitz.com/api/page/bitcoin-by-year.json",
       "kind": "page",
       "lang": "en",
-      "summary": "How many days Bitcoin closed in each $10,000 USD bracket, year by year from Sep 17, 2014 to Nov 28, 2026, with each year’s low, high and most common range. Yahoo Finance BTC-USD daily closes.",
+      "summary": "How many days Bitcoin closed in each $10,000 USD bracket, year by year from Sep 17, 2014 to Nov 29, 2026, with each year’s low, high and most common range. Yahoo Finance BTC-USD daily closes.",
       "last_updated": "2026-11-29",
       "topics": [
         "Bitcoin",
@@ -230,7 +230,7 @@ export const site = {
       "json": "https://andresblitz.com/api/page/bitcoin-es.json",
       "kind": "page",
       "lang": "es",
-      "summary": "Cuántos días cerró el bitcoin en cada rango de US$10.000 desde el 17 de septiembre de 2014: 4.456 cierres diarios de Yahoo Finance (BTC-USD). Tabla, último cierre y fuentes.",
+      "summary": "Cuántos días cerró el bitcoin en cada rango de US$10.000 desde el 17 de septiembre de 2014: 4.457 cierres diarios de Yahoo Finance (BTC-USD). Tabla, último cierre y fuentes.",
       "last_updated": "2026-11-29",
       "topics": [
         "bitcoin",
@@ -247,7 +247,7 @@ export const site = {
       "json": "https://andresblitz.com/api/page/bitcoin-highest-close.json",
       "kind": "page",
       "lang": "en",
-      "summary": "Bitcoin’s highest daily close is $124,752.53 on Oct 6, 2025 (Yahoo Finance BTC-USD). As of Nov 28, 2026: 418 days since, latest close $59,321.42, 52.4% below it.",
+      "summary": "Bitcoin’s highest daily close is $124,752.53 on Oct 6, 2025 (Yahoo Finance BTC-USD). As of Nov 29, 2026: 419 days since, latest close $59,959.48, 51.9% below it.",
       "last_updated": "2026-11-29",
       "topics": [
         "Bitcoin",
@@ -359,7 +359,7 @@ export const site = {
       "kind": "page",
       "lang": "es-CO",
       "summary": "TRM de hoy en Colombia: tasa representativa del mercado certificada por la Superintendencia Financiera, precio del dólar en casas de cambio y conversor de pesos colombianos a dólares.",
-      "last_updated": "2026-11-27",
+      "last_updated": "2026-11-29",
       "topics": [
         "TRM",
         "dólar hoy",
@@ -396,7 +396,7 @@ export const site = {
       "kind": "page",
       "lang": "es-MX",
       "summary": "Tipo de cambio FIX del Banco de México para hoy, precio de compra y venta del dólar en el mercado y conversor de pesos mexicanos a dólares.",
-      "last_updated": "2026-11-28",
+      "last_updated": "2026-11-29",
       "topics": [
         "FIX",
         "Banxico",
@@ -452,7 +452,7 @@ export const site = {
       "kind": "page",
       "lang": "es",
       "summary": "Qué es la brecha entre el dólar cripto (USDT P2P) y el dólar oficial, cómo se calcula, qué la mueve y cómo leer los colores y el historial de la página de dólar cripto.",
-      "last_updated": "2026-11-15",
+      "last_updated": "2026-11-29",
       "topics": [
         "guías cripto",
         "Brecha del dólar cripto"
@@ -467,7 +467,7 @@ export const site = {
       "kind": "page",
       "lang": "es",
       "summary": "Qué es el mercado P2P de criptomonedas, cómo funciona una operación con custodia (escrow), qué son los anuncios, límites y métodos de pago, y qué cuidar. Explicado de forma neutral.",
-      "last_updated": "2026-11-15",
+      "last_updated": "2026-11-29",
       "topics": [
         "guías cripto",
         "Cómo funciona el P2P"
@@ -482,7 +482,7 @@ export const site = {
       "kind": "page",
       "lang": "es",
       "summary": "Las estafas más comunes con criptomonedas y P2P: comprobantes falsos, falsos soportes, promesas de ganancias, phishing, triangulación y más. Señales de alerta y cómo protegerte.",
-      "last_updated": "2026-11-15",
+      "last_updated": "2026-11-29",
       "topics": [
         "guías cripto",
         "Estafas cripto comunes"
@@ -497,7 +497,7 @@ export const site = {
       "kind": "page",
       "lang": "es",
       "summary": "Guías básicas en español sobre USDT y stablecoins, cómo funciona el P2P, redes y comisiones (TRC20, ERC20, BEP20, Lightning), estafas comunes y cómo leer la brecha del dólar cripto.",
-      "last_updated": "2026-11-15",
+      "last_updated": "2026-11-29",
       "topics": [
         "guías cripto",
         "USDT",
@@ -518,7 +518,7 @@ export const site = {
       "kind": "page",
       "lang": "es",
       "summary": "Qué es USDT (Tether), qué es una stablecoin, cómo intenta valer un dólar, qué riesgos tiene y en qué se diferencia de un dólar en el banco. Guía en español para principiantes.",
-      "last_updated": "2026-11-15",
+      "last_updated": "2026-11-29",
       "topics": [
         "guías cripto",
         "Qué es USDT"
@@ -533,7 +533,7 @@ export const site = {
       "kind": "page",
       "lang": "es",
       "summary": "Qué es una red (TRC20, ERC20, BEP20, Solana, Lightning, Bitcoin), por qué las comisiones cambian según la red y cómo evitar enviar por la red equivocada. Guía para principiantes.",
-      "last_updated": "2026-11-15",
+      "last_updated": "2026-11-29",
       "topics": [
         "guías cripto",
         "Redes y comisiones"
@@ -548,7 +548,7 @@ export const site = {
       "kind": "home",
       "lang": "en-CA",
       "summary": "Andrés Blitz is a full-time trader and investor in British Columbia, Canada — markets, portfolio construction, and capital allocation. Sharp instincts from years in high-stakes sales and operations.",
-      "last_updated": "2026-11-25"
+      "last_updated": "2026-11-29"
     },
     {
       "slug": "projects-blitz-analytics",
@@ -559,7 +559,7 @@ export const site = {
       "kind": "project",
       "lang": "en-CA",
       "summary": "Blitz Analytics is the small private analytics and chat backend behind andresblitz.com: a Cloudflare Worker with a D1 database and first-party visitor ids. Visitor IPs and basic device info are kept for up to 12 months for security and analytics. Demo uses sample data.",
-      "last_updated": "2026-11-25"
+      "last_updated": "2026-11-29"
     },
     {
       "slug": "projects-blitzys-world",
@@ -570,7 +570,7 @@ export const site = {
       "kind": "project",
       "lang": "en-CA",
       "summary": "Play Blitzy's World: fly a glowing orb through an endless procedural universe, slingshot around planets and collect stardust. Built with HTML5 Canvas; works with keyboard, mouse and touch.",
-      "last_updated": "2026-11-14"
+      "last_updated": "2026-11-29"
     },
     {
       "slug": "projects-blitzys-world-play-3d",
@@ -581,7 +581,7 @@ export const site = {
       "kind": "project-subpage",
       "lang": "en-CA",
       "summary": "Blitzy's World v1.0 — fly an orb of light through 8 sectors built on real space phenomena: gravity assists, planetary rings, comets, binary stars, a pulsar, wormholes and a black hole. WebGL, procedural shaders, synthesised sound.",
-      "last_updated": "2026-11-14"
+      "last_updated": "2026-11-29"
     },
     {
       "slug": "projects-blitzys-world-play",
@@ -592,7 +592,7 @@ export const site = {
       "kind": "project-subpage",
       "lang": "en-CA",
       "summary": "Play Blitzy's World full screen: fly a glowing orb through an endless universe, slingshot around planets and collect stardust. Keyboard, mouse and touch.",
-      "last_updated": "2026-11-14"
+      "last_updated": "2026-11-29"
     },
     {
       "slug": "projects-bluth-scan",
@@ -603,7 +603,7 @@ export const site = {
       "kind": "project",
       "lang": "en-CA",
       "summary": "BluthScan is a real-time Bluetooth Low Energy scanner by Andrés Blitz that renders nearby devices as a living 3D neural graph with bleak, Flask-SocketIO and 3d-force-graph. Demo uses simulated devices.",
-      "last_updated": "2026-11-09"
+      "last_updated": "2026-11-29"
     },
     {
       "slug": "projects-compute-share-pilot",
@@ -614,7 +614,7 @@ export const site = {
       "kind": "project",
       "lang": "en-CA",
       "summary": "Compute Share Pilot is a proof of concept by Andrés Blitz for trusted friends to share spare computer power over the internet: a coordinator, polling workers behind NAT and whole-request routing to local LLMs.",
-      "last_updated": "2026-11-09"
+      "last_updated": "2026-11-29"
     },
     {
       "slug": "projects-currency-rss",
@@ -625,7 +625,7 @@ export const site = {
       "kind": "project",
       "lang": "en-CA",
       "summary": "Currency RSS by Andrés Blitz: a free RSS 2.0 feed of Latin American dollar rates, Bitcoin, USD/CAD and central-bank policy rates, rebuilt every 30 minutes by GitHub Actions with a source and timestamp on every item.",
-      "last_updated": "2026-11-09"
+      "last_updated": "2026-11-29"
     },
     {
       "slug": "projects-elevatron",
@@ -636,7 +636,7 @@ export const site = {
       "kind": "project",
       "lang": "en-CA",
       "summary": "Elevatron is a fully-cited concept study by Andrés Blitz: can a magnetically-pinched, laser-coupled beam act as both conductor and structure for space access? Physics, feasibility and safe benchtop demos.",
-      "last_updated": "2026-11-09"
+      "last_updated": "2026-11-29"
     },
     {
       "slug": "projects-elite-island-movers",
@@ -647,7 +647,7 @@ export const site = {
       "kind": "project",
       "lang": "en-CA",
       "summary": "A simple one-page website Andrés Blitz built for a local moving company in British Columbia: services, clear hourly pricing and local-business structured data. Plain HTML and CSS.",
-      "last_updated": "2026-11-09"
+      "last_updated": "2026-11-29"
     },
     {
       "slug": "projects-home-history",
@@ -658,7 +658,7 @@ export const site = {
       "kind": "project",
       "lang": "en-CA",
       "summary": "Home History is a time-capsule web app by Andrés Blitz: past and present residents add photos and stories to a shared timeline for a home. Next.js, TypeScript and SQLite MVP.",
-      "last_updated": "2026-11-09"
+      "last_updated": "2026-11-29"
     },
     {
       "slug": "projects",
@@ -669,7 +669,7 @@ export const site = {
       "kind": "projects-index",
       "lang": "en-CA",
       "summary": "Every project by Andrés Blitz, each with its own page: a playable space game, a real estate portfolio dashboard, trading indicators, signal and network tools, research and web apps.",
-      "last_updated": "2026-11-15"
+      "last_updated": "2026-11-29"
     },
     {
       "slug": "projects-iptv-player",
@@ -680,7 +680,7 @@ export const site = {
       "kind": "project",
       "lang": "en-CA",
       "summary": "A fast, dark-mode IPTV web player for Latin American and US channels by Andrés Blitz: HLS.js playback, search, favorites, history, custom M3U playlists and automatic dead-channel removal.",
-      "last_updated": "2026-11-09"
+      "last_updated": "2026-11-29"
     },
     {
       "slug": "projects-lie-detector",
@@ -691,7 +691,7 @@ export const site = {
       "kind": "project",
       "lang": "en-CA",
       "summary": "Blitz Engine is an open-source behavioral signal analyzer: 40 live webcam, audio, language and pulse cues fused with Bayesian log-odds and a personal baseline. Not a lie detector — and honest about it.",
-      "last_updated": "2026-11-09"
+      "last_updated": "2026-11-29"
     },
     {
       "slug": "projects-netwatch",
@@ -702,7 +702,7 @@ export const site = {
       "kind": "project",
       "lang": "en-CA",
       "summary": "NetWatch is a local network monitoring dashboard by Andrés Blitz: live bandwidth, connections, devices, intrusion detection and 30-day history, served by a small Python Flask app. Demo uses simulated data.",
-      "last_updated": "2026-11-09"
+      "last_updated": "2026-11-29"
     },
     {
       "slug": "projects-quiniela",
@@ -713,7 +713,7 @@ export const site = {
       "kind": "project",
       "lang": "en-CA",
       "summary": "Quiniela is a World Cup 2026 prediction pool by Andrés Blitz: nickname + PIN sign-in, real-time sync with Firebase, live scores, group consensus odds and automatic standings.",
-      "last_updated": "2026-11-09"
+      "last_updated": "2026-11-29"
     },
     {
       "slug": "projects-realwealth-portfolio",
@@ -724,7 +724,7 @@ export const site = {
       "kind": "project",
       "lang": "en-CA",
       "summary": "RealWealth Portfolio is the real estate portfolio manager Andrés Blitz uses for his own holdings: properties, mortgages, market data, MLS® listings and a Bitcoin sleeve in one Next.js dashboard. The live app is embedded on this page.",
-      "last_updated": "2026-11-09"
+      "last_updated": "2026-11-29"
     },
     {
       "slug": "projects-signet-thesis",
@@ -735,7 +735,7 @@ export const site = {
       "kind": "project",
       "lang": "en-CA",
       "summary": "SIGNET is a research thesis by Andrés Blitz on unifying 42 signal channels — IP, Wi-Fi, Bluetooth, cellular, optical — into one spatial intelligence layer, where patterns appear when signals are paired.",
-      "last_updated": "2026-11-09"
+      "last_updated": "2026-11-29"
     },
     {
       "slug": "projects-sigspace",
@@ -746,7 +746,7 @@ export const site = {
       "kind": "project",
       "lang": "en-CA",
       "summary": "SIGSPACE is a browser game where you are a pixel character inside your own network: IP, DNS, Bluetooth and threat signals orbit you, and a frequency dial switches realms. Canvas + Cloudflare Workers.",
-      "last_updated": "2026-11-09"
+      "last_updated": "2026-11-29"
     },
     {
       "slug": "projects-weinstein-stage-matrix",
@@ -757,7 +757,7 @@ export const site = {
       "kind": "project",
       "lang": "en-CA",
       "summary": "Weinstein Stage Matrix is a Pine Script indicator by Andrés Blitz that classifies charts into Stan Weinstein's four stages on a weekly-first 30-period MA engine. Demo uses synthetic prices.",
-      "last_updated": "2026-11-09"
+      "last_updated": "2026-11-29"
     },
     {
       "slug": "salario-en-dolares",
@@ -786,7 +786,7 @@ export const site = {
       "kind": "page",
       "lang": "en-CA",
       "summary": "Interactive site map of andresblitz.com: projects, exchange-rate pages, crypto calculators and guides, and El 70 — shown as a clickable tree.",
-      "last_updated": "2026-11-15",
+      "last_updated": "2026-11-29",
       "topics": [
         "site map",
         "sitemap",
@@ -802,7 +802,7 @@ export const site = {
       "kind": "page",
       "lang": "es-VE",
       "summary": "Tasa BCV hoy: dólar BCV, euro y paralelo en bolívares, bitcoin en Bs y calculadoras de cambio, préstamos e IVA para Venezuela, Maracaibo y Zulia.",
-      "last_updated": "2026-11-09",
+      "last_updated": "2026-11-29",
       "topics": [
         "Tasa BCV",
         "tipo de cambio",

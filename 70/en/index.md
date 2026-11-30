@@ -2,7 +2,7 @@
 title: "El 70 farm · Agropecuaria Blimar, Zulia, Venezuela"
 description: "El 70 farm, Agropecuaria Blimar: a family cattle ranch and silvopasture in Zulia, Venezuela. Land for sale or lease; open to solar and oil and gas. KM 70, Villa del Rosario 4033."
 url: "https://andresblitz.com/70/en/"
-last_updated: "2026-11-25"
+last_updated: "2026-11-29"
 lang: "en"
 ---
 

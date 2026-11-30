@@ -2,7 +2,7 @@
 title: "Agropecuaria Blimar · El 70 farm, km 70 Perijá, Zulia"
 description: "Agropecuaria Blimar · El 70 farm: finca familiar de ganadería y silvopastoreo en KM 70 Carretera, Villa del Rosario 4033, Zulia. Abiertos a ofertas serias de compra o arrendamiento."
 url: "https://andresblitz.com/70/"
-last_updated: "2026-11-25"
+last_updated: "2026-11-29"
 lang: "es-VE"
 ---
 
