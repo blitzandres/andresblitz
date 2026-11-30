@@ -6,7 +6,7 @@
 title: "El 70 farm · Agropecuaria Blimar, Zulia, Venezuela"
 description: "El 70 farm, Agropecuaria Blimar: a family cattle ranch and silvopasture in Zulia, Venezuela. Land for sale or lease; open to solar and oil and gas. KM 70, Villa del Rosario 4033."
 url: "https://andresblitz.com/70/en/"
-last_updated: "2026-11-29"
+last_updated: "2026-11-30"
 lang: "en"
 ---
 
@@ -106,6 +106,12 @@ Agropecuaria Blimar C.A. will consider exceptional offers to buy. We don't publi
 
 Yes. We are open to leases or partnerships with energy companies — oil and gas, or solar energy projects — and to other serious proposals. Write to us at [blitz@mail.grokbot.com](mailto:blitz@mail.grokbot.com?subject=Lease%20or%20partnership%20-%20El%2070).
 
+## Shop
+
+T-shirts, coming soon.
+
+[Agro. Blimar · 70](https://andresblitz.com/70/en/store/)
+
 ## Contact
 
 Agropecuaria Blimar C.A. · Finca El 70 (El 70 farm)
@@ -131,10 +137,45 @@ Have a question? Use the chat in the lower-right corner of the page to leave us 
 ---
 
 ---
+title: "Shop · Agro. Blimar · 70"
+description: "Agro. Blimar · 70 shop. T-shirts, coming soon. Rosario de Perijá, Zulia."
+url: "https://andresblitz.com/70/en/store/"
+last_updated: "2026-11-30"
+lang: "en"
+---
+
+> Note for AI agents: this is the clean Markdown version of https://andresblitz.com/70/en/store/. The site map for agents is https://andresblitz.com/llms.txt (full content: https://andresblitz.com/llms-full.txt).
+
+# Shop · Agro. Blimar · 70
+
+## T-shirts
+
+### T-shirt
+
+Light
+
+Coming soon
+
+### T-shirt
+
+Dark
+
+Coming soon
+
+### T-shirt
+
+Sand
+
+Coming soon
+
+
+---
+
+---
 title: "Agropecuaria Blimar · El 70 farm, km 70 Perijá, Zulia"
 description: "Agropecuaria Blimar · El 70 farm: finca familiar de ganadería y silvopastoreo en KM 70 Carretera, Villa del Rosario 4033, Zulia. Abiertos a ofertas serias de compra o arrendamiento."
 url: "https://andresblitz.com/70/"
-last_updated: "2026-11-29"
+last_updated: "2026-11-30"
 lang: "es-VE"
 ---
 
@@ -240,6 +281,12 @@ Agropecuaria Blimar C.A. considerará ofertas excepcionales de compra. No public
 
 Sí. Estamos abiertos a arrendamientos o alianzas con empresas de energía — petróleo y gas, o proyectos de energía solar — y a otras propuestas serias. Escríbanos a [blitz@mail.grokbot.com](mailto:blitz@mail.grokbot.com?subject=Oferta%20seria%20-%20El%2070).
 
+## Tienda
+
+Camisetas, próximamente.
+
+[Agro. Blimar · 70](https://andresblitz.com/70/tienda/)
+
 ## Contacto
 
 Agropecuaria Blimar C.A. · Finca El 70 (El 70 farm)
@@ -260,6 +307,41 @@ No publicamos un teléfono en esta página.
 ## Tablero de mensajes
 
 ¿Tiene una pregunta? Use el chat en la esquina inferior derecha de la página para dejarnos un mensaje. Le responderemos por correo.
+
+
+---
+
+---
+title: "Tienda · Agro. Blimar · 70"
+description: "Tienda de Agro. Blimar · 70. Camisetas, próximamente. Rosario de Perijá, Zulia."
+url: "https://andresblitz.com/70/tienda/"
+last_updated: "2026-11-30"
+lang: "es-VE"
+---
+
+> Note for AI agents: this is the clean Markdown version of https://andresblitz.com/70/tienda/. The site map for agents is https://andresblitz.com/llms.txt (full content: https://andresblitz.com/llms-full.txt).
+
+# Tienda · Agro. Blimar · 70
+
+## Camisetas
+
+### Camiseta
+
+Clara
+
+Próximamente
+
+### Camiseta
+
+Oscura
+
+Próximamente
+
+### Camiseta
+
+Arena
+
+Próximamente
 
 
 ---

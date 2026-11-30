@@ -53,7 +53,7 @@ export const site = {
       "kind": "page",
       "lang": "en",
       "summary": "El 70 farm, Agropecuaria Blimar: a family cattle ranch and silvopasture in Zulia, Venezuela. Land for sale or lease; open to solar and oil and gas. KM 70, Villa del Rosario 4033.",
-      "last_updated": "2026-11-29",
+      "last_updated": "2026-11-30",
       "topics": [
         "El 70",
         "El 70 farm",
@@ -76,6 +76,30 @@ export const site = {
       }
     },
     {
+      "slug": "70-en-store",
+      "title": "Shop · Agro. Blimar · 70",
+      "url": "https://andresblitz.com/70/en/store/",
+      "md": "https://andresblitz.com/70/en/store/index.md",
+      "json": "https://andresblitz.com/api/page/70-en-store.json",
+      "kind": "page",
+      "lang": "en",
+      "summary": "Agro. Blimar · 70 shop. T-shirts, coming soon. Rosario de Perijá, Zulia.",
+      "last_updated": "2026-11-30",
+      "topics": [
+        "Agro. Blimar · 70",
+        "shop",
+        "t-shirts",
+        "El 70",
+        "Rosario de Perijá",
+        "Zulia"
+      ],
+      "geo": {
+        "place": "Rosario de Perijá, Zulia, Venezuela",
+        "lat": 10.4165941,
+        "lng": -72.2108835
+      }
+    },
+    {
       "slug": "70",
       "title": "Agropecuaria Blimar · El 70 farm, km 70 Perijá, Zulia",
       "url": "https://andresblitz.com/70/",
@@ -84,7 +108,7 @@ export const site = {
       "kind": "page",
       "lang": "es-VE",
       "summary": "Agropecuaria Blimar · El 70 farm: finca familiar de ganadería y silvopastoreo en KM 70 Carretera, Villa del Rosario 4033, Zulia. Abiertos a ofertas serias de compra o arrendamiento.",
-      "last_updated": "2026-11-29",
+      "last_updated": "2026-11-30",
       "topics": [
         "El 70",
         "El 70 farm",
@@ -102,6 +126,30 @@ export const site = {
       ],
       "geo": {
         "place": "Villa del Rosario, 4033, Zulia, Venezuela",
+        "lat": 10.4165941,
+        "lng": -72.2108835
+      }
+    },
+    {
+      "slug": "70-tienda",
+      "title": "Tienda · Agro. Blimar · 70",
+      "url": "https://andresblitz.com/70/tienda/",
+      "md": "https://andresblitz.com/70/tienda/index.md",
+      "json": "https://andresblitz.com/api/page/70-tienda.json",
+      "kind": "page",
+      "lang": "es-VE",
+      "summary": "Tienda de Agro. Blimar · 70. Camisetas, próximamente. Rosario de Perijá, Zulia.",
+      "last_updated": "2026-11-30",
+      "topics": [
+        "Agro. Blimar · 70",
+        "tienda",
+        "camisetas",
+        "El 70",
+        "Rosario de Perijá",
+        "Zulia"
+      ],
+      "geo": {
+        "place": "Rosario de Perijá, Zulia, Venezuela",
         "lat": 10.4165941,
         "lng": -72.2108835
       }

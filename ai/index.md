@@ -10,7 +10,9 @@ last_updated: "2026-11-30"
 # Markdown pages
 
 - [El 70 farm · Agropecuaria Blimar, Zulia, Venezuela](https://andresblitz.com/70/en/index.md) — El 70 farm, Agropecuaria Blimar: a family cattle ranch and silvopasture in Zulia, Venezuela. Land for sale or lease; open to solar and oil and gas. KM 70, Villa del Rosario 4033.
+- [Shop · Agro. Blimar · 70](https://andresblitz.com/70/en/store/index.md) — Agro. Blimar · 70 shop. T-shirts, coming soon. Rosario de Perijá, Zulia.
 - [Agropecuaria Blimar · El 70 farm, km 70 Perijá, Zulia](https://andresblitz.com/70/index.md) — Agropecuaria Blimar · El 70 farm: finca familiar de ganadería y silvopastoreo en KM 70 Carretera, Villa del Rosario 4033, Zulia. Abiertos a ofertas serias de compra o arrendamiento.
+- [Tienda · Agro. Blimar · 70](https://andresblitz.com/70/tienda/index.md) — Tienda de Agro. Blimar · 70. Camisetas, próximamente. Rosario de Perijá, Zulia.
 - [Ahorro en dólares: qué valdrían hoy tus bolívares o pesos](https://andresblitz.com/ahorro-en-dolares/index.md) — Calculadora histórica: si guardaste bolívares, pesos o soles hace N meses, cuánto valen hoy en dólares (USD/USDT) frente a haberlos cambiado ese día. Datos con fuente y fecha, sin proyecciones.
 - [Alerts & Downloads | Andrés Blitz](https://andresblitz.com/alerts/index.md) — Email alerts and downloads from andresblitz.com: Bitcoin bracket alerts, the daily Tasa BCV, crypto dollar gap alerts, weekly LatAm rates, PDF guides and more.
 - [How Many Days Has Bitcoin Closed Above $100,000? (217 Days)](https://andresblitz.com/bitcoin/above-100k/index.md) — Bitcoin has closed above $100,000 on 217 of 4,457 days since Sep 17, 2014 (4.9%). First close above: Dec 8, 2024. Most recent: Nov 12, 2025. Yahoo Finance BTC-USD daily closes.

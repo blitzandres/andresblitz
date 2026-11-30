@@ -77,6 +77,36 @@
     </image:image>
   </url>
   <url>
+    <loc>https://andresblitz.com/70/tienda/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="es-VE" href="https://andresblitz.com/70/tienda/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://andresblitz.com/70/en/store/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://andresblitz.com/70/tienda/" />
+    <image:image>
+      <image:loc>https://andresblitz.com/70/img/potrero.jpg</image:loc>
+      <image:title>Agro. Blimar · 70 — tienda</image:title>
+      <image:caption>Potrero con samán en El 70, Rosario de Perijá, Zulia</image:caption>
+      <image:geo_location>Rosario de Perijá, Zulia, Venezuela</image:geo_location>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://andresblitz.com/70/en/store/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="es-VE" href="https://andresblitz.com/70/tienda/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://andresblitz.com/70/en/store/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://andresblitz.com/70/tienda/" />
+    <image:image>
+      <image:loc>https://andresblitz.com/70/img/potrero.jpg</image:loc>
+      <image:title>Agro. Blimar · 70 — shop</image:title>
+      <image:caption>Pasture with a saman tree at El 70, Rosario de Perijá, Zulia</image:caption>
+      <image:geo_location>Rosario de Perijá, Zulia, Venezuela</image:geo_location>
+    </image:image>
+  </url>
+  <url>
     <loc>https://andresblitz.com/tasa-bcv/</loc>
     <lastmod>2026-10-18</lastmod>
     <changefreq>daily</changefreq>
