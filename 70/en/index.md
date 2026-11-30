@@ -2,7 +2,7 @@
 title: "El 70 farm · Agropecuaria Blimar, Zulia, Venezuela"
 description: "El 70 farm, Agropecuaria Blimar: a family cattle ranch and silvopasture in Zulia, Venezuela. Land for sale or lease; open to solar and oil and gas. KM 70, Villa del Rosario 4033."
 url: "https://andresblitz.com/70/en/"
-last_updated: "2026-11-29"
+last_updated: "2026-11-30"
 lang: "en"
 ---
 
@@ -101,6 +101,12 @@ Agropecuaria Blimar C.A. will consider exceptional offers to buy. We don't publi
 ### Can it be leased for solar energy or oil and gas?
 
 Yes. We are open to leases or partnerships with energy companies — oil and gas, or solar energy projects — and to other serious proposals. Write to us at [blitz@mail.grokbot.com](mailto:blitz@mail.grokbot.com?subject=Lease%20or%20partnership%20-%20El%2070).
+
+## Shop
+
+T-shirts, coming soon.
+
+[Agro. Blimar · 70](https://andresblitz.com/70/en/store/)
 
 ## Contact
 

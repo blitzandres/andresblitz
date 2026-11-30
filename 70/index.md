@@ -2,7 +2,7 @@
 title: "Agropecuaria Blimar · El 70 farm, km 70 Perijá, Zulia"
 description: "Agropecuaria Blimar · El 70 farm: finca familiar de ganadería y silvopastoreo en KM 70 Carretera, Villa del Rosario 4033, Zulia. Abiertos a ofertas serias de compra o arrendamiento."
 url: "https://andresblitz.com/70/"
-last_updated: "2026-11-29"
+last_updated: "2026-11-30"
 lang: "es-VE"
 ---
 
@@ -107,6 +107,12 @@ Agropecuaria Blimar C.A. considerará ofertas excepcionales de compra. No public
 ### ¿Se puede arrendar para energía solar o petróleo?
 
 Sí. Estamos abiertos a arrendamientos o alianzas con empresas de energía — petróleo y gas, o proyectos de energía solar — y a otras propuestas serias. Escríbanos a [blitz@mail.grokbot.com](mailto:blitz@mail.grokbot.com?subject=Oferta%20seria%20-%20El%2070).
+
+## Tienda
+
+Camisetas, próximamente.
+
+[Agro. Blimar · 70](https://andresblitz.com/70/tienda/)
 
 ## Contacto
 
