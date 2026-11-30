@@ -2,6 +2,7 @@
 // Do not hand-edit the output pages; edit this file. Reference only: no signals, predictions or advice.
 import fs from 'node:fs';
 import { R, ORIGIN, OG, esc, num, usd, k, pct, dl, ds, dlEs, numEs, usdEs, pctEs, daysBetween, above } from './btc-common.mjs';
+import { SECURITY_META_HTML } from './security-meta.mjs';
 
 const BASE = `${ORIGIN}/bitcoin/`;
 const LEVELS = [50000, 70000, 90000, 100000];
@@ -74,6 +75,7 @@ function page({ path, title, desc, h1, crumb, body, faq, out, es = false, alt })
 <html lang="${es ? 'es' : 'en'}">
 <head>
 <meta charset="utf-8">
+${SECURITY_META_HTML}
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">

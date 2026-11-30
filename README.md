@@ -34,6 +34,11 @@ python3 -m http.server 8080
 
 Open `http://127.0.0.1:8080/`. Prefer short-lived previews; production is always GitHub Pages.
 
+
+## Security
+
+See [SECURITY.md](SECURITY.md) for headers, TLS, and the Cloudflare settings that still need approval. Report issues to [blitz@mail.grokbot.com](mailto:blitz@mail.grokbot.com).
+
 ## Projects
 
 See [andresblitz.com/projects](https://andresblitz.com/projects/) for the full list and write-ups.

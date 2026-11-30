@@ -8,6 +8,7 @@ import { parseHTML } from 'linkedom';
 import TurndownService from 'turndown';
 import { gfm } from 'turndown-plugin-gfm';
 import { applyEl70Business } from './lib/el70-business.mjs';
+import { SECURITY_META_HTML } from './lib/security-meta.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const ORIGIN = 'https://andresblitz.com';
@@ -473,7 +474,7 @@ write('ai/index.md', `---\ntitle: "AI entry point — andresblitz.com"\ndescript
 // Visible AI-readable banner is backend-only: strip any leftover footer, do not re-inject.
 const addNav = (html, _md) => html.replace(new RegExp(`${FSTART}[\\s\\S]*?${FEND}\\n?`, 'g'), '');
 const hx = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
-write('ai/index.html', `<!doctype html>\n<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AI entry point | Andrés Blitz</title><meta name="description" content="Index of every clean Markdown page on andresblitz.com for AI agents."><link rel="canonical" href="${ORIGIN}/ai/"><link rel="alternate" type="text/markdown" href="${ORIGIN}/ai/index.md"><style>body{font:16px/1.5 system-ui,sans-serif;max-width:46rem;margin:2rem auto;padding:0 1rem;color:#111}a{color:#0b5}</style></head><body><main><h1>AI entry point</h1><p>Start here: <a href="/AGENTS.md">/AGENTS.md</a>. Clean Markdown for every public page. Site map: <a href="/llms.txt">/llms.txt</a> · <a href="/agent.json">/agent.json</a> · <a href="/full.md">/full.md</a></p><p>Feeds: <a href="/feed.xml" type="application/rss+xml">/feed.xml</a> · <a href="/70/feed.xml" type="application/rss+xml">/70/feed.xml</a> · <a href="/rates/feed.xml" type="application/rss+xml">/rates/feed.xml</a> (rates)</p><ul>\n${aiList.map(({ p, md }) => `<li><a href="${hx(md)}">${hx(new URL(md).pathname)}</a> — ${hx(p.title)}</li>`).join('\n')}\n</ul></main></body></html>\n`);
+write('ai/index.html', `<!doctype html>\n<html lang="en"><head><meta charset="utf-8">${SECURITY_META_HTML}<meta name="viewport" content="width=device-width,initial-scale=1"><title>AI entry point | Andrés Blitz</title><meta name="description" content="Index of every clean Markdown page on andresblitz.com for AI agents."><link rel="canonical" href="${ORIGIN}/ai/"><link rel="alternate" type="text/markdown" href="${ORIGIN}/ai/index.md"><style>body{font:16px/1.5 system-ui,sans-serif;max-width:46rem;margin:2rem auto;padding:0 1rem;color:#111}a{color:#0b5}</style></head><body><main><h1>AI entry point</h1><p>Start here: <a href="/AGENTS.md">/AGENTS.md</a>. Clean Markdown for every public page. Site map: <a href="/llms.txt">/llms.txt</a> · <a href="/agent.json">/agent.json</a> · <a href="/full.md">/full.md</a></p><p>Feeds: <a href="/feed.xml" type="application/rss+xml">/feed.xml</a> · <a href="/70/feed.xml" type="application/rss+xml">/70/feed.xml</a> · <a href="/rates/feed.xml" type="application/rss+xml">/rates/feed.xml</a> (rates)</p><ul>\n${aiList.map(({ p, md }) => `<li><a href="${hx(md)}">${hx(new URL(md).pathname)}</a> — ${hx(p.title)}</li>`).join('\n')}\n</ul></main></body></html>\n`);
 
 // HTML head injection + JSON-LD (no visible AI footer)
 for (const p of pages) {
