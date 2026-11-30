@@ -350,7 +350,7 @@ Próximamente
 title: "Ahorro en dólares: qué valdrían hoy tus bolívares o pesos"
 description: "Calculadora histórica: si guardaste bolívares, pesos o soles hace N meses, cuánto valen hoy en dólares (USD/USDT) frente a haberlos cambiado ese día. Datos con fuente y fecha, sin proyecciones."
 url: "https://andresblitz.com/ahorro-en-dolares/"
-last_updated: "2026-11-29"
+last_updated: "2026-11-30"
 lang: "es"
 ---
 
@@ -439,7 +439,7 @@ Feed de tasas: [RSS](https://andresblitz.com/rates/feed.xml)
 title: "Alerts & Downloads | Andrés Blitz"
 description: "Email alerts and downloads from andresblitz.com: Bitcoin bracket alerts, the daily Tasa BCV, crypto dollar gap alerts, weekly LatAm rates, PDF guides and more."
 url: "https://andresblitz.com/alerts/"
-last_updated: "2026-11-29"
+last_updated: "2026-11-30"
 lang: "en-CA"
 ---
 
@@ -479,7 +479,7 @@ Your email is only used for what you sign up for, and it is never sold or shared
 title: "How Many Days Has Bitcoin Closed Above $100,000? (217 Days)"
 description: "Bitcoin has closed above $100,000 on 217 of 4,457 days since Sep 17, 2014 (4.9%). First close above: Dec 8, 2024. Most recent: Nov 12, 2025. Yahoo Finance BTC-USD daily closes."
 url: "https://andresblitz.com/bitcoin/above-100k/"
-last_updated: "2026-11-29"
+last_updated: "2026-11-30"
 lang: "en"
 ---
 
@@ -549,7 +549,7 @@ Source: [Yahoo Finance BTC-USD](https://finance.yahoo.com/quote/BTC-USD/) daily 
 title: "How Many Days Has Bitcoin Closed Above $50,000? (1,164 Days)"
 description: "Bitcoin has closed above $50,000 on 1,164 of 4,457 days since Sep 17, 2014 (26.1%). First close above: Feb 17, 2021. Most recent: Nov 29, 2026. Yahoo Finance BTC-USD daily closes."
 url: "https://andresblitz.com/bitcoin/above-50k/"
-last_updated: "2026-11-29"
+last_updated: "2026-11-30"
 lang: "en"
 ---
 
@@ -621,7 +621,7 @@ Source: [Yahoo Finance BTC-USD](https://finance.yahoo.com/quote/BTC-USD/) daily 
 title: "How Many Days Has Bitcoin Closed Above $70,000? (631 Days)"
 description: "Bitcoin has closed above $70,000 on 631 of 4,457 days since Sep 17, 2014 (14.2%). First close above: Mar 11, 2024. Most recent: Nov 12, 2026. Yahoo Finance BTC-USD daily closes."
 url: "https://andresblitz.com/bitcoin/above-70k/"
-last_updated: "2026-11-29"
+last_updated: "2026-11-30"
 lang: "en"
 ---
 
@@ -692,7 +692,7 @@ Source: [Yahoo Finance BTC-USD](https://finance.yahoo.com/quote/BTC-USD/) daily 
 title: "How Many Days Has Bitcoin Closed Above $90,000? (348 Days)"
 description: "Bitcoin has closed above $90,000 on 348 of 4,457 days since Sep 17, 2014 (7.8%). First close above: Nov 13, 2024. Most recent: Jan 19, 2026. Yahoo Finance BTC-USD daily closes."
 url: "https://andresblitz.com/bitcoin/above-90k/"
-last_updated: "2026-11-29"
+last_updated: "2026-11-30"
 lang: "en"
 ---
 
@@ -763,7 +763,7 @@ Source: [Yahoo Finance BTC-USD](https://finance.yahoo.com/quote/BTC-USD/) daily 
 title: "Bitcoin Days in Each $10,000 Price Bracket by Year (2014–2026)"
 description: "How many days Bitcoin closed in each $10,000 USD bracket, year by year from Sep 17, 2014 to Nov 29, 2026, with each year’s low, high and most common range. Yahoo Finance BTC-USD daily closes."
 url: "https://andresblitz.com/bitcoin/by-year/"
-last_updated: "2026-11-29"
+last_updated: "2026-11-30"
 lang: "en"
 ---
 
@@ -845,7 +845,7 @@ Source: [Yahoo Finance BTC-USD](https://finance.yahoo.com/quote/BTC-USD/) daily 
 title: "Días del bitcoin en cada precio: historial en dólares desde 2014"
 description: "Cuántos días cerró el bitcoin en cada rango de US$10.000 desde el 17 de septiembre de 2014: 4.457 cierres diarios de Yahoo Finance (BTC-USD). Tabla, último cierre y fuentes."
 url: "https://andresblitz.com/bitcoin/es/"
-last_updated: "2026-11-29"
+last_updated: "2026-11-30"
 lang: "es"
 ---
 
@@ -916,7 +916,7 @@ Fuente: [Yahoo Finance BTC-USD](https://finance.yahoo.com/quote/BTC-USD/) cierre
 title: "Bitcoin’s Highest Close Ever: $124,752.53 on October 6, 2025"
 description: "Bitcoin’s highest daily close is $124,752.53 on Oct 6, 2025 (Yahoo Finance BTC-USD). As of Nov 29, 2026: 419 days since, latest close $59,959.48, 51.9% below it."
 url: "https://andresblitz.com/bitcoin/highest-close/"
-last_updated: "2026-11-29"
+last_updated: "2026-11-30"
 lang: "en"
 ---
 
@@ -1003,7 +1003,7 @@ Source: [Yahoo Finance BTC-USD](https://finance.yahoo.com/quote/BTC-USD/) daily 
 title: "Bitcoin Price History Brackets: Days Spent at Each Price"
 description: "Days Bitcoin spent at each USD price since 2014, in $2k, $3k, $4k, $5k, $10k or $15k brackets. BTC/USD close history. Prices in US dollars, usable from any country."
 url: "https://andresblitz.com/bitcoin/"
-last_updated: "2026-11-29"
+last_updated: "2026-11-30"
 lang: "en"
 ---
 
@@ -1136,7 +1136,7 @@ Source
 title: "Calculadora de comisión cripto: cuánto llega al enviar USDT"
 description: "Calcula cuánto llega al retirar o enviar USDT, USDC o Bitcoin por TRC20, ERC20, BEP20, Solana, Lightning o la red de Bitcoin: comisión en %, valor en bolívares, pesos, soles o dólares y comparación con una remesa."
 url: "https://andresblitz.com/comision-cripto/"
-last_updated: "2026-11-29"
+last_updated: "2026-11-30"
 lang: "es"
 ---
 
@@ -1186,12 +1186,12 @@ Tasa que ofrece (VES por USD)
 
 | Prioridad | sat/vB | Envío típico (~140 vB) |
 | --- | --- | --- |
-| Rápida (~10 min) | 2 | 280 sats ≈ 0,17 USD |
+| Rápida (~10 min) | 1 | 140 sats ≈ 0,08 USD |
 | Media (~30 min) | 1 | 140 sats ≈ 0,08 USD |
 | Normal (~1 h) | 1 | 140 sats ≈ 0,08 USD |
 | Económica | 1 | 140 sats ≈ 0,08 USD |
 
-Fuente: [mempool.space](https://mempool.space/), 30 nov 2026, 1:16 UTC. Solo como referencia: tu plataforma o billetera fija la comisión real, y las plataformas suelen cobrar un monto fijo distinto.
+Fuente: [mempool.space](https://mempool.space/), 30 nov 2026, 23:37 UTC. Solo como referencia: tu plataforma o billetera fija la comisión real, y las plataformas suelen cobrar un monto fijo distinto.
 
 ## Cómo se calcula
 
@@ -1236,7 +1236,7 @@ Feed de tasas: [RSS](https://andresblitz.com/rates/feed.xml)
 title: "Convertidor cripto: BTC, ETH y USDT a bolívares y pesos"
 description: "Convierte Bitcoin, satoshis, Ethereum, USDT y otras criptomonedas a bolívares, pesos argentinos (oficial y blue), colombianos, mexicanos y chilenos, soles, dólares y dólares canadienses, y al revés. Fuente y hora de cada tasa."
 url: "https://andresblitz.com/convertidor-cripto/"
-last_updated: "2026-11-29"
+last_updated: "2026-11-30"
 lang: "es"
 ---
 
@@ -1244,7 +1244,7 @@ lang: "es"
 
 # Convertidor cripto a bolívares, pesos y dólares
 
-Bitcoin, sats, Ethereum, USDT y otras criptomonedas ↔ VES, ARS (oficial y blue), COP, MXN, PEN, CLP, USD y CAD con tasas de referencia. Actualizado 30 nov 2026, 10:29 UTC.
+Bitcoin, sats, Ethereum, USDT y otras criptomonedas ↔ VES, ARS (oficial y blue), COP, MXN, PEN, CLP, USD y CAD con tasas de referencia. Actualizado 30 nov 2026, 23:37 UTC.
 
 Referencial, no es asesoría financiera.
 
@@ -1260,15 +1260,15 @@ Activa JavaScript para usar el convertidor; abajo está la tabla de referencia.
 
 | Moneda | Valor | Tasa usada |
 | --- | --- | --- |
-| Bolívares (tasa BCV) | 52.992.502 VES | Banco Central de Venezuela vía ve.dolarapi.com |
-| Pesos argentinos (oficial) | 96.837.000 ARS | dolarapi.com |
-| Pesos argentinos (blue) | 101.008.440 ARS | dolarapi.com |
-| Pesos colombianos (TRM) | 208.480.228 COP | datos.gov.co (Superintendencia Financiera) |
-| Pesos mexicanos (FIX) | 1.171.567 MXN | mx.dolarapi.com (FIX de Banxico) |
-| Soles peruanos | 206.792,11 PEN | open.er-api.com (ExchangeRate-API, tasa de mercado de referencia) |
-| Pesos chilenos | 61.595.483 CLP | mindicador.cl (dólar observado, Banco Central de Chile) |
-| Dólares estadounidenses | 59.592 USD | — |
-| Dólares canadienses | 84.900,72 CAD | Bank of Canada Valet API (FXUSDCAD) |
+| Bolívares (tasa BCV) | 52.999.616 VES | Banco Central de Venezuela vía ve.dolarapi.com |
+| Pesos argentinos (oficial) | 97.148.000 ARS | dolarapi.com |
+| Pesos argentinos (blue) | 100.128.000 ARS | dolarapi.com |
+| Pesos colombianos (TRM) | 208.347.892 COP | datos.gov.co (Superintendencia Financiera) |
+| Pesos mexicanos (FIX) | 1.175.717 MXN | mx.dolarapi.com (FIX de Banxico) |
+| Soles peruanos | 206.819,87 PEN | open.er-api.com (ExchangeRate-API, tasa de mercado de referencia) |
+| Pesos chilenos | 61.603.752 CLP | mindicador.cl (dólar observado, Banco Central de Chile) |
+| Dólares estadounidenses | 59.600 USD | — |
+| Dólares canadienses | 85.079 CAD | Bank of Canada Valet API (FXUSDCAD) |
 
 Historial del bitcoin: [días en cada precio desde 2014](https://andresblitz.com/bitcoin/es/), con el [gráfico interactivo por rangos de precio](https://andresblitz.com/bitcoin/) (en inglés).
 
@@ -1329,41 +1329,41 @@ Cotizaciones del dólar estadounidense en pesos argentinos (ARS). Valores de ven
 
 ### Dólar oficial
 
-$ 1.625,00
+$ 1.630,00
 
-Compra $ 1.575,00
+Compra $ 1.580,00
 
 ### Dólar blue
 
-$ 1.695,00
+$ 1.680,00
 
-Compra $ 1.675,00
+Compra $ 1.660,00
 
 ### Dólar MEP (bolsa)
 
-$ 1.661,90
+$ 1.668,40
 
-Compra $ 1.647,90
+Compra $ 1.652,30
 
 ### Contado con liqui (CCL)
 
-$ 1.751,30
+$ 1.752,60
 
-Compra $ 1.748,30
+Compra $ 1.749,30
 
 ### Dólar cripto (USDT)
 
-$ 1.735,33
+$ 1.742,44
 
-Compra $ 1.730,90
+Compra $ 1.733,19
 
 ### Dólar tarjeta
 
-$ 2.112,50
+$ 2.119,00
 
-Compra $ 2.047,50
+Compra $ 2.054,00
 
-Fuente: dolarapi.com, actualizado 29 nov 2026, 5:57 p. m. (hora de Buenos Aires)
+Fuente: dolarapi.com, actualizado 30 nov 2026, 5:56 p. m. (hora de Buenos Aires)
 
 ## Conversor de pesos a dólares (ARS ↔ USD)
 
@@ -1431,7 +1431,7 @@ Todas estas tasas también se publican juntas en el [feed RSS de tasas](https://
 title: "Dólar hoy en Chile: dólar observado y conversor de pesos"
 description: "Dólar observado de hoy en Chile según el Banco Central, precio de compra y venta en el mercado y conversor de pesos chilenos a dólares."
 url: "https://andresblitz.com/dolar-chile/"
-last_updated: "2026-11-29"
+last_updated: "2026-11-30"
 lang: "es-CL"
 ---
 
@@ -1451,17 +1451,17 @@ pesos por 1 dólar · fecha 30 de noviembre de 2026
 
 ### Mercado · compra
 
-$ 1.029,60
+$ 1.033,80
 
 lo que pagan por un dólar
 
 ### Mercado · venta
 
-$ 1.031,40
+$ 1.036,78
 
 lo que cuesta un dólar
 
-Fuente: mindicador.cl (dólar observado, Banco Central de Chile), actualizado 30-11-2026, 12:00 a. m. (hora de Chile)
+Fuente: mindicador.cl (dólar observado, Banco Central de Chile), actualizado 30-11-2026, 5:01 p. m. (hora de Chile)
 
 ## Conversor de pesos chilenos a dólares (CLP ↔ USD)
 
@@ -1518,7 +1518,7 @@ Todas estas tasas también se publican juntas en el [feed RSS de tasas](https://
 title: "Dólar hoy en Colombia: TRM oficial y conversor de pesos"
 description: "TRM de hoy en Colombia: tasa representativa del mercado certificada por la Superintendencia Financiera, precio del dólar en casas de cambio y conversor de pesos colombianos a dólares."
 url: "https://andresblitz.com/dolar-colombia/"
-last_updated: "2026-11-29"
+last_updated: "2026-11-30"
 lang: "es-CO"
 ---
 
@@ -1532,9 +1532,9 @@ Tasa Representativa del Mercado certificada por la Superintendencia Financiera y
 
 ### TRM vigente (dólar oficial)
 
-$ 3.498,46
+$ 3.495,77
 
-pesos por 1 dólar · vigente desde 28 de noviembre de 2026
+pesos por 1 dólar · vigente desde 1 de diciembre de 2026
 
 ### Mercado · compra
 
@@ -1548,7 +1548,7 @@ $ 3.551,02
 
 lo que cuesta comprar un dólar
 
-Fuente: datos.gov.co (Superintendencia Financiera), actualizado 28/11/2026, 12:00 a. m. (hora de Colombia)
+Fuente: datos.gov.co (Superintendencia Financiera), actualizado 1/12/2026, 12:00 a. m. (hora de Colombia)
 
 ## Conversor de pesos colombianos a dólares (COP ↔ USD)
 
@@ -1612,7 +1612,7 @@ Todas estas tasas también se publican juntas en el [feed RSS de tasas](https://
 title: "Dólar cripto hoy: USDT P2P Venezuela, Argentina y Colombia"
 description: "Precio del USDT en el mercado P2P en bolívares, pesos argentinos y pesos colombianos (mediana), con la brecha frente a la tasa BCV, el dólar oficial y la TRM, fuente y hora de cada dato."
 url: "https://andresblitz.com/dolar-cripto/"
-last_updated: "2026-11-29"
+last_updated: "2026-11-30"
 lang: "es"
 ---
 
@@ -1620,13 +1620,13 @@ lang: "es"
 
 # Dólar cripto hoy: USDT P2P vs. tasa oficial
 
-Precio mediano del USDT en el mercado entre personas (P2P) en Venezuela, Argentina y Colombia, y su brecha con la tasa oficial. Actualizado 30 nov, 10:29 UTC.
+Precio mediano del USDT en el mercado entre personas (P2P) en Venezuela, Argentina y Colombia, y su brecha con la tasa oficial. Actualizado 30 nov, 23:37 UTC.
 
 Referencial, no es asesoría financiera.
 
--   En Venezuela, USDT está 22,3 % sobre la tasa BCV hoy, más bajo que la semana pasada (24,4 %).
--   En Argentina, USDT está 6,9 % sobre el dólar oficial hoy, más bajo que la semana pasada (10,3 %).
--   En Colombia, USDT está 1,1 % bajo la TRM hoy, casi igual que la semana pasada (-0,9 %).
+-   En Venezuela, USDT está 18,7 % sobre la tasa BCV hoy, más bajo que la semana pasada (24,4 %).
+-   En Argentina, USDT está 6,7 % sobre el dólar oficial hoy, más bajo que la semana pasada (10,9 %).
+-   En Colombia, USDT está 0,5 % bajo la TRM hoy, más bajo que la semana pasada (1,7 %).
 
   
 
@@ -1638,7 +1638,7 @@ USDT/VES
 
 USDT P2P
 
-1.087,53
+1.055,22
 
 lo que se paga por un dólar digital entre personas
 
@@ -1650,11 +1650,11 @@ la referencia de bancos y trámites
 
 Brecha
 
-+22,30 %
++18,66 %
 
 cuánto más cuesta el dólar fuera del canal oficial
 
-[CriptoYa (mediana P2P)](https://criptoya.com/)30 nov, 10:29 UTCOficial: Banco Central de Venezuela vía ve.dolarapi.com
+[CriptoYa (mediana P2P)](https://criptoya.com/)30 nov, 23:36 UTCOficial: Banco Central de Venezuela vía ve.dolarapi.com
 
 ### Argentina
 
@@ -1662,7 +1662,7 @@ USDT/ARS
 
 USDT P2P
 
-1.736,46
+1.733,10
 
 lo que se paga por un dólar digital entre personas
 
@@ -1674,11 +1674,11 @@ la referencia de bancos y trámites
 
 Brecha
 
-+6,86 %
++6,65 %
 
 cuánto más cuesta el dólar fuera del canal oficial
 
-[CriptoYa (mediana P2P)](https://criptoya.com/)30 nov, 10:29 UTCOficial: dolarapi.com
+[CriptoYa (mediana P2P)](https://criptoya.com/)30 nov, 23:37 UTCOficial: dolarapi.com
 
 ### Colombia
 
@@ -1686,7 +1686,7 @@ USDT/COP
 
 USDT P2P
 
-3.461,05
+3.479,88
 
 lo que se paga por un dólar digital entre personas
 
@@ -1698,11 +1698,11 @@ la referencia de bancos y trámites
 
 Brecha
 
-\-1,07 %
+\-0,53 %
 
 cuánto más cuesta el dólar fuera del canal oficial
 
-[CriptoYa (mediana P2P)](https://criptoya.com/)30 nov, 10:29 UTCOficial: datos.gov.co (Superintendencia Financiera)
+[CriptoYa (mediana P2P)](https://criptoya.com/)30 nov, 23:37 UTCOficial: datos.gov.co (Superintendencia Financiera)
 
 ## Brecha USDT vs. oficial, últimos 7 días (%)
 
@@ -1713,26 +1713,26 @@ Cada punto es una actualización (se actualiza varias veces al día). La tabla t
 USDT P2P frente a la tasa oficial
 | País | USDT P2P | Oficial | Brecha | Fuente y hora |
 | --- | --- | --- | --- | --- |
-| Venezuela VES | 1.087,53 | [889,26](https://andresblitz.com/tasa-bcv/) Tasa BCV | +22,30 % | CriptoYa (mediana P2P) · 30 nov, 10:29 UTC  
+| Venezuela VES | 1.055,22 | [889,26](https://andresblitz.com/tasa-bcv/) Tasa BCV | +18,66 % | CriptoYa (mediana P2P) · 30 nov, 23:36 UTC  
 Oficial: Banco Central de Venezuela vía ve.dolarapi.com · 30 oct, 04:00 UTC |
-| Argentina ARS | 1.736,46 | [1.625,00](https://andresblitz.com/dolar-argentina/) Dólar oficial | +6,86 % | CriptoYa (mediana P2P) · 30 nov, 10:29 UTC  
+| Argentina ARS | 1.733,10 | [1.625,00](https://andresblitz.com/dolar-argentina/) Dólar oficial | +6,65 % | CriptoYa (mediana P2P) · 30 nov, 23:37 UTC  
 Oficial: dolarapi.com · 27 nov, 18:55 UTC |
-| Colombia COP | 3.461,05 | [3.498,46](https://andresblitz.com/dolar-colombia/) TRM | \-1,07 % | CriptoYa (mediana P2P) · 30 nov, 10:29 UTC  
+| Colombia COP | 3.479,88 | [3.498,46](https://andresblitz.com/dolar-colombia/) TRM | \-0,53 % | CriptoYa (mediana P2P) · 30 nov, 23:37 UTC  
 Oficial: datos.gov.co (Superintendencia Financiera) · 28 nov, 05:00 UTC |
 
 ## Bitcoin y otras criptomonedas (USD)
 
 | Moneda | USD | 24 h |
 | --- | --- | --- |
-| BTC | 60.190,00 | +1,71 % |
-| ETH | 1.661,03 | +3,16 % |
-| USDT | 0,9991 | \-0,02 % |
-| USDC | 0,9996 | \-0,02 % |
-| SOL | 71,57 | +3,27 % |
-| XRP | 0,9412 | +2,72 % |
-| BNB | 553,49 | +2,16 % |
+| BTC | 59.592,00 | +2,04 % |
+| ETH | 1.664,82 | +1,25 % |
+| USDT | 0,9989 | \-0,05 % |
+| USDC | 0,9995 | \-0,02 % |
+| SOL | 72,47 | +2,36 % |
+| XRP | 0,9414 | +0,98 % |
+| BNB | 554,16 | +0,46 % |
 
-Precios: [CoinGecko](https://www.coingecko.com/es) · actualizado 30 nov, 10:29 UTC.
+Precios: [CoinGecko](https://www.coingecko.com/es) · actualizado 30 nov, 23:37 UTC.
 
 Historial del bitcoin: [días en cada precio desde 2014](https://andresblitz.com/bitcoin/es/), con el [gráfico interactivo por rangos de precio](https://andresblitz.com/bitcoin/) (en inglés).
 
@@ -1781,7 +1781,7 @@ Feed de tasas: [RSS](https://andresblitz.com/rates/feed.xml)
 title: "Dólar hoy en México: tipo de cambio FIX de Banxico y conversor"
 description: "Tipo de cambio FIX del Banco de México para hoy, precio de compra y venta del dólar en el mercado y conversor de pesos mexicanos a dólares."
 url: "https://andresblitz.com/dolar-mexico/"
-last_updated: "2026-11-29"
+last_updated: "2026-11-30"
 lang: "es-MX"
 ---
 
@@ -1795,23 +1795,23 @@ El tipo de cambio FIX que publica el Banco de México y una cotización de merca
 
 ### Tipo de cambio FIX (Banxico)
 
-$ 19.6598
+$ 19.7268
 
-pesos por 1 dólar · fecha 27 de noviembre de 2026
+pesos por 1 dólar · fecha 30 de noviembre de 2026
 
 ### Mercado · compra
 
-$ 19.6610
+$ 19.6740
 
 lo que pagan por un dólar
 
 ### Mercado · venta
 
-$ 19.6670
+$ 19.6800
 
 lo que cuesta un dólar
 
-Fuente: mx.dolarapi.com (FIX de Banxico), actualizado 27 nov 2026, 12:00 p.m. (hora del centro de México)
+Fuente: mx.dolarapi.com (FIX de Banxico), actualizado 30 nov 2026, 12:00 p.m. (hora del centro de México)
 
 ## Conversor de pesos mexicanos a dólares (MXN ↔ USD)
 
@@ -1955,7 +1955,7 @@ Todas estas tasas también se publican juntas en el [feed RSS de tasas](https://
 title: "Calculadora del costo de enviar dinero: comisión y margen"
 description: "Calcula cuánto recibe tu familiar y cuánto te cuesta realmente un envío de dinero desde Canadá o EE. UU. a Venezuela, Colombia, México, Argentina, Perú o Chile: comisión más margen sobre la tasa de referencia."
 url: "https://andresblitz.com/enviar-dinero/"
-last_updated: "2026-11-29"
+last_updated: "2026-11-30"
 lang: "es"
 ---
 
@@ -2055,7 +2055,7 @@ Feed de tasas: [RSS](https://andresblitz.com/rates/feed.xml)
 title: "Cómo leer la brecha del dólar cripto vs. el oficial"
 description: "Qué es la brecha entre el dólar cripto (USDT P2P) y el dólar oficial, cómo se calcula, qué la mueve y cómo leer los colores y el historial de la página de dólar cripto."
 url: "https://andresblitz.com/guias-cripto/brecha-dolar-cripto/"
-last_updated: "2026-11-29"
+last_updated: "2026-11-30"
 lang: "es"
 ---
 
@@ -2145,7 +2145,7 @@ Feed de tasas: [RSS](https://andresblitz.com/rates/feed.xml)
 title: "Cómo funciona el P2P de criptomonedas: guía básica"
 description: "Qué es el mercado P2P de criptomonedas, cómo funciona una operación con custodia (escrow), qué son los anuncios, límites y métodos de pago, y qué cuidar. Explicado de forma neutral."
 url: "https://andresblitz.com/guias-cripto/como-funciona-p2p/"
-last_updated: "2026-11-29"
+last_updated: "2026-11-30"
 lang: "es"
 ---
 
@@ -2231,7 +2231,7 @@ Feed de tasas: [RSS](https://andresblitz.com/rates/feed.xml)
 title: "Estafas cripto comunes y cómo evitarlas"
 description: "Las estafas más comunes con criptomonedas y P2P: comprobantes falsos, falsos soportes, promesas de ganancias, phishing, triangulación y más. Señales de alerta y cómo protegerte."
 url: "https://andresblitz.com/guias-cripto/estafas-comunes/"
-last_updated: "2026-11-29"
+last_updated: "2026-11-30"
 lang: "es"
 ---
 
@@ -2315,7 +2315,7 @@ Feed de tasas: [RSS](https://andresblitz.com/rates/feed.xml)
 title: "Guías cripto en español: USDT, P2P, redes y estafas"
 description: "Guías básicas en español sobre USDT y stablecoins, cómo funciona el P2P, redes y comisiones (TRC20, ERC20, BEP20, Lightning), estafas comunes y cómo leer la brecha del dólar cripto."
 url: "https://andresblitz.com/guias-cripto/"
-last_updated: "2026-11-29"
+last_updated: "2026-11-30"
 lang: "es"
 ---
 
@@ -2374,7 +2374,7 @@ Feed de tasas: [RSS](https://andresblitz.com/rates/feed.xml)
 title: "Qué es USDT y qué son las stablecoins: guía básica"
 description: "Qué es USDT (Tether), qué es una stablecoin, cómo intenta valer un dólar, qué riesgos tiene y en qué se diferencia de un dólar en el banco. Guía en español para principiantes."
 url: "https://andresblitz.com/guias-cripto/que-es-usdt/"
-last_updated: "2026-11-29"
+last_updated: "2026-11-30"
 lang: "es"
 ---
 
@@ -2459,7 +2459,7 @@ Feed de tasas: [RSS](https://andresblitz.com/rates/feed.xml)
 title: "Redes cripto y comisiones: TRC20, ERC20, BEP20 y Lightning"
 description: "Qué es una red (TRC20, ERC20, BEP20, Solana, Lightning, Bitcoin), por qué las comisiones cambian según la red y cómo evitar enviar por la red equivocada. Guía para principiantes."
 url: "https://andresblitz.com/guias-cripto/redes-y-comisiones/"
-last_updated: "2026-11-29"
+last_updated: "2026-11-30"
 lang: "es"
 ---
 
@@ -2543,7 +2543,7 @@ Feed de tasas: [RSS](https://andresblitz.com/rates/feed.xml)
 title: "Andrés Blitz | Trader & Investor in British Columbia"
 description: "Andrés Blitz is a full-time trader and investor in British Columbia, Canada — markets, portfolio construction, and capital allocation. Sharp instincts from years in high-stakes sales and operations."
 url: "https://andresblitz.com/"
-last_updated: "2026-11-29"
+last_updated: "2026-11-30"
 lang: "en-CA"
 ---
 
@@ -2710,7 +2710,7 @@ Alerts and downloads from this page. You confirm first, and you can unsubscribe 
 title: "Blitz Analytics — Privacy-Minded Web Analytics | Andrés Blitz"
 description: "Blitz Analytics is the small private analytics and chat backend behind andresblitz.com: a Cloudflare Worker with a D1 database and first-party visitor ids. Visitor IPs and basic device info are kept for up to 12 months for security and analytics. Demo uses sample data."
 url: "https://andresblitz.com/projects/blitz-analytics/"
-last_updated: "2026-11-29"
+last_updated: "2026-11-30"
 lang: "en-CA"
 ---
 
@@ -2772,7 +2772,7 @@ In production · private
 title: "Blitzy's World — Playable Space Game in the Browser | Andrés Blitz"
 description: "Play Blitzy's World: fly a glowing orb through an endless procedural universe, slingshot around planets and collect stardust. Built with HTML5 Canvas; works with keyboard, mouse and touch."
 url: "https://andresblitz.com/projects/blitzys-world/"
-last_updated: "2026-11-29"
+last_updated: "2026-11-30"
 lang: "en-CA"
 ---
 
@@ -2853,7 +2853,7 @@ Playable · v1.0 · 8 sectors
 title: "Blitzy's World — Odyssey: 3D Space Game (v1.0) | Andrés Blitz"
 description: "Blitzy's World v1.0 — fly an orb of light through 8 sectors built on real space phenomena: gravity assists, planetary rings, comets, binary stars, a pulsar, wormholes and a black hole. WebGL, procedural shaders, synthesised sound."
 url: "https://andresblitz.com/projects/blitzys-world/play/3d/"
-last_updated: "2026-11-29"
+last_updated: "2026-11-30"
 lang: "en-CA"
 ---
 
@@ -2906,7 +2906,7 @@ II
 title: "Play Blitzy's World — Full Screen | Andrés Blitz"
 description: "Play Blitzy's World full screen: fly a glowing orb through an endless universe, slingshot around planets and collect stardust. Keyboard, mouse and touch."
 url: "https://andresblitz.com/projects/blitzys-world/play/"
-last_updated: "2026-11-29"
+last_updated: "2026-11-30"
 lang: "en-CA"
 ---
 
@@ -2923,7 +2923,7 @@ Play Blitzy's World full screen: fly a glowing orb through an endless universe, 
 title: "BluthScan — Real-Time Bluetooth Scanner in 3D | Andrés Blitz"
 description: "BluthScan is a real-time Bluetooth Low Energy scanner by Andrés Blitz that renders nearby devices as a living 3D neural graph with bleak, Flask-SocketIO and 3d-force-graph. Demo uses simulated devices."
 url: "https://andresblitz.com/projects/bluth-scan/"
-last_updated: "2026-11-29"
+last_updated: "2026-11-30"
 lang: "en-CA"
 ---
 
@@ -2985,7 +2985,7 @@ Prototype
 title: "Compute Share Pilot — Trusted Compute for AI | Andrés Blitz"
 description: "Compute Share Pilot is a proof of concept by Andrés Blitz for trusted friends to share spare computer power over the internet: a coordinator, polling workers behind NAT and whole-request routing to local LLMs."
 url: "https://andresblitz.com/projects/compute-share-pilot/"
-last_updated: "2026-11-29"
+last_updated: "2026-11-30"
 lang: "en-CA"
 ---
 
@@ -3045,7 +3045,7 @@ Pilot
 title: "Currency RSS — FX Rates and Central-Bank Feed | Andrés Blitz"
 description: "Currency RSS by Andrés Blitz: a free RSS 2.0 feed of Latin American dollar rates, Bitcoin, USD/CAD and central-bank policy rates, rebuilt every 30 minutes by GitHub Actions with a source and timestamp on every item."
 url: "https://andresblitz.com/projects/currency-rss/"
-last_updated: "2026-11-29"
+last_updated: "2026-11-30"
 lang: "en-CA"
 ---
 
@@ -3114,7 +3114,7 @@ Live
 title: "Elevatron — Space-Access Beam Concept Study | Andrés Blitz"
 description: "Elevatron is a fully-cited concept study by Andrés Blitz: can a magnetically-pinched, laser-coupled beam act as both conductor and structure for space access? Physics, feasibility and safe benchtop demos."
 url: "https://andresblitz.com/projects/elevatron/"
-last_updated: "2026-11-29"
+last_updated: "2026-11-30"
 lang: "en-CA"
 ---
 
@@ -3174,7 +3174,7 @@ Complete
 title: "Elite Island Movers — Moving Company Website | Andrés Blitz"
 description: "A simple one-page website Andrés Blitz built for a local moving company in British Columbia: services, clear hourly pricing and local-business structured data. Plain HTML and CSS."
 url: "https://andresblitz.com/projects/elite-island-movers/"
-last_updated: "2026-11-29"
+last_updated: "2026-11-30"
 lang: "en-CA"
 ---
 
@@ -3233,7 +3233,7 @@ Shipped 2025
 title: "Home History — Time-Capsule House Timeline | Andrés Blitz"
 description: "Home History is a time-capsule web app by Andrés Blitz: past and present residents add photos and stories to a shared timeline for a home. Next.js, TypeScript and SQLite MVP."
 url: "https://andresblitz.com/projects/home-history/"
-last_updated: "2026-11-29"
+last_updated: "2026-11-30"
 lang: "en-CA"
 ---
 
@@ -3293,7 +3293,7 @@ MVP
 title: "Projects by Andrés Blitz — Trading Tools, Games & Experiments"
 description: "Every project by Andrés Blitz, each with its own page: a playable space game, a real estate portfolio dashboard, trading indicators, signal and network tools, research and web apps."
 url: "https://andresblitz.com/projects/"
-last_updated: "2026-11-29"
+last_updated: "2026-11-30"
 lang: "en-CA"
 ---
 
@@ -3532,7 +3532,7 @@ Every project page links to its GitHub repo (and live demo when one exists). Bro
 title: "IPTV Player — Latin America & USA Live TV | Andrés Blitz"
 description: "A fast, dark-mode IPTV web player for Latin American and US channels by Andrés Blitz: HLS.js playback, search, favorites, history, custom M3U playlists and automatic dead-channel removal."
 url: "https://andresblitz.com/projects/iptv-player/"
-last_updated: "2026-11-29"
+last_updated: "2026-11-30"
 lang: "en-CA"
 ---
 
@@ -3592,7 +3592,7 @@ Live · 9 commits
 title: "Blitz Engine — Behavioral Signal Analyzer | Andrés Blitz"
 description: "Blitz Engine is an open-source behavioral signal analyzer: 40 live webcam, audio, language and pulse cues fused with Bayesian log-odds and a personal baseline. Not a lie detector — and honest about it."
 url: "https://andresblitz.com/projects/lie-detector/"
-last_updated: "2026-11-29"
+last_updated: "2026-11-30"
 lang: "en-CA"
 ---
 
@@ -3658,7 +3658,7 @@ On hold · 114 commits
 title: "NetWatch — Local Network Monitoring Dashboard | Andrés Blitz"
 description: "NetWatch is a local network monitoring dashboard by Andrés Blitz: live bandwidth, connections, devices, intrusion detection and 30-day history, served by a small Python Flask app. Demo uses simulated data."
 url: "https://andresblitz.com/projects/netwatch/"
-last_updated: "2026-11-29"
+last_updated: "2026-11-30"
 lang: "en-CA"
 ---
 
@@ -3720,7 +3720,7 @@ Prototype
 title: "Quiniela — World Cup 2026 Prediction Pool for Friends | Andrés Blitz"
 description: "Quiniela is a World Cup 2026 prediction pool by Andrés Blitz: nickname + PIN sign-in, real-time sync with Firebase, live scores, group consensus odds and automatic standings."
 url: "https://andresblitz.com/projects/quiniela/"
-last_updated: "2026-11-29"
+last_updated: "2026-11-30"
 lang: "en-CA"
 ---
 
@@ -3780,7 +3780,7 @@ Live
 title: "RealWealth Portfolio — Real Estate Dashboard | Andrés Blitz"
 description: "RealWealth Portfolio is the real estate portfolio manager Andrés Blitz uses for his own holdings: properties, mortgages, market data, MLS® listings and a Bitcoin sleeve in one Next.js dashboard. The live app is embedded on this page."
 url: "https://andresblitz.com/projects/realwealth-portfolio/"
-last_updated: "2026-11-29"
+last_updated: "2026-11-30"
 lang: "en-CA"
 ---
 
@@ -3848,7 +3848,7 @@ Active
 title: "SIGNET — Signal Network Visualization Thesis | Andrés Blitz"
 description: "SIGNET is a research thesis by Andrés Blitz on unifying 42 signal channels — IP, Wi-Fi, Bluetooth, cellular, optical — into one spatial intelligence layer, where patterns appear when signals are paired."
 url: "https://andresblitz.com/projects/signet-thesis/"
-last_updated: "2026-11-29"
+last_updated: "2026-11-30"
 lang: "en-CA"
 ---
 
@@ -3912,7 +3912,7 @@ Active research
 title: "SIGSPACE — Network Signals as a Video Game World | Andrés Blitz"
 description: "SIGSPACE is a browser game where you are a pixel character inside your own network: IP, DNS, Bluetooth and threat signals orbit you, and a frequency dial switches realms. Canvas + Cloudflare Workers."
 url: "https://andresblitz.com/projects/sigspace/"
-last_updated: "2026-11-29"
+last_updated: "2026-11-30"
 lang: "en-CA"
 ---
 
@@ -3976,7 +3976,7 @@ Live · 17 commits
 title: "Weinstein Stage Matrix — TradingView Indicator | Andrés Blitz"
 description: "Weinstein Stage Matrix is a Pine Script indicator by Andrés Blitz that classifies charts into Stan Weinstein's four stages on a weekly-first 30-period MA engine. Demo uses synthetic prices."
 url: "https://andresblitz.com/projects/weinstein-stage-matrix/"
-last_updated: "2026-11-29"
+last_updated: "2026-11-30"
 lang: "en-CA"
 ---
 
@@ -4042,7 +4042,7 @@ Private · in use
 title: "Salario en dólares: convierte pesos, bolívares o soles a USD"
 description: "Convierte tu salario mensual o anual en bolívares, pesos colombianos, mexicanos, argentinos (oficial y blue), soles, pesos chilenos o dólares canadienses a dólares estadounidenses con tasas de referencia actualizadas."
 url: "https://andresblitz.com/salario-en-dolares/"
-last_updated: "2026-11-29"
+last_updated: "2026-11-30"
 lang: "es"
 ---
 
@@ -4134,7 +4134,7 @@ Feed de tasas: [RSS](https://andresblitz.com/rates/feed.xml)
 title: "Site Map — Every Page on andresblitz.com | Andrés Blitz"
 description: "Interactive site map of andresblitz.com: projects, exchange-rate pages, crypto calculators and guides, and El 70 — shown as a clickable tree."
 url: "https://andresblitz.com/site-map/"
-last_updated: "2026-11-29"
+last_updated: "2026-11-30"
 lang: "en-CA"
 ---
 
@@ -4155,7 +4155,7 @@ Every page on andresblitz.com as a tree, including projects, exchange-rate tools
 title: "Tasa BCV hoy: dólar BCV y euro en bolívares | Venezuela"
 description: "Tasa BCV hoy: dólar BCV, euro y paralelo en bolívares, bitcoin en Bs y calculadoras de cambio, préstamos e IVA para Venezuela, Maracaibo y Zulia."
 url: "https://andresblitz.com/tasa-bcv/"
-last_updated: "2026-11-29"
+last_updated: "2026-11-30"
 lang: "es-VE"
 ---
 

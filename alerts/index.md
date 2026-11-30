@@ -2,7 +2,7 @@
 title: "Alerts & Downloads | Andrés Blitz"
 description: "Email alerts and downloads from andresblitz.com: Bitcoin bracket alerts, the daily Tasa BCV, crypto dollar gap alerts, weekly LatAm rates, PDF guides and more."
 url: "https://andresblitz.com/alerts/"
-last_updated: "2026-11-29"
+last_updated: "2026-11-30"
 lang: "en-CA"
 ---
 

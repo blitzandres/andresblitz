@@ -2,7 +2,7 @@
 title: "Compute Share Pilot — Trusted Compute for AI | Andrés Blitz"
 description: "Compute Share Pilot is a proof of concept by Andrés Blitz for trusted friends to share spare computer power over the internet: a coordinator, polling workers behind NAT and whole-request routing to local LLMs."
 url: "https://andresblitz.com/projects/compute-share-pilot/"
-last_updated: "2026-11-29"
+last_updated: "2026-11-30"
 lang: "en-CA"
 ---
 

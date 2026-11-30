@@ -1,38 +1,38 @@
 {
  "feed": "https://andresblitz.com/rates/feed.xml",
- "generated": "2026-11-30T10:29:45.070Z",
+ "generated": "2026-11-30T23:37:25.392Z",
  "skipped": [],
  "series": {
   "dolar-argentina": {
    "title": "Argentina: Dólar oficial",
-   "value": 1625,
+   "value": 1630,
    "unit": "ARS por USD",
    "source": "dolarapi.com",
-   "time": "2026-11-27T18:55:00.000Z",
+   "time": "2026-11-30T18:00:00.000Z",
    "url": "https://andresblitz.com/dolar-argentina/"
   },
   "dolar-argentina-blue": {
    "title": "Argentina: Dólar blue",
-   "value": 1695,
+   "value": 1680,
    "unit": "ARS por USD",
    "source": "dolarapi.com",
-   "time": "2026-11-29T20:57:00.000Z",
+   "time": "2026-11-30T20:56:00.000Z",
    "url": "https://andresblitz.com/dolar-argentina/"
   },
   "dolar-colombia": {
    "title": "Colombia: TRM",
-   "value": 3498.46,
+   "value": 3495.77,
    "unit": "COP por USD",
    "source": "datos.gov.co (Superintendencia Financiera)",
-   "time": "2026-11-28T05:00:00.000Z",
+   "time": "2026-12-01T05:00:00.000Z",
    "url": "https://andresblitz.com/dolar-colombia/"
   },
   "dolar-mexico": {
    "title": "México: Tipo de cambio FIX (Banxico)",
-   "value": 19.6598,
+   "value": 19.7268,
    "unit": "MXN por USD",
    "source": "mx.dolarapi.com (FIX de Banxico)",
-   "time": "2026-11-27T18:00:00.000Z",
+   "time": "2026-11-30T18:00:00.000Z",
    "url": "https://andresblitz.com/dolar-mexico/"
   },
   "dolar-peru": {
@@ -61,48 +61,48 @@
   },
   "usdt-ve": {
    "title": "Venezuela: USDT P2P (VES)",
-   "value": 1087.525,
+   "value": 1055.2238,
    "unit": "VES por USDT",
-   "extra": "brecha +22.3 % vs. Tasa BCV",
+   "extra": "brecha +18.66 % vs. Tasa BCV",
    "source": "CriptoYa (mediana P2P)",
-   "time": "2026-11-30T10:29:28.000Z",
+   "time": "2026-11-30T23:36:46.000Z",
    "url": "https://andresblitz.com/dolar-cripto/"
   },
   "usdt-ar": {
    "title": "Argentina: USDT P2P (ARS)",
-   "value": 1736.455,
+   "value": 1733.1,
    "unit": "ARS por USDT",
-   "extra": "brecha +6.86 % vs. Dólar oficial",
+   "extra": "brecha +6.65 % vs. Dólar oficial",
    "source": "CriptoYa (mediana P2P)",
-   "time": "2026-11-30T10:29:27.000Z",
+   "time": "2026-11-30T23:37:10.000Z",
    "url": "https://andresblitz.com/dolar-cripto/"
   },
   "usdt-co": {
    "title": "Colombia: USDT P2P (COP)",
-   "value": 3461.0475,
+   "value": 3479.875,
    "unit": "COP por USDT",
-   "extra": "brecha -1.07 % vs. TRM",
+   "extra": "brecha -0.53 % vs. TRM",
    "source": "CriptoYa (mediana P2P)",
-   "time": "2026-11-30T10:29:29.000Z",
+   "time": "2026-11-30T23:37:19.000Z",
    "url": "https://andresblitz.com/dolar-cripto/"
   },
   "bitcoin": {
    "title": "Bitcoin (BTC/USD)",
-   "value": 59592,
+   "value": 59600,
    "unit": "USD",
-   "change24h": 2.04,
-   "extra": "CAD 85112",
+   "change24h": -0.11,
+   "extra": "CAD 85098",
    "source": "CoinGecko",
-   "time": "2026-11-30T10:29:36.000Z",
+   "time": "2026-11-30T23:36:55.000Z",
    "url": "https://www.coingecko.com/es/monedas/bitcoin",
-   "fetched": "2026-11-30T10:29:43.513Z"
+   "fetched": "2026-11-30T23:37:23.502Z"
   },
   "usdcad": {
    "title": "USD/CAD (Banco de Canadá)",
-   "value": 1.4247,
+   "value": 1.4275,
    "unit": "CAD por USD",
    "source": "Bank of Canada Valet API (FXUSDCAD)",
-   "time": "2026-11-27T20:30:00.000Z",
+   "time": "2026-11-30T20:30:00.000Z",
    "url": "https://www.bankofcanada.ca/rates/exchange/daily-exchange-rates/"
   },
   "boc-policy": {
@@ -110,7 +110,7 @@
    "value": 2.5,
    "unit": "%",
    "source": "Bank of Canada Valet API (V39079)",
-   "time": "2026-11-26T16:00:00.000Z",
+   "time": "2026-11-27T16:00:00.000Z",
    "url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/"
   },
   "boe-bank-rate": {
@@ -127,7 +127,7 @@
    "unit": "%",
    "extra": "EFFR 3.88%",
    "source": "Federal Reserve Bank of New York Markets API (EFFR)",
-   "time": "2026-11-25T16:00:00.000Z",
+   "time": "2026-11-27T16:00:00.000Z",
    "url": "https://www.newyorkfed.org/markets/reference-rates/effr"
   },
   "pboc-lpr": {
