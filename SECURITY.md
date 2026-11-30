@@ -32,7 +32,7 @@ The policy allows only:
 |-----------|---------|-----|
 | `default-src` / `base-uri` | `'self'` | Pages and the `<base>` URL must stay on this origin |
 | `object-src` | `'none'` | No Flash / plugins |
-| `script-src` | `'self' 'unsafe-inline'` plus the analytics worker and jsDelivr | Tracker (`/t.js`) and chat (`/chat.js`) load from `blitz-analytics.andres-491.workers.dev`; Chart.js and the optional Three.js 3D view on `/bitcoin/` load from `cdn.jsdelivr.net` |
+| `script-src` | `'self' 'unsafe-inline'` plus the analytics worker, jsDelivr, and Cloudflare Insights | Tracker (`/t.js`) and chat (`/chat.js`) load from `blitz-analytics.andres-491.workers.dev`; Chart.js and the optional Three.js 3D view on `/bitcoin/` load from `cdn.jsdelivr.net`; Cloudflare injects `static.cloudflareinsights.com/beacon.min.js` at the edge when Web Analytics is on |
 | `style-src` | `'self' 'unsafe-inline'` plus Google Fonts CSS | Almost every page has an inline `<style>`; the chat widget also injects one |
 | `font-src` | `'self'`, `fonts.gstatic.com`, `data:` | Google Fonts files |
 | `img-src` | `'self' data: blob:` plus `server.arcgisonline.com` | Esri / ArcGIS tiles on `/70/` and `/70/en/` |
@@ -42,7 +42,7 @@ The policy allows only:
 | `worker-src` | `'self' blob:` | Three.js may start a blob worker for the 3D chart |
 | `upgrade-insecure-requests` | (flag) | Any leftover `http://` subresource would be upgraded to HTTPS |
 
-`connect-src` hosts that pages actually call at runtime: the analytics worker, `api.coingecko.com`, `api.coinbase.com`, `dolarapi.com` and `*.dolarapi.com`, `gamma-api.polymarket.com`, `formsubmit.co`, `api.github.com`, `ipapi.co`, `www.datos.gov.co`, `www.googleapis.com` (PageSpeed on the private dashboard), and `cdn.jsdelivr.net` (source maps / module loads).
+`connect-src` hosts that pages actually call at runtime: the analytics worker, `api.coingecko.com`, `api.coinbase.com`, `dolarapi.com` and `*.dolarapi.com`, `gamma-api.polymarket.com`, `formsubmit.co`, `api.github.com`, `ipapi.co`, `www.datos.gov.co`, `www.googleapis.com` (PageSpeed on the private dashboard), `cdn.jsdelivr.net` (source maps / module loads), and `cloudflareinsights.com` (Cloudflare Web Analytics beacons; automatic injection also posts to this origin’s `/cdn-cgi/rum`, which is already covered by `'self'`).
 
 **`'unsafe-inline'` is required** for `script-src` and `style-src`. Nearly every page has several inline scripts (JSON-LD, trackers, calculators) and many have inline style blocks. A strict nonce or hash policy would mean rewriting all of those, which this change does not do. The policy still blocks unexpected third-party scripts, plugins, and unexpected network destinations.
 
