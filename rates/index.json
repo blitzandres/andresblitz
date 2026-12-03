@@ -1,54 +1,54 @@
 {
  "feed": "https://andresblitz.com/rates/feed.xml",
- "generated": "2026-12-02T13:45:57.943Z",
+ "generated": "2026-12-03T16:27:25.849Z",
  "skipped": [],
  "series": {
   "dolar-argentina": {
    "title": "Argentina: Dólar oficial",
-   "value": 1640,
+   "value": 1645,
    "unit": "ARS por USD",
    "source": "dolarapi.com",
-   "time": "2026-12-02T10:00:00.000Z",
+   "time": "2026-12-03T13:00:00.000Z",
    "url": "https://andresblitz.com/dolar-argentina/"
   },
   "dolar-argentina-blue": {
    "title": "Argentina: Dólar blue",
-   "value": 1665,
+   "value": 1675,
    "unit": "ARS por USD",
    "source": "dolarapi.com",
-   "time": "2026-12-02T12:58:00.000Z",
+   "time": "2026-12-03T15:59:00.000Z",
    "url": "https://andresblitz.com/dolar-argentina/"
   },
   "dolar-colombia": {
    "title": "Colombia: TRM",
-   "value": 3490.6,
+   "value": 3548.89,
    "unit": "COP por USD",
-   "source": "datos.gov.co (Superintendencia Financiera)",
-   "time": "2026-12-02T05:00:00.000Z",
+   "source": "co.dolarapi.com",
+   "time": "2026-11-27T12:02:12.338Z",
    "url": "https://andresblitz.com/dolar-colombia/"
   },
   "dolar-mexico": {
    "title": "México: Tipo de cambio FIX (Banxico)",
-   "value": 19.6533,
+   "value": 19.6127,
    "unit": "MXN por USD",
    "source": "mx.dolarapi.com (FIX de Banxico)",
-   "time": "2026-12-01T18:00:00.000Z",
+   "time": "2026-12-02T18:00:00.000Z",
    "url": "https://andresblitz.com/dolar-mexico/"
   },
   "dolar-peru": {
    "title": "Perú: Dólar de referencia (mercado internacional)",
-   "value": 3.478704,
+   "value": 3.481566,
    "unit": "PEN por USD",
    "source": "open.er-api.com (ExchangeRate-API, tasa de mercado de referencia)",
-   "time": "2026-12-02T00:02:32.000Z",
+   "time": "2026-12-03T00:02:31.000Z",
    "url": "https://andresblitz.com/dolar-peru/"
   },
   "dolar-chile": {
    "title": "Chile: Dólar de cierre de mercado",
-   "value": 1028.15,
+   "value": 1020.73,
    "unit": "CLP por USD",
    "source": "cl.dolarapi.com",
-   "time": "2026-12-02T12:01:21.439Z",
+   "time": "2026-12-03T12:01:14.872Z",
    "url": "https://andresblitz.com/dolar-chile/"
   },
   "tasa-bcv": {
@@ -61,48 +61,48 @@
   },
   "usdt-ve": {
    "title": "Venezuela: USDT P2P (VES)",
-   "value": 1066.225,
+   "value": 1080.825,
    "unit": "VES por USDT",
-   "extra": "brecha +19.9 % vs. Tasa BCV",
+   "extra": "brecha +21.54 % vs. Tasa BCV",
    "source": "CriptoYa (mediana P2P)",
-   "time": "2026-12-02T13:45:47.000Z",
+   "time": "2026-12-03T16:27:14.000Z",
    "url": "https://andresblitz.com/dolar-cripto/"
   },
   "usdt-ar": {
    "title": "Argentina: USDT P2P (ARS)",
-   "value": 1732.1,
+   "value": 1741.75,
    "unit": "ARS por USDT",
-   "extra": "brecha +5.94 % vs. Dólar oficial",
+   "extra": "brecha +6.2 % vs. Dólar oficial",
    "source": "CriptoYa (mediana P2P)",
-   "time": "2026-12-02T13:45:51.000Z",
+   "time": "2026-12-03T16:26:59.000Z",
    "url": "https://andresblitz.com/dolar-cripto/"
   },
   "usdt-co": {
    "title": "Colombia: USDT P2P (COP)",
-   "value": 3433.31,
+   "value": 3491.4675,
    "unit": "COP por USDT",
-   "extra": "brecha -1.79 % vs. TRM",
+   "extra": "brecha +0.02 % vs. TRM",
    "source": "CriptoYa (mediana P2P)",
-   "time": "2026-12-02T13:45:32.000Z",
+   "time": "2026-12-03T16:27:08.000Z",
    "url": "https://andresblitz.com/dolar-cripto/"
   },
   "bitcoin": {
    "title": "Bitcoin (BTC/USD)",
-   "value": 59814,
+   "value": 54262,
    "unit": "USD",
-   "change24h": -1.38,
-   "extra": "CAD 85214",
+   "change24h": -8.79,
+   "extra": "CAD 77384",
    "source": "CoinGecko",
-   "time": "2026-12-02T13:45:34.000Z",
+   "time": "2026-12-03T16:26:56.000Z",
    "url": "https://www.coingecko.com/es/monedas/bitcoin",
-   "fetched": "2026-12-02T13:45:55.935Z"
+   "fetched": "2026-12-03T16:27:23.769Z"
   },
   "usdcad": {
    "title": "USD/CAD (Banco de Canadá)",
-   "value": 1.4265,
+   "value": 1.4235,
    "unit": "CAD por USD",
    "source": "Bank of Canada Valet API (FXUSDCAD)",
-   "time": "2026-12-01T20:30:00.000Z",
+   "time": "2026-12-02T20:30:00.000Z",
    "url": "https://www.bankofcanada.ca/rates/exchange/daily-exchange-rates/"
   },
   "boc-policy": {
@@ -110,7 +110,7 @@
    "value": 2.5,
    "unit": "%",
    "source": "Bank of Canada Valet API (V39079)",
-   "time": "2026-11-30T16:00:00.000Z",
+   "time": "2026-12-02T16:00:00.000Z",
    "url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/"
   },
   "boe-bank-rate": {
@@ -118,7 +118,7 @@
    "value": 4,
    "unit": "%",
    "source": "Bank of England Database (IUDBEDR)",
-   "time": "2026-12-01T12:00:00.000Z",
+   "time": "2026-12-02T12:00:00.000Z",
    "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate"
   },
   "fed-funds-target": {
@@ -127,7 +127,7 @@
    "unit": "%",
    "extra": "EFFR 3.89%",
    "source": "Federal Reserve Bank of New York Markets API (EFFR)",
-   "time": "2026-11-30T16:00:00.000Z",
+   "time": "2026-12-02T16:00:00.000Z",
    "url": "https://www.newyorkfed.org/markets/reference-rates/effr"
   },
   "pboc-lpr": {

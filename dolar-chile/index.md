@@ -2,7 +2,7 @@
 title: "Dólar hoy en Chile: dólar observado y conversor de pesos"
 description: "Dólar observado de hoy en Chile según el Banco Central, precio de compra y venta en el mercado y conversor de pesos chilenos a dólares."
 url: "https://andresblitz.com/dolar-chile/"
-last_updated: "2026-12-01"
+last_updated: "2026-12-02"
 lang: "es-CL"
 ---
 
@@ -16,23 +16,23 @@ El dólar observado que informa el Banco Central de Chile y una cotización de c
 
 ### Dólar de cierre de mercado
 
-$ 1.028,15
+$ 1.020,73
 
-pesos por 1 dólar · fecha 2 de diciembre de 2026
+pesos por 1 dólar · fecha 3 de diciembre de 2026
 
 ### Mercado · compra
 
-$ 1.023,80
+$ 1.023,20
 
 lo que pagan por un dólar
 
 ### Mercado · venta
 
-$ 1.025,60
+$ 1.024,20
 
 lo que cuesta un dólar
 
-Fuente: cl.dolarapi.com, actualizado 02-12-2026, 9:01 a. m. (hora de Chile)
+Fuente: cl.dolarapi.com, actualizado 03-12-2026, 9:01 a. m. (hora de Chile)
 
 ## Conversor de pesos chilenos a dólares (CLP ↔ USD)
 
