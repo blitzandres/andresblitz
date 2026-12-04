@@ -2,7 +2,7 @@
 title: "Calculadora de comisión cripto: cuánto llega al enviar USDT"
 description: "Calcula cuánto llega al retirar o enviar USDT, USDC o Bitcoin por TRC20, ERC20, BEP20, Solana, Lightning o la red de Bitcoin: comisión en %, valor en bolívares, pesos, soles o dólares y comparación con una remesa."
 url: "https://andresblitz.com/comision-cripto/"
-last_updated: "2026-12-03"
+last_updated: "2026-12-04"
 lang: "es"
 ---
 
@@ -52,12 +52,12 @@ Tasa que ofrece (VES por USD)
 
 | Prioridad | sat/vB | Envío típico (~140 vB) |
 | --- | --- | --- |
-| Rápida (~10 min) | 9 | 1260 sats ≈ 0,64 USD |
-| Media (~30 min) | 8 | 1120 sats ≈ 0,57 USD |
-| Normal (~1 h) | 6 | 840 sats ≈ 0,43 USD |
-| Económica | 2 | 280 sats ≈ 0,14 USD |
+| Rápida (~10 min) | 9 | 1260 sats ≈ 0,63 USD |
+| Media (~30 min) | 7 | 980 sats ≈ 0,49 USD |
+| Normal (~1 h) | 1 | 140 sats ≈ 0,07 USD |
+| Económica | 1 | 140 sats ≈ 0,07 USD |
 
-Fuente: [mempool.space](https://mempool.space/), 4 dic 2026, 8:59 UTC. Solo como referencia: tu plataforma o billetera fija la comisión real, y las plataformas suelen cobrar un monto fijo distinto.
+Fuente: [mempool.space](https://mempool.space/), 4 dic 2026, 17:52 UTC. Solo como referencia: tu plataforma o billetera fija la comisión real, y las plataformas suelen cobrar un monto fijo distinto.
 
 ## Cómo se calcula
 
