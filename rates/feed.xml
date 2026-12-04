@@ -6,8 +6,96 @@
 <atom:link href="https://andresblitz.com/rates/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Tipos de cambio de Venezuela, Argentina, Colombia, México, Perú y Chile, bitcoin, USD/CAD y tasas de política monetaria, con fuente y hora de cada dato.</description>
 <language>es</language>
-<lastBuildDate>Thu, 03 Dec 2026 16:27:14 GMT</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 08:59:08 GMT</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>Argentina: USDT P2P (ARS): 1.746,46 ARS por USDT</title>
+<link>https://andresblitz.com/dolar-cripto/</link>
+<guid isPermaLink="false">usdt-ar:2026-12-04T08:59:08.000Z:1746.46</guid>
+<pubDate>Fri, 04 Dec 2026 08:59:08 GMT</pubDate>
+<description>Argentina: USDT P2P (ARS): 1.746,46 ARS por USDT · brecha +6.17 % vs. Dólar oficial. Fuente: CriptoYa (mediana P2P). Dato del 2026-12-04T08:59:08Z.</description>
+<source url="https://andresblitz.com/rates/feed.xml">CriptoYa (mediana P2P)</source>
+</item>
+<item>
+<title>Venezuela: USDT P2P (VES): 1.080,75 VES por USDT</title>
+<link>https://andresblitz.com/dolar-cripto/</link>
+<guid isPermaLink="false">usdt-ve:2026-12-04T08:58:46.000Z:1080.75</guid>
+<pubDate>Fri, 04 Dec 2026 08:58:46 GMT</pubDate>
+<description>Venezuela: USDT P2P (VES): 1.080,75 VES por USDT · brecha +21.53 % vs. Tasa BCV. Fuente: CriptoYa (mediana P2P). Dato del 2026-12-04T08:58:46Z.</description>
+<source url="https://andresblitz.com/rates/feed.xml">CriptoYa (mediana P2P)</source>
+</item>
+<item>
+<title>Bitcoin (BTC/USD): 50.931 USD</title>
+<link>https://www.coingecko.com/es/monedas/bitcoin</link>
+<guid isPermaLink="false">bitcoin:2026-12-04T08:58:32.000Z:50931</guid>
+<pubDate>Fri, 04 Dec 2026 08:58:32 GMT</pubDate>
+<description>Bitcoin (BTC/USD): 50.931 USD (-8.88 % en 24 h) · CAD 72687. Fuente: CoinGecko. Dato del 2026-12-04T08:58:32Z.</description>
+<source url="https://andresblitz.com/rates/feed.xml">CoinGecko</source>
+</item>
+<item>
+<title>Colombia: USDT P2P (COP): 3.498,95 COP por USDT</title>
+<link>https://andresblitz.com/dolar-cripto/</link>
+<guid isPermaLink="false">usdt-co:2026-12-04T08:06:15.000Z:3498.95</guid>
+<pubDate>Fri, 04 Dec 2026 08:06:15 GMT</pubDate>
+<description>Colombia: USDT P2P (COP): 3.498,95 COP por USDT · brecha -1.41 % vs. TRM. Fuente: CriptoYa (mediana P2P). Dato del 2026-12-04T08:06:15Z.</description>
+<source url="https://andresblitz.com/rates/feed.xml">CriptoYa (mediana P2P)</source>
+</item>
+<item>
+<title>Colombia: TRM: 3.517,43 COP por USD</title>
+<link>https://andresblitz.com/dolar-colombia/</link>
+<guid isPermaLink="false">dolar-colombia:2026-12-04T05:00:00.000Z:3517.43</guid>
+<pubDate>Fri, 04 Dec 2026 05:00:00 GMT</pubDate>
+<description>Colombia: TRM: 3.517,43 COP por USD. Fuente: datos.gov.co (Superintendencia Financiera). Dato del 2026-12-04T05:00:00Z.</description>
+<source url="https://andresblitz.com/rates/feed.xml">datos.gov.co (Superintendencia Financiera)</source>
+</item>
+<item>
+<title>Chile: Dólar observado (Banco Central de Chile): 1.026,1 CLP por USD</title>
+<link>https://andresblitz.com/dolar-chile/</link>
+<guid isPermaLink="false">dolar-chile:2026-12-04T03:00:00.000Z:1026.1</guid>
+<pubDate>Fri, 04 Dec 2026 03:00:00 GMT</pubDate>
+<description>Chile: Dólar observado (Banco Central de Chile): 1.026,1 CLP por USD. Fuente: mindicador.cl (dólar observado, Banco Central de Chile). Dato del 2026-12-04T03:00:00Z.</description>
+<source url="https://andresblitz.com/rates/feed.xml">mindicador.cl (dólar observado, Banco Central de Chile)</source>
+</item>
+<item>
+<title>Perú: Dólar de referencia (mercado internacional): 3,4796 PEN por USD</title>
+<link>https://andresblitz.com/dolar-peru/</link>
+<guid isPermaLink="false">dolar-peru:2026-12-04T00:02:32.000Z:3.479633</guid>
+<pubDate>Fri, 04 Dec 2026 00:02:32 GMT</pubDate>
+<description>Perú: Dólar de referencia (mercado internacional): 3,4796 PEN por USD. Fuente: open.er-api.com (ExchangeRate-API, tasa de mercado de referencia). Dato del 2026-12-04T00:02:32Z.</description>
+<source url="https://andresblitz.com/rates/feed.xml">open.er-api.com (ExchangeRate-API, tasa de mercado de referencia)</source>
+</item>
+<item>
+<title>Argentina: Dólar blue: 1.665 ARS por USD</title>
+<link>https://andresblitz.com/dolar-argentina/</link>
+<guid isPermaLink="false">dolar-argentina-blue:2026-12-03T20:57:00.000Z:1665</guid>
+<pubDate>Thu, 03 Dec 2026 20:57:00 GMT</pubDate>
+<description>Argentina: Dólar blue: 1.665 ARS por USD. Fuente: dolarapi.com. Dato del 2026-12-03T20:57:00Z.</description>
+<source url="https://andresblitz.com/rates/feed.xml">dolarapi.com</source>
+</item>
+<item>
+<title>USD/CAD (Banco de Canadá): 1,4266 CAD por USD</title>
+<link>https://www.bankofcanada.ca/rates/exchange/daily-exchange-rates/</link>
+<guid isPermaLink="false">usdcad:2026-12-03T20:30:00.000Z:1.4266</guid>
+<pubDate>Thu, 03 Dec 2026 20:30:00 GMT</pubDate>
+<description>USD/CAD (Banco de Canadá): 1,4266 CAD por USD. Fuente: Bank of Canada Valet API (FXUSDCAD). Dato del 2026-12-03T20:30:00Z.</description>
+<source url="https://andresblitz.com/rates/feed.xml">Bank of Canada Valet API (FXUSDCAD)</source>
+</item>
+<item>
+<title>Argentina: Dólar oficial: 1.645 ARS por USD</title>
+<link>https://andresblitz.com/dolar-argentina/</link>
+<guid isPermaLink="false">dolar-argentina:2026-12-03T18:00:00.000Z:1645</guid>
+<pubDate>Thu, 03 Dec 2026 18:00:00 GMT</pubDate>
+<description>Argentina: Dólar oficial: 1.645 ARS por USD. Fuente: dolarapi.com. Dato del 2026-12-03T18:00:00Z.</description>
+<source url="https://andresblitz.com/rates/feed.xml">dolarapi.com</source>
+</item>
+<item>
+<title>México: Tipo de cambio FIX (Banxico): 19,6772 MXN por USD</title>
+<link>https://andresblitz.com/dolar-mexico/</link>
+<guid isPermaLink="false">dolar-mexico:2026-12-03T18:00:00.000Z:19.6772</guid>
+<pubDate>Thu, 03 Dec 2026 18:00:00 GMT</pubDate>
+<description>México: Tipo de cambio FIX (Banxico): 19,6772 MXN por USD. Fuente: mx.dolarapi.com (FIX de Banxico). Dato del 2026-12-03T18:00:00Z.</description>
+<source url="https://andresblitz.com/rates/feed.xml">mx.dolarapi.com (FIX de Banxico)</source>
+</item>
 <item>
 <title>Venezuela: USDT P2P (VES): 1.080,825 VES por USDT</title>
 <link>https://andresblitz.com/dolar-cripto/</link>
@@ -319,94 +407,6 @@
 <pubDate>Mon, 30 Nov 2026 20:56:00 GMT</pubDate>
 <description>Argentina: Dólar blue: 1.680 ARS por USD. Fuente: dolarapi.com. Dato del 2026-11-30T20:56:00Z.</description>
 <source url="https://andresblitz.com/rates/feed.xml">dolarapi.com</source>
-</item>
-<item>
-<title>USD/CAD (Banco de Canadá): 1,4275 CAD por USD</title>
-<link>https://www.bankofcanada.ca/rates/exchange/daily-exchange-rates/</link>
-<guid isPermaLink="false">usdcad:2026-11-30T20:30:00.000Z:1.4275</guid>
-<pubDate>Mon, 30 Nov 2026 20:30:00 GMT</pubDate>
-<description>USD/CAD (Banco de Canadá): 1,4275 CAD por USD. Fuente: Bank of Canada Valet API (FXUSDCAD). Dato del 2026-11-30T20:30:00Z.</description>
-<source url="https://andresblitz.com/rates/feed.xml">Bank of Canada Valet API (FXUSDCAD)</source>
-</item>
-<item>
-<title>Argentina: Dólar oficial: 1.630 ARS por USD</title>
-<link>https://andresblitz.com/dolar-argentina/</link>
-<guid isPermaLink="false">dolar-argentina:2026-11-30T18:00:00.000Z:1630</guid>
-<pubDate>Mon, 30 Nov 2026 18:00:00 GMT</pubDate>
-<description>Argentina: Dólar oficial: 1.630 ARS por USD. Fuente: dolarapi.com. Dato del 2026-11-30T18:00:00Z.</description>
-<source url="https://andresblitz.com/rates/feed.xml">dolarapi.com</source>
-</item>
-<item>
-<title>México: Tipo de cambio FIX (Banxico): 19,7268 MXN por USD</title>
-<link>https://andresblitz.com/dolar-mexico/</link>
-<guid isPermaLink="false">dolar-mexico:2026-11-30T18:00:00.000Z:19.7268</guid>
-<pubDate>Mon, 30 Nov 2026 18:00:00 GMT</pubDate>
-<description>México: Tipo de cambio FIX (Banxico): 19,7268 MXN por USD. Fuente: mx.dolarapi.com (FIX de Banxico). Dato del 2026-11-30T18:00:00Z.</description>
-<source url="https://andresblitz.com/rates/feed.xml">mx.dolarapi.com (FIX de Banxico)</source>
-</item>
-<item>
-<title>Tasa de política: Banco de Canadá: 2,50 %</title>
-<link>https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/</link>
-<guid isPermaLink="false">boc-policy:2026-11-30T16:00:00.000Z:2.5</guid>
-<pubDate>Mon, 30 Nov 2026 16:00:00 GMT</pubDate>
-<description>Tasa de política: Banco de Canadá: 2,50 %. Fuente: Bank of Canada Valet API (V39079). Dato del 2026-11-30T16:00:00Z.</description>
-<source url="https://andresblitz.com/rates/feed.xml">Bank of Canada Valet API (V39079)</source>
-</item>
-<item>
-<title>Tasa de política: Reserva Federal (rango objetivo): 3,75–4,00 %</title>
-<link>https://www.newyorkfed.org/markets/reference-rates/effr</link>
-<guid isPermaLink="false">fed-funds-target:2026-11-30T16:00:00.000Z:3,75–4,00</guid>
-<pubDate>Mon, 30 Nov 2026 16:00:00 GMT</pubDate>
-<description>Tasa de política: Reserva Federal (rango objetivo): 3,75–4,00 % · EFFR 3.89%. Fuente: Federal Reserve Bank of New York Markets API (EFFR). Dato del 2026-11-30T16:00:00Z.</description>
-<source url="https://andresblitz.com/rates/feed.xml">Federal Reserve Bank of New York Markets API (EFFR)</source>
-</item>
-<item>
-<title>Tasa de política: Banco de Inglaterra (Bank Rate): 4,00 %</title>
-<link>https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate</link>
-<guid isPermaLink="false">boe-bank-rate:2026-11-30T12:00:00.000Z:4</guid>
-<pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
-<description>Tasa de política: Banco de Inglaterra (Bank Rate): 4,00 %. Fuente: Bank of England Database (IUDBEDR). Dato del 2026-11-30T12:00:00Z.</description>
-<source url="https://andresblitz.com/rates/feed.xml">Bank of England Database (IUDBEDR)</source>
-</item>
-<item>
-<title>Bitcoin (BTC/USD): 59.592 USD</title>
-<link>https://www.coingecko.com/es/monedas/bitcoin</link>
-<guid isPermaLink="false">bitcoin:2026-11-30T10:29:36.000Z:59592</guid>
-<pubDate>Mon, 30 Nov 2026 10:29:36 GMT</pubDate>
-<description>Bitcoin (BTC/USD): 59.592 USD (+2.04 % en 24 h) · CAD 85112. Fuente: CoinGecko. Dato del 2026-11-30T10:29:36Z.</description>
-<source url="https://andresblitz.com/rates/feed.xml">CoinGecko</source>
-</item>
-<item>
-<title>Colombia: USDT P2P (COP): 3.461,0475 COP por USDT</title>
-<link>https://andresblitz.com/dolar-cripto/</link>
-<guid isPermaLink="false">usdt-co:2026-11-30T10:29:29.000Z:3461.0475</guid>
-<pubDate>Mon, 30 Nov 2026 10:29:29 GMT</pubDate>
-<description>Colombia: USDT P2P (COP): 3.461,0475 COP por USDT · brecha -1.07 % vs. TRM. Fuente: CriptoYa (mediana P2P). Dato del 2026-11-30T10:29:29Z.</description>
-<source url="https://andresblitz.com/rates/feed.xml">CriptoYa (mediana P2P)</source>
-</item>
-<item>
-<title>Venezuela: USDT P2P (VES): 1.087,525 VES por USDT</title>
-<link>https://andresblitz.com/dolar-cripto/</link>
-<guid isPermaLink="false">usdt-ve:2026-11-30T10:29:28.000Z:1087.525</guid>
-<pubDate>Mon, 30 Nov 2026 10:29:28 GMT</pubDate>
-<description>Venezuela: USDT P2P (VES): 1.087,525 VES por USDT · brecha +22.3 % vs. Tasa BCV. Fuente: CriptoYa (mediana P2P). Dato del 2026-11-30T10:29:28Z.</description>
-<source url="https://andresblitz.com/rates/feed.xml">CriptoYa (mediana P2P)</source>
-</item>
-<item>
-<title>Argentina: USDT P2P (ARS): 1.736,455 ARS por USDT</title>
-<link>https://andresblitz.com/dolar-cripto/</link>
-<guid isPermaLink="false">usdt-ar:2026-11-30T10:29:27.000Z:1736.455</guid>
-<pubDate>Mon, 30 Nov 2026 10:29:27 GMT</pubDate>
-<description>Argentina: USDT P2P (ARS): 1.736,455 ARS por USDT · brecha +6.86 % vs. Dólar oficial. Fuente: CriptoYa (mediana P2P). Dato del 2026-11-30T10:29:27Z.</description>
-<source url="https://andresblitz.com/rates/feed.xml">CriptoYa (mediana P2P)</source>
-</item>
-<item>
-<title>Chile: Dólar observado (Banco Central de Chile): 1.033,62 CLP por USD</title>
-<link>https://andresblitz.com/dolar-chile/</link>
-<guid isPermaLink="false">dolar-chile:2026-11-30T03:00:00.000Z:1033.62</guid>
-<pubDate>Mon, 30 Nov 2026 03:00:00 GMT</pubDate>
-<description>Chile: Dólar observado (Banco Central de Chile): 1.033,62 CLP por USD. Fuente: mindicador.cl (dólar observado, Banco Central de Chile). Dato del 2026-11-30T03:00:00Z.</description>
-<source url="https://andresblitz.com/rates/feed.xml">mindicador.cl (dólar observado, Banco Central de Chile)</source>
 </item>
 </channel>
 </rss>

@@ -2,7 +2,7 @@
 title: "Dólar hoy en México: tipo de cambio FIX de Banxico y conversor"
 description: "Tipo de cambio FIX del Banco de México para hoy, precio de compra y venta del dólar en el mercado y conversor de pesos mexicanos a dólares."
 url: "https://andresblitz.com/dolar-mexico/"
-last_updated: "2026-12-02"
+last_updated: "2026-12-03"
 lang: "es-MX"
 ---
 
@@ -16,23 +16,23 @@ El tipo de cambio FIX que publica el Banco de México y una cotización de merca
 
 ### Tipo de cambio FIX (Banxico)
 
-$ 19.6127
+$ 19.6772
 
-pesos por 1 dólar · fecha 2 de diciembre de 2026
+pesos por 1 dólar · fecha 3 de diciembre de 2026
 
 ### Mercado · compra
 
-$ 19.6010
+$ 19.6465
 
 lo que pagan por un dólar
 
 ### Mercado · venta
 
-$ 19.6070
+$ 19.6520
 
 lo que cuesta un dólar
 
-Fuente: mx.dolarapi.com (FIX de Banxico), actualizado 2 dic 2026, 12:00 p.m. (hora del centro de México)
+Fuente: mx.dolarapi.com (FIX de Banxico), actualizado 3 dic 2026, 12:00 p.m. (hora del centro de México)
 
 ## Conversor de pesos mexicanos a dólares (MXN ↔ USD)
 
