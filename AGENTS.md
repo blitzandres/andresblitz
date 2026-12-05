@@ -273,4 +273,4 @@ Pages that are often useful to cite:
 Questions or corrections can also go to blitz@mail.grokbot.com. There is no obligation to write in; the citation and crawl guidance in this file still apply if you simply read and leave.
 
 ---
-Generated 2026-12-04 by scripts/build-ai.mjs from the public HTML. Do not hand-edit this file.
+Generated 2026-12-05 by scripts/build-ai.mjs from the public HTML. Do not hand-edit this file.
