@@ -1,5 +1,71 @@
 [
  {
+  "guid": "usdt-ve:2026-12-07T04:08:30.000Z:1082.5775",
+  "key": "usdt-ve",
+  "title": "Venezuela: USDT P2P (VES)",
+  "value": 1082.5775,
+  "unit": "VES por USDT",
+  "extra": "brecha +21.74 % vs. Tasa BCV",
+  "source": "CriptoYa (mediana P2P)",
+  "time": "2026-12-07T04:08:30.000Z",
+  "url": "https://andresblitz.com/dolar-cripto/"
+ },
+ {
+  "guid": "usdt-co:2026-12-07T04:08:19.000Z:3496.52",
+  "key": "usdt-co",
+  "title": "Colombia: USDT P2P (COP)",
+  "value": 3496.52,
+  "unit": "COP por USDT",
+  "extra": "brecha -0.76 % vs. TRM",
+  "source": "CriptoYa (mediana P2P)",
+  "time": "2026-12-07T04:08:19.000Z",
+  "url": "https://andresblitz.com/dolar-cripto/"
+ },
+ {
+  "guid": "usdt-ar:2026-12-07T04:08:15.000Z:1769.55",
+  "key": "usdt-ar",
+  "title": "Argentina: USDT P2P (ARS)",
+  "value": 1769.55,
+  "unit": "ARS por USDT",
+  "extra": "brecha +7.57 % vs. Dólar oficial",
+  "source": "CriptoYa (mediana P2P)",
+  "time": "2026-12-07T04:08:15.000Z",
+  "url": "https://andresblitz.com/dolar-cripto/"
+ },
+ {
+  "guid": "bitcoin:2026-12-07T04:07:41.000Z:47195",
+  "key": "bitcoin",
+  "title": "Bitcoin (BTC/USD)",
+  "value": 47195,
+  "unit": "USD",
+  "change24h": 6.83,
+  "extra": "CAD 67159",
+  "source": "CoinGecko",
+  "time": "2026-12-07T04:07:41.000Z",
+  "url": "https://www.coingecko.com/es/monedas/bitcoin",
+  "fetched": "2026-12-07T04:08:43.596Z"
+ },
+ {
+  "guid": "dolar-chile:2026-12-07T03:00:00.000Z:1035.9",
+  "key": "dolar-chile",
+  "title": "Chile: Dólar observado (Banco Central de Chile)",
+  "value": 1035.9,
+  "unit": "CLP por USD",
+  "source": "mindicador.cl (dólar observado, Banco Central de Chile)",
+  "time": "2026-12-07T03:00:00.000Z",
+  "url": "https://andresblitz.com/dolar-chile/"
+ },
+ {
+  "guid": "dolar-peru:2026-12-07T00:02:31.000Z:3.483989",
+  "key": "dolar-peru",
+  "title": "Perú: Dólar de referencia (mercado internacional)",
+  "value": 3.483989,
+  "unit": "PEN por USD",
+  "source": "open.er-api.com (ExchangeRate-API, tasa de mercado de referencia)",
+  "time": "2026-12-07T00:02:31.000Z",
+  "url": "https://andresblitz.com/dolar-peru/"
+ },
+ {
   "guid": "bitcoin:2026-12-06T22:53:21.000Z:45678",
   "key": "bitcoin",
   "title": "Bitcoin (BTC/USD)",
@@ -487,70 +553,5 @@
   "source": "CriptoYa (mediana P2P)",
   "time": "2026-12-04T08:59:08.000Z",
   "url": "https://andresblitz.com/dolar-cripto/"
- },
- {
-  "guid": "usdt-ve:2026-12-04T08:58:46.000Z:1080.75",
-  "key": "usdt-ve",
-  "title": "Venezuela: USDT P2P (VES)",
-  "value": 1080.75,
-  "unit": "VES por USDT",
-  "extra": "brecha +21.53 % vs. Tasa BCV",
-  "source": "CriptoYa (mediana P2P)",
-  "time": "2026-12-04T08:58:46.000Z",
-  "url": "https://andresblitz.com/dolar-cripto/"
- },
- {
-  "guid": "bitcoin:2026-12-04T08:58:32.000Z:50931",
-  "key": "bitcoin",
-  "title": "Bitcoin (BTC/USD)",
-  "value": 50931,
-  "unit": "USD",
-  "change24h": -8.88,
-  "extra": "CAD 72687",
-  "source": "CoinGecko",
-  "time": "2026-12-04T08:58:32.000Z",
-  "url": "https://www.coingecko.com/es/monedas/bitcoin",
-  "fetched": "2026-12-04T08:59:13.612Z"
- },
- {
-  "guid": "usdt-co:2026-12-04T08:06:15.000Z:3498.95",
-  "key": "usdt-co",
-  "title": "Colombia: USDT P2P (COP)",
-  "value": 3498.95,
-  "unit": "COP por USDT",
-  "extra": "brecha -1.41 % vs. TRM",
-  "source": "CriptoYa (mediana P2P)",
-  "time": "2026-12-04T08:06:15.000Z",
-  "url": "https://andresblitz.com/dolar-cripto/"
- },
- {
-  "guid": "dolar-colombia:2026-12-04T05:00:00.000Z:3517.43",
-  "key": "dolar-colombia",
-  "title": "Colombia: TRM",
-  "value": 3517.43,
-  "unit": "COP por USD",
-  "source": "datos.gov.co (Superintendencia Financiera)",
-  "time": "2026-12-04T05:00:00.000Z",
-  "url": "https://andresblitz.com/dolar-colombia/"
- },
- {
-  "guid": "dolar-chile:2026-12-04T03:00:00.000Z:1026.1",
-  "key": "dolar-chile",
-  "title": "Chile: Dólar observado (Banco Central de Chile)",
-  "value": 1026.1,
-  "unit": "CLP por USD",
-  "source": "mindicador.cl (dólar observado, Banco Central de Chile)",
-  "time": "2026-12-04T03:00:00.000Z",
-  "url": "https://andresblitz.com/dolar-chile/"
- },
- {
-  "guid": "dolar-peru:2026-12-04T00:02:32.000Z:3.479633",
-  "key": "dolar-peru",
-  "title": "Perú: Dólar de referencia (mercado internacional)",
-  "value": 3.479633,
-  "unit": "PEN por USD",
-  "source": "open.er-api.com (ExchangeRate-API, tasa de mercado de referencia)",
-  "time": "2026-12-04T00:02:32.000Z",
-  "url": "https://andresblitz.com/dolar-peru/"
  }
 ]
