@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T04:08:42.646Z",
+ "generated": "2026-12-07T16:02:30.710Z",
  "countries": {
   "VE": {
    "fiat": "VES",
@@ -13,13 +13,13 @@
    "officialLabel": "Tasa BCV",
    "page": "/tasa-bcv/",
    "usdt": {
-    "value": 1082.5775,
+    "value": 1078.852,
     "source": "CriptoYa (mediana P2P)",
     "sourceUrl": "https://criptoya.com",
-    "time": "2026-12-07T04:08:30.000Z",
+    "time": "2026-12-07T16:02:10.000Z",
     "quotes": 6
    },
-   "gap": 21.74
+   "gap": 21.32
   },
   "AR": {
    "fiat": "ARS",
@@ -33,13 +33,13 @@
    "officialLabel": "Dólar oficial",
    "page": "/dolar-argentina/",
    "usdt": {
-    "value": 1769.55,
+    "value": 1759.1,
     "source": "CriptoYa (mediana P2P)",
     "sourceUrl": "https://criptoya.com",
-    "time": "2026-12-07T04:08:15.000Z",
+    "time": "2026-12-07T16:02:22.000Z",
     "quotes": 9
    },
-   "gap": 7.57
+   "gap": 6.94
   },
   "CO": {
    "fiat": "COP",
@@ -53,59 +53,59 @@
    "officialLabel": "TRM",
    "page": "/dolar-colombia/",
    "usdt": {
-    "value": 3496.52,
+    "value": 3493.2625,
     "source": "CriptoYa (mediana P2P)",
     "sourceUrl": "https://criptoya.com",
-    "time": "2026-12-07T04:08:19.000Z",
+    "time": "2026-12-07T16:02:27.000Z",
     "quotes": 8
    },
-   "gap": -0.76
+   "gap": -0.85
   }
  },
  "coins": {
   "BTC": {
-   "usd": 45678,
-   "change24h": 5.5,
-   "time": "2026-12-06T22:53:21.000Z",
+   "usd": 47195,
+   "change24h": 6.83,
+   "time": "2026-12-07T04:07:41.000Z",
    "source": "CoinGecko"
   },
   "ETH": {
-   "usd": 1467.37,
-   "change24h": 5.32,
-   "time": "2026-12-07T04:08:22.000Z",
+   "usd": 1473.31,
+   "change24h": 2.55,
+   "time": "2026-12-07T16:02:17.000Z",
    "source": "CoinGecko"
   },
   "USDT": {
-   "usd": 0.999419,
-   "change24h": 0.02,
-   "time": "2026-12-07T04:08:22.000Z",
+   "usd": 0.999679,
+   "change24h": 0.05,
+   "time": "2026-12-07T16:02:17.000Z",
    "source": "CoinGecko"
   },
   "USDC": {
-   "usd": 0.999743,
-   "change24h": 0.02,
-   "time": "2026-12-07T04:08:16.000Z",
+   "usd": 0.999881,
+   "change24h": 0.03,
+   "time": "2026-12-07T16:01:49.000Z",
    "source": "CoinGecko"
   },
   "SOL": {
-   "usd": 61.38,
-   "change24h": 3.96,
-   "time": "2026-12-07T04:08:38.000Z",
+   "usd": 61.33,
+   "change24h": -0.53,
+   "time": "2026-12-07T16:02:17.000Z",
    "source": "CoinGecko"
   },
   "XRP": {
-   "usd": 0.776561,
-   "change24h": 4.39,
-   "time": "2026-12-07T04:08:38.000Z",
+   "usd": 0.798256,
+   "change24h": 2.64,
+   "time": "2026-12-07T16:01:49.000Z",
    "source": "CoinGecko"
   },
   "BNB": {
-   "usd": 459.5,
-   "change24h": 4.58,
-   "time": "2026-12-07T04:08:38.000Z",
+   "usd": 453.61,
+   "change24h": -0.64,
+   "time": "2026-12-07T16:02:17.000Z",
    "source": "CoinGecko"
   }
  },
- "coinsFetched": "2026-12-07T04:08:42.646Z",
+ "coinsFetched": "2026-12-07T16:02:30.710Z",
  "notes": []
 }

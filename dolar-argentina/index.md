@@ -28,9 +28,9 @@ Compra $ 1.640,00
 
 ### Dólar MEP (bolsa)
 
-$ 1.659,40
+$ 1.664,80
 
-Compra $ 1.641,90
+Compra $ 1.638,90
 
 ### Contado con liqui (CCL)
 
@@ -40,9 +40,9 @@ Compra $ 1.746,80
 
 ### Dólar cripto (USDT)
 
-$ 1.744,69
+$ 1.757,46
 
-Compra $ 1.735,79
+Compra $ 1.716,36
 
 ### Dólar tarjeta
 
@@ -50,7 +50,7 @@ $ 2.138,50
 
 Compra $ 2.073,50
 
-Fuente: dolarapi.com, actualizado 4 dic 2026, 6:00 p. m. (hora de Buenos Aires)
+Fuente: dolarapi.com, actualizado 7 dic 2026, 11:32 a. m. (hora de Buenos Aires)
 
 ## Conversor de pesos a dólares (ARS ↔ USD)
 
