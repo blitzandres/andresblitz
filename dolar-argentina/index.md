@@ -2,7 +2,7 @@
 title: "Dólar hoy en Argentina: oficial, blue, MEP, CCL y cripto"
 description: "Cotización del dólar hoy en Argentina: oficial, blue, MEP, contado con liquidación, cripto y tarjeta, con conversor de pesos a dólares y explicación de cada tipo de cambio."
 url: "https://andresblitz.com/dolar-argentina/"
-last_updated: "2026-12-07"
+last_updated: "2026-12-08"
 lang: "es-AR"
 ---
 
@@ -40,9 +40,9 @@ Compra $ 1.746,80
 
 ### Dólar cripto (USDT)
 
-$ 1.749,64
+$ 1.751,07
 
-Compra $ 1.732,96
+Compra $ 1.723,96
 
 ### Dólar tarjeta
 
@@ -50,7 +50,7 @@ $ 2.138,50
 
 Compra $ 2.073,50
 
-Fuente: dolarapi.com, actualizado 7 dic 2026, 9:57 p. m. (hora de Buenos Aires)
+Fuente: dolarapi.com, actualizado 8 dic 2026, 1:06 p. m. (hora de Buenos Aires)
 
 ## Conversor de pesos a dólares (ARS ↔ USD)
 

@@ -1,8 +1,8 @@
 ---
 title: "How Many Days Has Bitcoin Closed Above $100,000? (217 Days)"
-description: "Bitcoin has closed above $100,000 on 217 of 4,464 days since Sep 17, 2014 (4.9%). First close above: Dec 8, 2024. Most recent: Nov 12, 2025. Yahoo Finance BTC-USD daily closes."
+description: "Bitcoin has closed above $100,000 on 217 of 4,465 days since Sep 17, 2014 (4.9%). First close above: Dec 8, 2024. Most recent: Nov 12, 2025. Yahoo Finance BTC-USD daily closes."
 url: "https://andresblitz.com/bitcoin/above-100k/"
-last_updated: "2026-12-07"
+last_updated: "2026-12-08"
 lang: "en"
 ---
 
@@ -12,13 +12,13 @@ Markets · Bitcoin
 
 # How many days has Bitcoin closed above $100,000?
 
-**217 days.** Bitcoin closed above $100,000 on 217 of the 4,464 completed daily closes since September 17, 2014, which is 4.9% of all days. The first close above $100,000 was $101,236.02 on December 8, 2024; the most recent was $101,663.19 on November 12, 2025. The latest close, $46,408.95 on December 6, 2026, is 53.6% below $100,000.
+**217 days.** Bitcoin closed above $100,000 on 217 of the 4,465 completed daily closes since September 17, 2014, which is 4.9% of all days. The first close above $100,000 was $101,236.02 on December 8, 2024; the most recent was $101,663.19 on November 12, 2025. The latest close, $47,403.43 on December 7, 2026, is 52.6% below $100,000.
 
 ## Days Bitcoin closed above $100,000
 
-217 of 4,464 days · 4.9%
+217 of 4,465 days · 4.9%
 
-<table class="bt"><caption>Bitcoin daily closes above $100,000, September 17, 2014 – December 6, 2026</caption><tbody><tr><th scope="row">Days closed above $100,000</th><td class="n">217</td></tr><tr><th scope="row">Share of all completed days</th><td class="n">4.9%</td></tr><tr><th scope="row">Days in the record</th><td class="n">4,464</td></tr><tr><th scope="row">First close above</th><td class="n">December 8, 2024 ($101,236.02)</td></tr><tr><th scope="row">Most recent close above</th><td class="n">November 12, 2025 ($101,663.19)</td></tr><tr><th scope="row">Longest run of closes above</th><td class="n">189 days (May 8, 2025 – Nov 12, 2025)</td></tr><tr><th scope="row">Current run above</th><td class="n">0 (latest close $46,408.95)</td></tr></tbody></table>
+<table class="bt"><caption>Bitcoin daily closes above $100,000, September 17, 2014 – December 7, 2026</caption><tbody><tr><th scope="row">Days closed above $100,000</th><td class="n">217</td></tr><tr><th scope="row">Share of all completed days</th><td class="n">4.9%</td></tr><tr><th scope="row">Days in the record</th><td class="n">4,465</td></tr><tr><th scope="row">First close above</th><td class="n">December 8, 2024 ($101,236.02)</td></tr><tr><th scope="row">Most recent close above</th><td class="n">November 12, 2025 ($101,663.19)</td></tr><tr><th scope="row">Longest run of closes above</th><td class="n">189 days (May 8, 2025 – Nov 12, 2025)</td></tr><tr><th scope="row">Current run above</th><td class="n">0 (latest close $47,403.43)</td></tr></tbody></table>
 
 Closes above $100,000 by calendar year
 | Year | Days above | Days in data | Share |
@@ -42,7 +42,7 @@ A day counts when that day’s Yahoo Finance BTC-USD close is above $100,000. To
 
 ### How many days has Bitcoin closed above $100,000?
 
-217 of 4,464 completed daily closes from September 17, 2014 to December 6, 2026 (4.9%), using Yahoo Finance BTC-USD daily closes.
+217 of 4,465 completed daily closes from September 17, 2014 to December 7, 2026 (4.9%), using Yahoo Finance BTC-USD daily closes.
 
 ### When did Bitcoin first close above $100,000?
 
