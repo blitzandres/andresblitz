@@ -10,7 +10,7 @@ lang: "es"
 
 # Convertidor cripto a bolívares, pesos y dólares
 
-Bitcoin, sats, Ethereum, USDT y otras criptomonedas ↔ VES, ARS (oficial y blue), COP, MXN, PEN, CLP, USD y CAD con tasas de referencia. Actualizado 7 dic 2026, 16:02 UTC.
+Bitcoin, sats, Ethereum, USDT y otras criptomonedas ↔ VES, ARS (oficial y blue), COP, MXN, PEN, CLP, USD y CAD con tasas de referencia. Actualizado 8 dic 2026, 4:55 UTC.
 
 Referencial, no es asesoría financiera.
 
@@ -26,15 +26,15 @@ Activa JavaScript para usar el convertidor; abajo está la tabla de referencia.
 
 | Moneda | Valor | Tasa usada |
 | --- | --- | --- |
-| Bolívares (tasa BCV) | 42.332.999 VES | Banco Central de Venezuela vía ve.dolarapi.com |
-| Pesos argentinos (oficial) | 78.310.225 ARS | dolarapi.com |
-| Pesos argentinos (blue) | 79.024.300 ARS | dolarapi.com |
-| Pesos colombianos (TRM) | 167.718.128 COP | datos.gov.co (Superintendencia Financiera) |
-| Pesos mexicanos (FIX) | 939.851 MXN | mx.dolarapi.com (FIX de Banxico) |
-| Soles peruanos | 165.855,3 PEN | open.er-api.com (ExchangeRate-API, tasa de mercado de referencia) |
-| Pesos chilenos | 49.133.120 CLP | cl.dolarapi.com |
-| Dólares estadounidenses | 47.605 USD | — |
-| Dólares canadienses | 67.660,99 CAD | Bank of Canada Valet API (FXUSDCAD) |
+| Bolívares (tasa BCV) | 41.963.958 VES | Banco Central de Venezuela vía ve.dolarapi.com |
+| Pesos argentinos (oficial) | 77.627.550 ARS | dolarapi.com |
+| Pesos argentinos (blue) | 78.335.400 ARS | dolarapi.com |
+| Pesos colombianos (TRM) | 164.717.639 COP | datos.gov.co (Superintendencia Financiera) |
+| Pesos mexicanos (FIX) | 935.282 MXN | mx.dolarapi.com (FIX de Banxico) |
+| Soles peruanos | 163.857,41 PEN | open.er-api.com (ExchangeRate-API, tasa de mercado de referencia) |
+| Pesos chilenos | 48.884.121 CLP | mindicador.cl (dólar observado, Banco Central de Chile) |
+| Dólares estadounidenses | 47.190 USD | — |
+| Dólares canadienses | 67.193,84 CAD | Bank of Canada Valet API (FXUSDCAD) |
 
 Historial del bitcoin: [días en cada precio desde 2014](https://andresblitz.com/bitcoin/es/), con el [gráfico interactivo por rangos de precio](https://andresblitz.com/bitcoin/) (en inglés).
 

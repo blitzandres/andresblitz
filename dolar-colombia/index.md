@@ -16,9 +16,9 @@ Tasa Representativa del Mercado certificada por la Superintendencia Financiera y
 
 ### TRM vigente (dólar oficial)
 
-$ 3.523,12
+$ 3.490,52
 
-pesos por 1 dólar · vigente desde 5 de diciembre de 2026
+pesos por 1 dólar · vigente desde 8 de diciembre de 2026
 
 ### Mercado · compra
 
@@ -32,7 +32,7 @@ $ 3.551,02
 
 lo que cuesta comprar un dólar
 
-Fuente: datos.gov.co (Superintendencia Financiera), actualizado 5/12/2026, 12:00 a. m. (hora de Colombia)
+Fuente: datos.gov.co (Superintendencia Financiera), actualizado 8/12/2026, 12:00 a. m. (hora de Colombia)
 
 ## Conversor de pesos colombianos a dólares (COP ↔ USD)
 
