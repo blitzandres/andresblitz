@@ -1,6 +1,6 @@
 ---
 title: "How Many Days Has Bitcoin Closed Above $90,000? (348 Days)"
-description: "Bitcoin has closed above $90,000 on 348 of 4,465 days since Sep 17, 2014 (7.8%). First close above: Nov 13, 2024. Most recent: Jan 19, 2026. Yahoo Finance BTC-USD daily closes."
+description: "Bitcoin has closed above $90,000 on 348 of 4,466 days since Sep 17, 2014 (7.8%). First close above: Nov 13, 2024. Most recent: Jan 19, 2026. Yahoo Finance BTC-USD daily closes."
 url: "https://andresblitz.com/bitcoin/above-90k/"
 last_updated: "2026-12-08"
 lang: "en"
@@ -12,20 +12,20 @@ Markets · Bitcoin
 
 # How many days has Bitcoin closed above $90,000?
 
-**348 days.** Bitcoin closed above $90,000 on 348 of the 4,465 completed daily closes since September 17, 2014, which is 7.8% of all days. The first close above $90,000 was $90,584.16 on November 13, 2024; the most recent was $92,553.59 on January 19, 2026. The latest close, $47,403.43 on December 7, 2026, is 47.3% below $90,000.
+**348 days.** Bitcoin closed above $90,000 on 348 of the 4,466 completed daily closes since September 17, 2014, which is 7.8% of all days. The first close above $90,000 was $90,584.16 on November 13, 2024; the most recent was $92,553.59 on January 19, 2026. The latest close, $47,297.52 on December 8, 2026, is 47.4% below $90,000.
 
 ## Days Bitcoin closed above $90,000
 
-348 of 4,465 days · 7.8%
+348 of 4,466 days · 7.8%
 
-<table class="bt"><caption>Bitcoin daily closes above $90,000, September 17, 2014 – December 7, 2026</caption><tbody><tr><th scope="row">Days closed above $90,000</th><td class="n">348</td></tr><tr><th scope="row">Share of all completed days</th><td class="n">7.8%</td></tr><tr><th scope="row">Days in the record</th><td class="n">4,465</td></tr><tr><th scope="row">First close above</th><td class="n">November 13, 2024 ($90,584.16)</td></tr><tr><th scope="row">Most recent close above</th><td class="n">January 19, 2026 ($92,553.59)</td></tr><tr><th scope="row">Longest run of closes above</th><td class="n">212 days (Apr 22, 2025 – Nov 19, 2025)</td></tr><tr><th scope="row">Current run above</th><td class="n">0 (latest close $47,403.43)</td></tr></tbody></table>
+<table class="bt"><caption>Bitcoin daily closes above $90,000, September 17, 2014 – December 8, 2026</caption><tbody><tr><th scope="row">Days closed above $90,000</th><td class="n">348</td></tr><tr><th scope="row">Share of all completed days</th><td class="n">7.8%</td></tr><tr><th scope="row">Days in the record</th><td class="n">4,466</td></tr><tr><th scope="row">First close above</th><td class="n">November 13, 2024 ($90,584.16)</td></tr><tr><th scope="row">Most recent close above</th><td class="n">January 19, 2026 ($92,553.59)</td></tr><tr><th scope="row">Longest run of closes above</th><td class="n">212 days (Apr 22, 2025 – Nov 19, 2025)</td></tr><tr><th scope="row">Current run above</th><td class="n">0 (latest close $47,297.52)</td></tr></tbody></table>
 
 Closes above $90,000 by calendar year
 | Year | Days above | Days in data | Share |
 | --- | --- | --- | --- |
 | 2024 | 47 | 366 | 12.8% |
 | 2025 | 284 | 365 | 77.8% |
-| 2026 | 17 | 341 | 5.0% |
+| 2026 | 17 | 342 | 5.0% |
 
 Other levels (same data)
 | Closed above | Days | Share | Most recent |
@@ -43,7 +43,7 @@ A day counts when that day’s Yahoo Finance BTC-USD close is above $90,000. Tod
 
 ### How many days has Bitcoin closed above $90,000?
 
-348 of 4,465 completed daily closes from September 17, 2014 to December 7, 2026 (7.8%), using Yahoo Finance BTC-USD daily closes.
+348 of 4,466 completed daily closes from September 17, 2014 to December 8, 2026 (7.8%), using Yahoo Finance BTC-USD daily closes.
 
 ### When did Bitcoin first close above $90,000?
 
