@@ -2,19 +2,19 @@
  "country": "dolar-chile",
  "currency": "CLP",
  "base": "USD",
- "source": "mindicador.cl (dólar observado, Banco Central de Chile)",
- "label": "Dólar observado (Banco Central de Chile)",
- "updated": "2026-12-10T03:00:00.000Z",
+ "source": "cl.dolarapi.com",
+ "label": "Dólar de cierre de mercado",
+ "updated": "2026-12-10T20:06:37.467Z",
  "rates": {
   "ref": {
    "compra": null,
-   "venta": 1024.18,
-   "f": "2026-12-10T03:00:00.000Z"
+   "venta": 1022.35,
+   "f": "2026-12-10T20:06:37.467Z"
   },
   "mercado": {
-   "compra": 1021.25,
-   "venta": 1023.05,
-   "f": "2026-12-09T20:06:31.996Z"
+   "compra": 1039.92,
+   "venta": 1041.72,
+   "f": "2026-12-10T20:06:37.467Z"
   }
  }
 }

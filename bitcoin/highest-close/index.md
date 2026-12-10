@@ -1,8 +1,8 @@
 ---
 title: "Bitcoin’s Highest Close Ever: $124,752.53 on October 6, 2025"
-description: "Bitcoin’s highest daily close is $124,752.53 on Oct 6, 2025 (Yahoo Finance BTC-USD). As of Dec 8, 2026: 428 days since, latest close $47,297.52, 62.1% below it."
+description: "Bitcoin’s highest daily close is $124,752.53 on Oct 6, 2025 (Yahoo Finance BTC-USD). As of Dec 9, 2026: 429 days since, latest close $50,420.13, 59.6% below it."
 url: "https://andresblitz.com/bitcoin/highest-close/"
-last_updated: "2026-12-09"
+last_updated: "2026-12-10"
 lang: "en"
 ---
 
@@ -12,13 +12,13 @@ Markets · Bitcoin
 
 # Bitcoin’s highest close ever
 
-Bitcoin’s highest daily close is **$124,752.53** on October 6, 2025. As of December 8, 2026, that was **428 days** ago, and the latest close of $47,297.52 is 62.1% below it. This counts closing prices only, not intraday highs.
+Bitcoin’s highest daily close is **$124,752.53** on October 6, 2025. As of December 9, 2026, that was **429 days** ago, and the latest close of $50,420.13 is 59.6% below it. This counts closing prices only, not intraday highs.
 
 ## Highest daily close (Yahoo Finance BTC-USD)
 
 $124,752.53 October 6, 2025
 
-<table class="bt"><caption>As of December 8, 2026 (last completed close)</caption><tbody><tr><th scope="row">Highest close</th><td class="n">$124,752.53</td></tr><tr><th scope="row">Date of highest close</th><td class="n">October 6, 2025</td></tr><tr><th scope="row">Days since the highest close</th><td class="n">428</td></tr><tr><th scope="row">Latest close</th><td class="n">$47,297.52 (December 8, 2026)</td></tr><tr><th scope="row">Latest close vs. highest close</th><td class="n">62.1% below ($77,455.01)</td></tr><tr><th scope="row">Lowest close in the record</th><td class="n">$178.10 (January 14, 2015)</td></tr></tbody></table>
+<table class="bt"><caption>As of December 9, 2026 (last completed close)</caption><tbody><tr><th scope="row">Highest close</th><td class="n">$124,752.53</td></tr><tr><th scope="row">Date of highest close</th><td class="n">October 6, 2025</td></tr><tr><th scope="row">Days since the highest close</th><td class="n">429</td></tr><tr><th scope="row">Latest close</th><td class="n">$50,420.13 (December 9, 2026)</td></tr><tr><th scope="row">Latest close vs. highest close</th><td class="n">59.6% below ($74,332.40)</td></tr><tr><th scope="row">Lowest close in the record</th><td class="n">$178.10 (January 14, 2015)</td></tr></tbody></table>
 
 Ten highest daily closes
 | Rank | Date | Close (USD) |
@@ -63,7 +63,7 @@ $124,752.53 on October 6, 2025, using Yahoo Finance BTC-USD daily closes since S
 
 ### How many days since Bitcoin’s highest close?
 
-428 days as of December 8, 2026. The latest close then was $47,297.52, 62.1% below the high.
+429 days as of December 9, 2026. The latest close then was $50,420.13, 59.6% below the high.
 
 ### Why is this lower than the all-time high I see elsewhere?
 
