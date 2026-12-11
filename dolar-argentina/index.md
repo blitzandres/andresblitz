@@ -42,7 +42,7 @@ Compra $ 1.752,00
 
 $ 1.749,64
 
-Compra $ 1.745,52
+Compra $ 1.745,71
 
 ### Dólar tarjeta
 
@@ -50,7 +50,7 @@ $ 2.151,50
 
 Compra $ 2.086,50
 
-Fuente: dolarapi.com, actualizado 10 dic 2026, 6:02 p. m. (hora de Buenos Aires)
+Fuente: dolarapi.com, actualizado 11 dic 2026, 2:47 a. m. (hora de Buenos Aires)
 
 ## Conversor de pesos a dólares (ARS ↔ USD)
 
