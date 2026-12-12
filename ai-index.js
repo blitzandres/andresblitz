@@ -163,7 +163,7 @@ export const site = {
       "kind": "page",
       "lang": "es",
       "summary": "Calculadora histórica: si guardaste bolívares, pesos o soles hace N meses, cuánto valen hoy en dólares (USD/USDT) frente a haberlos cambiado ese día. Datos con fuente y fecha, sin proyecciones.",
-      "last_updated": "2026-12-10",
+      "last_updated": "2026-12-11",
       "topics": [
         "ahorro en dólares",
         "devaluación",
@@ -199,7 +199,7 @@ export const site = {
       "kind": "page",
       "lang": "en",
       "summary": "Bitcoin has closed above $100,000 on 217 of 4,468 days since Sep 17, 2014 (4.9%). First close above: Dec 8, 2024. Most recent: Nov 12, 2025. Yahoo Finance BTC-USD daily closes.",
-      "last_updated": "2026-12-10",
+      "last_updated": "2026-12-11",
       "topics": [
         "Bitcoin",
         "days above $100,000",
@@ -215,7 +215,7 @@ export const site = {
       "kind": "page",
       "lang": "en",
       "summary": "Bitcoin has closed above $50,000 on 1,169 of 4,468 days since Sep 17, 2014 (26.2%). First close above: Feb 17, 2021. Most recent: Dec 9, 2026. Yahoo Finance BTC-USD daily closes.",
-      "last_updated": "2026-12-10",
+      "last_updated": "2026-12-11",
       "topics": [
         "Bitcoin",
         "days above $50,000",
@@ -231,7 +231,7 @@ export const site = {
       "kind": "page",
       "lang": "en",
       "summary": "Bitcoin has closed above $70,000 on 631 of 4,468 days since Sep 17, 2014 (14.1%). First close above: Mar 11, 2024. Most recent: Nov 12, 2026. Yahoo Finance BTC-USD daily closes.",
-      "last_updated": "2026-12-10",
+      "last_updated": "2026-12-11",
       "topics": [
         "Bitcoin",
         "days above $70,000",
@@ -247,7 +247,7 @@ export const site = {
       "kind": "page",
       "lang": "en",
       "summary": "Bitcoin has closed above $90,000 on 348 of 4,468 days since Sep 17, 2014 (7.8%). First close above: Nov 13, 2024. Most recent: Jan 19, 2026. Yahoo Finance BTC-USD daily closes.",
-      "last_updated": "2026-12-10",
+      "last_updated": "2026-12-11",
       "topics": [
         "Bitcoin",
         "days above $90,000",
@@ -263,7 +263,7 @@ export const site = {
       "kind": "page",
       "lang": "en",
       "summary": "How many days Bitcoin closed in each $10,000 USD bracket, year by year from Sep 17, 2014 to Dec 10, 2026, with each year’s low, high and most common range. Yahoo Finance BTC-USD daily closes.",
-      "last_updated": "2026-12-10",
+      "last_updated": "2026-12-11",
       "topics": [
         "Bitcoin",
         "days per price bracket by year",
@@ -279,7 +279,7 @@ export const site = {
       "kind": "page",
       "lang": "es",
       "summary": "Cuántos días cerró el bitcoin en cada rango de US$10.000 desde el 17 de septiembre de 2014: 4.468 cierres diarios de Yahoo Finance (BTC-USD). Tabla, último cierre y fuentes.",
-      "last_updated": "2026-12-10",
+      "last_updated": "2026-12-11",
       "topics": [
         "bitcoin",
         "días en cada precio",
@@ -296,7 +296,7 @@ export const site = {
       "kind": "page",
       "lang": "en",
       "summary": "Bitcoin’s highest daily close is $124,752.53 on Oct 6, 2025 (Yahoo Finance BTC-USD). As of Dec 10, 2026: 430 days since, latest close $46,876.63, 62.4% below it.",
-      "last_updated": "2026-12-10",
+      "last_updated": "2026-12-11",
       "topics": [
         "Bitcoin",
         "highest close",
@@ -313,7 +313,7 @@ export const site = {
       "kind": "page",
       "lang": "en",
       "summary": "Days Bitcoin spent at each USD price since 2014, in $2k, $3k, $4k, $5k, $10k or $15k brackets. BTC/USD close history. Prices in US dollars, usable from any country.",
-      "last_updated": "2026-12-10",
+      "last_updated": "2026-12-11",
       "topics": [
         "Bitcoin",
         "BTC/USD",
@@ -332,7 +332,7 @@ export const site = {
       "kind": "page",
       "lang": "es",
       "summary": "Calcula cuánto llega al retirar o enviar USDT, USDC o Bitcoin por TRC20, ERC20, BEP20, Solana, Lightning o la red de Bitcoin: comisión en %, valor en bolívares, pesos, soles o dólares y comparación con una remesa.",
-      "last_updated": "2026-12-10",
+      "last_updated": "2026-12-11",
       "topics": [
         "comisión cripto",
         "comisión de retiro",
@@ -352,7 +352,7 @@ export const site = {
       "kind": "page",
       "lang": "es",
       "summary": "Convierte Bitcoin, satoshis, Ethereum, USDT y otras criptomonedas a bolívares, pesos argentinos (oficial y blue), colombianos, mexicanos y chilenos, soles, dólares y dólares canadienses, y al revés. Fuente y hora de cada tasa.",
-      "last_updated": "2026-12-10",
+      "last_updated": "2026-12-11",
       "topics": [
         "convertidor cripto",
         "bitcoin a bolívares",
@@ -371,7 +371,7 @@ export const site = {
       "kind": "page",
       "lang": "es-AR",
       "summary": "Cotización del dólar hoy en Argentina: oficial, blue, MEP, contado con liquidación, cripto y tarjeta, con conversor de pesos a dólares y explicación de cada tipo de cambio.",
-      "last_updated": "2026-12-10",
+      "last_updated": "2026-12-11",
       "topics": [
         "Dólar hoy",
         "dólar blue",
@@ -424,7 +424,7 @@ export const site = {
       "kind": "page",
       "lang": "es",
       "summary": "Precio del USDT en el mercado P2P en bolívares, pesos argentinos y pesos colombianos (mediana), con la brecha frente a la tasa BCV, el dólar oficial y la TRM, fuente y hora de cada dato.",
-      "last_updated": "2026-12-10",
+      "last_updated": "2026-12-11",
       "topics": [
         "dólar cripto",
         "USDT",
@@ -462,7 +462,7 @@ export const site = {
       "kind": "page",
       "lang": "es-PE",
       "summary": "Tipo de cambio del dólar hoy en Perú en soles (S/), con la fuente indicada en cada actualización, explicación del tipo de cambio interbancario y conversor de soles a dólares.",
-      "last_updated": "2026-12-10",
+      "last_updated": "2026-12-11",
       "topics": [
         "tipo de cambio",
         "dólar hoy",
@@ -480,7 +480,7 @@ export const site = {
       "kind": "page",
       "lang": "es",
       "summary": "Calcula cuánto recibe tu familiar y cuánto te cuesta realmente un envío de dinero desde Canadá o EE. UU. a Venezuela, Colombia, México, Argentina, Perú o Chile: comisión más margen sobre la tasa de referencia.",
-      "last_updated": "2026-12-10",
+      "last_updated": "2026-12-11",
       "topics": [
         "enviar dinero",
         "remesas",
@@ -816,7 +816,7 @@ export const site = {
       "kind": "page",
       "lang": "es",
       "summary": "Convierte tu salario mensual o anual en bolívares, pesos colombianos, mexicanos, argentinos (oficial y blue), soles, pesos chilenos o dólares canadienses a dólares estadounidenses con tasas de referencia actualizadas.",
-      "last_updated": "2026-12-10",
+      "last_updated": "2026-12-11",
       "topics": [
         "salario en dólares",
         "sueldo en dólares",
@@ -960,6 +960,6 @@ export const site = {
       "summary": "Weinstein Stage Matrix is a Pine Script indicator by Andrés Blitz that classifies charts into Stan Weinstein's four stages on a weekly-first 30-period MA engine. Demo uses synthetic prices."
     }
   ],
-  "generated": "2026-12-11"
+  "generated": "2026-12-12"
 };
 export default site;
