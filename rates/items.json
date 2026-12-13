@@ -1,5 +1,71 @@
 [
  {
+  "guid": "usdt-ar:2026-12-13T08:06:56.000Z:1756.1575",
+  "key": "usdt-ar",
+  "title": "Argentina: USDT P2P (ARS)",
+  "value": 1756.1575,
+  "unit": "ARS por USDT",
+  "extra": "brecha +6.11 % vs. Dólar oficial",
+  "source": "CriptoYa (mediana P2P)",
+  "time": "2026-12-13T08:06:56.000Z",
+  "url": "https://andresblitz.com/dolar-cripto/"
+ },
+ {
+  "guid": "usdt-ve:2026-12-13T08:06:56.000Z:1092.27",
+  "key": "usdt-ve",
+  "title": "Venezuela: USDT P2P (VES)",
+  "value": 1092.27,
+  "unit": "VES por USDT",
+  "extra": "brecha +22.83 % vs. Tasa BCV",
+  "source": "CriptoYa (mediana P2P)",
+  "time": "2026-12-13T08:06:56.000Z",
+  "url": "https://andresblitz.com/dolar-cripto/"
+ },
+ {
+  "guid": "usdt-co:2026-12-13T08:06:52.000Z:3478.2875",
+  "key": "usdt-co",
+  "title": "Colombia: USDT P2P (COP)",
+  "value": 3478.2875,
+  "unit": "COP por USDT",
+  "extra": "brecha -0.82 % vs. TRM",
+  "source": "CriptoYa (mediana P2P)",
+  "time": "2026-12-13T08:06:52.000Z",
+  "url": "https://andresblitz.com/dolar-cripto/"
+ },
+ {
+  "guid": "bitcoin:2026-12-13T08:06:45.000Z:48588",
+  "key": "bitcoin",
+  "title": "Bitcoin (BTC/USD)",
+  "value": 48588,
+  "unit": "USD",
+  "change24h": 2.34,
+  "extra": "CAD 69944",
+  "source": "CoinGecko",
+  "time": "2026-12-13T08:06:45.000Z",
+  "url": "https://www.coingecko.com/es/monedas/bitcoin",
+  "fetched": "2026-12-13T08:07:00.057Z"
+ },
+ {
+  "guid": "dolar-argentina-blue:2026-12-13T04:16:00.000Z:1680",
+  "key": "dolar-argentina-blue",
+  "title": "Argentina: Dólar blue",
+  "value": 1680,
+  "unit": "ARS por USD",
+  "source": "dolarapi.com",
+  "time": "2026-12-13T04:16:00.000Z",
+  "url": "https://andresblitz.com/dolar-argentina/"
+ },
+ {
+  "guid": "dolar-peru:2026-12-13T00:02:32.000Z:3.470577",
+  "key": "dolar-peru",
+  "title": "Perú: Dólar de referencia (mercado internacional)",
+  "value": 3.470577,
+  "unit": "PEN por USD",
+  "source": "open.er-api.com (ExchangeRate-API, tasa de mercado de referencia)",
+  "time": "2026-12-13T00:02:32.000Z",
+  "url": "https://andresblitz.com/dolar-peru/"
+ },
+ {
   "guid": "usdt-co:2026-12-12T19:30:22.000Z:3471.9725",
   "key": "usdt-co",
   "title": "Colombia: USDT P2P (COP)",
@@ -469,66 +535,5 @@
   "source": "dolarapi.com",
   "time": "2026-12-10T02:50:00.000Z",
   "url": "https://andresblitz.com/dolar-argentina/"
- },
- {
-  "guid": "dolar-peru:2026-12-10T00:02:32.000Z:3.465758",
-  "key": "dolar-peru",
-  "title": "Perú: Dólar de referencia (mercado internacional)",
-  "value": 3.465758,
-  "unit": "PEN por USD",
-  "source": "open.er-api.com (ExchangeRate-API, tasa de mercado de referencia)",
-  "time": "2026-12-10T00:02:32.000Z",
-  "url": "https://andresblitz.com/dolar-peru/"
- },
- {
-  "guid": "usdcad:2026-12-09T20:30:00.000Z:1.4288",
-  "key": "usdcad",
-  "title": "USD/CAD (Banco de Canadá)",
-  "value": 1.4288,
-  "unit": "CAD por USD",
-  "source": "Bank of Canada Valet API (FXUSDCAD)",
-  "time": "2026-12-09T20:30:00.000Z",
-  "url": "https://www.bankofcanada.ca/rates/exchange/daily-exchange-rates/"
- },
- {
-  "guid": "dolar-argentina:2026-12-09T18:55:00.000Z:1650",
-  "key": "dolar-argentina",
-  "title": "Argentina: Dólar oficial",
-  "value": 1650,
-  "unit": "ARS por USD",
-  "source": "dolarapi.com",
-  "time": "2026-12-09T18:55:00.000Z",
-  "url": "https://andresblitz.com/dolar-argentina/"
- },
- {
-  "guid": "dolar-mexico:2026-12-09T18:00:00.000Z:19.759",
-  "key": "dolar-mexico",
-  "title": "México: Tipo de cambio FIX (Banxico)",
-  "value": 19.759,
-  "unit": "MXN por USD",
-  "source": "mx.dolarapi.com (FIX de Banxico)",
-  "time": "2026-12-09T18:00:00.000Z",
-  "url": "https://andresblitz.com/dolar-mexico/"
- },
- {
-  "guid": "boc-policy:2026-12-09T16:00:00.000Z:2.5",
-  "key": "boc-policy",
-  "title": "Tasa de política: Banco de Canadá",
-  "value": 2.5,
-  "unit": "%",
-  "source": "Bank of Canada Valet API (V39079)",
-  "time": "2026-12-09T16:00:00.000Z",
-  "url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/"
- },
- {
-  "guid": "fed-funds-target:2026-12-09T16:00:00.000Z:3,75–4,00",
-  "key": "fed-funds-target",
-  "title": "Tasa de política: Reserva Federal (rango objetivo)",
-  "value": "3,75–4,00",
-  "unit": "%",
-  "extra": "EFFR 3.89%",
-  "source": "Federal Reserve Bank of New York Markets API (EFFR)",
-  "time": "2026-12-09T16:00:00.000Z",
-  "url": "https://www.newyorkfed.org/markets/reference-rates/effr"
  }
 ]

@@ -477,7 +477,7 @@ Your email is only used for what you sign up for, and it is never sold or shared
 
 ---
 title: "How Many Days Has Bitcoin Closed Above $100,000? (217 Days)"
-description: "Bitcoin has closed above $100,000 on 217 of 4,469 days since Sep 17, 2014 (4.9%). First close above: Dec 8, 2024. Most recent: Nov 12, 2025. Yahoo Finance BTC-USD daily closes."
+description: "Bitcoin has closed above $100,000 on 217 of 4,470 days since Sep 17, 2014 (4.9%). First close above: Dec 8, 2024. Most recent: Nov 12, 2025. Yahoo Finance BTC-USD daily closes."
 url: "https://andresblitz.com/bitcoin/above-100k/"
 last_updated: "2026-12-12"
 lang: "en"
@@ -489,13 +489,13 @@ Markets · Bitcoin
 
 # How many days has Bitcoin closed above $100,000?
 
-**217 days.** Bitcoin closed above $100,000 on 217 of the 4,469 completed daily closes since September 17, 2014, which is 4.9% of all days. The first close above $100,000 was $101,236.02 on December 8, 2024; the most recent was $101,663.19 on November 12, 2025. The latest close, $46,930.45 on December 11, 2026, is 53.1% below $100,000.
+**217 days.** Bitcoin closed above $100,000 on 217 of the 4,470 completed daily closes since September 17, 2014, which is 4.9% of all days. The first close above $100,000 was $101,236.02 on December 8, 2024; the most recent was $101,663.19 on November 12, 2025. The latest close, $47,602.06 on December 12, 2026, is 52.4% below $100,000.
 
 ## Days Bitcoin closed above $100,000
 
-217 of 4,469 days · 4.9%
+217 of 4,470 days · 4.9%
 
-<table class="bt"><caption>Bitcoin daily closes above $100,000, September 17, 2014 – December 11, 2026</caption><tbody><tr><th scope="row">Days closed above $100,000</th><td class="n">217</td></tr><tr><th scope="row">Share of all completed days</th><td class="n">4.9%</td></tr><tr><th scope="row">Days in the record</th><td class="n">4,469</td></tr><tr><th scope="row">First close above</th><td class="n">December 8, 2024 ($101,236.02)</td></tr><tr><th scope="row">Most recent close above</th><td class="n">November 12, 2025 ($101,663.19)</td></tr><tr><th scope="row">Longest run of closes above</th><td class="n">189 days (May 8, 2025 – Nov 12, 2025)</td></tr><tr><th scope="row">Current run above</th><td class="n">0 (latest close $46,930.45)</td></tr></tbody></table>
+<table class="bt"><caption>Bitcoin daily closes above $100,000, September 17, 2014 – December 12, 2026</caption><tbody><tr><th scope="row">Days closed above $100,000</th><td class="n">217</td></tr><tr><th scope="row">Share of all completed days</th><td class="n">4.9%</td></tr><tr><th scope="row">Days in the record</th><td class="n">4,470</td></tr><tr><th scope="row">First close above</th><td class="n">December 8, 2024 ($101,236.02)</td></tr><tr><th scope="row">Most recent close above</th><td class="n">November 12, 2025 ($101,663.19)</td></tr><tr><th scope="row">Longest run of closes above</th><td class="n">189 days (May 8, 2025 – Nov 12, 2025)</td></tr><tr><th scope="row">Current run above</th><td class="n">0 (latest close $47,602.06)</td></tr></tbody></table>
 
 Closes above $100,000 by calendar year
 | Year | Days above | Days in data | Share |
@@ -519,7 +519,7 @@ A day counts when that day’s Yahoo Finance BTC-USD close is above $100,000. To
 
 ### How many days has Bitcoin closed above $100,000?
 
-217 of 4,469 completed daily closes from September 17, 2014 to December 11, 2026 (4.9%), using Yahoo Finance BTC-USD daily closes.
+217 of 4,470 completed daily closes from September 17, 2014 to December 12, 2026 (4.9%), using Yahoo Finance BTC-USD daily closes.
 
 ### When did Bitcoin first close above $100,000?
 
@@ -547,7 +547,7 @@ Source: [Yahoo Finance BTC-USD](https://finance.yahoo.com/quote/BTC-USD/) daily 
 
 ---
 title: "How Many Days Has Bitcoin Closed Above $50,000? (1,169 Days)"
-description: "Bitcoin has closed above $50,000 on 1,169 of 4,469 days since Sep 17, 2014 (26.2%). First close above: Feb 17, 2021. Most recent: Dec 9, 2026. Yahoo Finance BTC-USD daily closes."
+description: "Bitcoin has closed above $50,000 on 1,169 of 4,470 days since Sep 17, 2014 (26.2%). First close above: Feb 17, 2021. Most recent: Dec 9, 2026. Yahoo Finance BTC-USD daily closes."
 url: "https://andresblitz.com/bitcoin/above-50k/"
 last_updated: "2026-12-12"
 lang: "en"
@@ -559,13 +559,13 @@ Markets · Bitcoin
 
 # How many days has Bitcoin closed above $50,000?
 
-**1,169 days.** Bitcoin closed above $50,000 on 1,169 of the 4,469 completed daily closes since September 17, 2014, which is 26.2% of all days. The first close above $50,000 was $52,149.01 on February 17, 2021; the most recent was $50,420.13 on December 9, 2026. The latest close, $46,930.45 on December 11, 2026, is 6.1% below $50,000.
+**1,169 days.** Bitcoin closed above $50,000 on 1,169 of the 4,470 completed daily closes since September 17, 2014, which is 26.2% of all days. The first close above $50,000 was $52,149.01 on February 17, 2021; the most recent was $50,420.13 on December 9, 2026. The latest close, $47,602.06 on December 12, 2026, is 4.8% below $50,000.
 
 ## Days Bitcoin closed above $50,000
 
-1,169 of 4,469 days · 26.2%
+1,169 of 4,470 days · 26.2%
 
-<table class="bt"><caption>Bitcoin daily closes above $50,000, September 17, 2014 – December 11, 2026</caption><tbody><tr><th scope="row">Days closed above $50,000</th><td class="n">1,169</td></tr><tr><th scope="row">Share of all completed days</th><td class="n">26.2%</td></tr><tr><th scope="row">Days in the record</th><td class="n">4,469</td></tr><tr><th scope="row">First close above</th><td class="n">February 17, 2021 ($52,149.01)</td></tr><tr><th scope="row">Most recent close above</th><td class="n">December 9, 2026 ($50,420.13)</td></tr><tr><th scope="row">Longest run of closes above</th><td class="n">1,024 days (Feb 14, 2024 – Dec 3, 2026)</td></tr><tr><th scope="row">Current run above</th><td class="n">0 (latest close $46,930.45)</td></tr></tbody></table>
+<table class="bt"><caption>Bitcoin daily closes above $50,000, September 17, 2014 – December 12, 2026</caption><tbody><tr><th scope="row">Days closed above $50,000</th><td class="n">1,169</td></tr><tr><th scope="row">Share of all completed days</th><td class="n">26.2%</td></tr><tr><th scope="row">Days in the record</th><td class="n">4,470</td></tr><tr><th scope="row">First close above</th><td class="n">February 17, 2021 ($52,149.01)</td></tr><tr><th scope="row">Most recent close above</th><td class="n">December 9, 2026 ($50,420.13)</td></tr><tr><th scope="row">Longest run of closes above</th><td class="n">1,024 days (Feb 14, 2024 – Dec 3, 2026)</td></tr><tr><th scope="row">Current run above</th><td class="n">0 (latest close $47,602.06)</td></tr></tbody></table>
 
 Closes above $50,000 by calendar year
 | Year | Days above | Days in data | Share |
@@ -573,7 +573,7 @@ Closes above $50,000 by calendar year
 | 2021 | 144 | 365 | 39.5% |
 | 2024 | 322 | 366 | 88.0% |
 | 2025 | 365 | 365 | 100.0% |
-| 2026 | 338 | 345 | 98.0% |
+| 2026 | 338 | 346 | 97.7% |
 
 Other levels (same data)
 | Closed above | Days | Share | Most recent |
@@ -591,7 +591,7 @@ A day counts when that day’s Yahoo Finance BTC-USD close is above $50,000. Tod
 
 ### How many days has Bitcoin closed above $50,000?
 
-1,169 of 4,469 completed daily closes from September 17, 2014 to December 11, 2026 (26.2%), using Yahoo Finance BTC-USD daily closes.
+1,169 of 4,470 completed daily closes from September 17, 2014 to December 12, 2026 (26.2%), using Yahoo Finance BTC-USD daily closes.
 
 ### When did Bitcoin first close above $50,000?
 
@@ -619,7 +619,7 @@ Source: [Yahoo Finance BTC-USD](https://finance.yahoo.com/quote/BTC-USD/) daily 
 
 ---
 title: "How Many Days Has Bitcoin Closed Above $70,000? (631 Days)"
-description: "Bitcoin has closed above $70,000 on 631 of 4,469 days since Sep 17, 2014 (14.1%). First close above: Mar 11, 2024. Most recent: Nov 12, 2026. Yahoo Finance BTC-USD daily closes."
+description: "Bitcoin has closed above $70,000 on 631 of 4,470 days since Sep 17, 2014 (14.1%). First close above: Mar 11, 2024. Most recent: Nov 12, 2026. Yahoo Finance BTC-USD daily closes."
 url: "https://andresblitz.com/bitcoin/above-70k/"
 last_updated: "2026-12-12"
 lang: "en"
@@ -631,20 +631,20 @@ Markets · Bitcoin
 
 # How many days has Bitcoin closed above $70,000?
 
-**631 days.** Bitcoin closed above $70,000 on 631 of the 4,469 completed daily closes since September 17, 2014, which is 14.1% of all days. The first close above $70,000 was $72,123.91 on March 11, 2024; the most recent was $71,342.97 on November 12, 2026. The latest close, $46,930.45 on December 11, 2026, is 33.0% below $70,000.
+**631 days.** Bitcoin closed above $70,000 on 631 of the 4,470 completed daily closes since September 17, 2014, which is 14.1% of all days. The first close above $70,000 was $72,123.91 on March 11, 2024; the most recent was $71,342.97 on November 12, 2026. The latest close, $47,602.06 on December 12, 2026, is 32.0% below $70,000.
 
 ## Days Bitcoin closed above $70,000
 
-631 of 4,469 days · 14.1%
+631 of 4,470 days · 14.1%
 
-<table class="bt"><caption>Bitcoin daily closes above $70,000, September 17, 2014 – December 11, 2026</caption><tbody><tr><th scope="row">Days closed above $70,000</th><td class="n">631</td></tr><tr><th scope="row">Share of all completed days</th><td class="n">14.1%</td></tr><tr><th scope="row">Days in the record</th><td class="n">4,469</td></tr><tr><th scope="row">First close above</th><td class="n">March 11, 2024 ($72,123.91)</td></tr><tr><th scope="row">Most recent close above</th><td class="n">November 12, 2026 ($71,342.97)</td></tr><tr><th scope="row">Longest run of closes above</th><td class="n">456 days (Nov 6, 2024 – Feb 4, 2026)</td></tr><tr><th scope="row">Current run above</th><td class="n">0 (latest close $46,930.45)</td></tr></tbody></table>
+<table class="bt"><caption>Bitcoin daily closes above $70,000, September 17, 2014 – December 12, 2026</caption><tbody><tr><th scope="row">Days closed above $70,000</th><td class="n">631</td></tr><tr><th scope="row">Share of all completed days</th><td class="n">14.1%</td></tr><tr><th scope="row">Days in the record</th><td class="n">4,470</td></tr><tr><th scope="row">First close above</th><td class="n">March 11, 2024 ($72,123.91)</td></tr><tr><th scope="row">Most recent close above</th><td class="n">November 12, 2026 ($71,342.97)</td></tr><tr><th scope="row">Longest run of closes above</th><td class="n">456 days (Nov 6, 2024 – Feb 4, 2026)</td></tr><tr><th scope="row">Current run above</th><td class="n">0 (latest close $47,602.06)</td></tr></tbody></table>
 
 Closes above $70,000 by calendar year
 | Year | Days above | Days in data | Share |
 | --- | --- | --- | --- |
 | 2024 | 73 | 366 | 19.9% |
 | 2025 | 365 | 365 | 100.0% |
-| 2026 | 193 | 345 | 55.9% |
+| 2026 | 193 | 346 | 55.8% |
 
 Other levels (same data)
 | Closed above | Days | Share | Most recent |
@@ -662,7 +662,7 @@ A day counts when that day’s Yahoo Finance BTC-USD close is above $70,000. Tod
 
 ### How many days has Bitcoin closed above $70,000?
 
-631 of 4,469 completed daily closes from September 17, 2014 to December 11, 2026 (14.1%), using Yahoo Finance BTC-USD daily closes.
+631 of 4,470 completed daily closes from September 17, 2014 to December 12, 2026 (14.1%), using Yahoo Finance BTC-USD daily closes.
 
 ### When did Bitcoin first close above $70,000?
 
@@ -690,7 +690,7 @@ Source: [Yahoo Finance BTC-USD](https://finance.yahoo.com/quote/BTC-USD/) daily 
 
 ---
 title: "How Many Days Has Bitcoin Closed Above $90,000? (348 Days)"
-description: "Bitcoin has closed above $90,000 on 348 of 4,469 days since Sep 17, 2014 (7.8%). First close above: Nov 13, 2024. Most recent: Jan 19, 2026. Yahoo Finance BTC-USD daily closes."
+description: "Bitcoin has closed above $90,000 on 348 of 4,470 days since Sep 17, 2014 (7.8%). First close above: Nov 13, 2024. Most recent: Jan 19, 2026. Yahoo Finance BTC-USD daily closes."
 url: "https://andresblitz.com/bitcoin/above-90k/"
 last_updated: "2026-12-12"
 lang: "en"
@@ -702,20 +702,20 @@ Markets · Bitcoin
 
 # How many days has Bitcoin closed above $90,000?
 
-**348 days.** Bitcoin closed above $90,000 on 348 of the 4,469 completed daily closes since September 17, 2014, which is 7.8% of all days. The first close above $90,000 was $90,584.16 on November 13, 2024; the most recent was $92,553.59 on January 19, 2026. The latest close, $46,930.45 on December 11, 2026, is 47.9% below $90,000.
+**348 days.** Bitcoin closed above $90,000 on 348 of the 4,470 completed daily closes since September 17, 2014, which is 7.8% of all days. The first close above $90,000 was $90,584.16 on November 13, 2024; the most recent was $92,553.59 on January 19, 2026. The latest close, $47,602.06 on December 12, 2026, is 47.1% below $90,000.
 
 ## Days Bitcoin closed above $90,000
 
-348 of 4,469 days · 7.8%
+348 of 4,470 days · 7.8%
 
-<table class="bt"><caption>Bitcoin daily closes above $90,000, September 17, 2014 – December 11, 2026</caption><tbody><tr><th scope="row">Days closed above $90,000</th><td class="n">348</td></tr><tr><th scope="row">Share of all completed days</th><td class="n">7.8%</td></tr><tr><th scope="row">Days in the record</th><td class="n">4,469</td></tr><tr><th scope="row">First close above</th><td class="n">November 13, 2024 ($90,584.16)</td></tr><tr><th scope="row">Most recent close above</th><td class="n">January 19, 2026 ($92,553.59)</td></tr><tr><th scope="row">Longest run of closes above</th><td class="n">212 days (Apr 22, 2025 – Nov 19, 2025)</td></tr><tr><th scope="row">Current run above</th><td class="n">0 (latest close $46,930.45)</td></tr></tbody></table>
+<table class="bt"><caption>Bitcoin daily closes above $90,000, September 17, 2014 – December 12, 2026</caption><tbody><tr><th scope="row">Days closed above $90,000</th><td class="n">348</td></tr><tr><th scope="row">Share of all completed days</th><td class="n">7.8%</td></tr><tr><th scope="row">Days in the record</th><td class="n">4,470</td></tr><tr><th scope="row">First close above</th><td class="n">November 13, 2024 ($90,584.16)</td></tr><tr><th scope="row">Most recent close above</th><td class="n">January 19, 2026 ($92,553.59)</td></tr><tr><th scope="row">Longest run of closes above</th><td class="n">212 days (Apr 22, 2025 – Nov 19, 2025)</td></tr><tr><th scope="row">Current run above</th><td class="n">0 (latest close $47,602.06)</td></tr></tbody></table>
 
 Closes above $90,000 by calendar year
 | Year | Days above | Days in data | Share |
 | --- | --- | --- | --- |
 | 2024 | 47 | 366 | 12.8% |
 | 2025 | 284 | 365 | 77.8% |
-| 2026 | 17 | 345 | 4.9% |
+| 2026 | 17 | 346 | 4.9% |
 
 Other levels (same data)
 | Closed above | Days | Share | Most recent |
@@ -733,7 +733,7 @@ A day counts when that day’s Yahoo Finance BTC-USD close is above $90,000. Tod
 
 ### How many days has Bitcoin closed above $90,000?
 
-348 of 4,469 completed daily closes from September 17, 2014 to December 11, 2026 (7.8%), using Yahoo Finance BTC-USD daily closes.
+348 of 4,470 completed daily closes from September 17, 2014 to December 12, 2026 (7.8%), using Yahoo Finance BTC-USD daily closes.
 
 ### When did Bitcoin first close above $90,000?
 
@@ -761,7 +761,7 @@ Source: [Yahoo Finance BTC-USD](https://finance.yahoo.com/quote/BTC-USD/) daily 
 
 ---
 title: "Bitcoin Days in Each $10,000 Price Bracket by Year (2014–2026)"
-description: "How many days Bitcoin closed in each $10,000 USD bracket, year by year from Sep 17, 2014 to Dec 11, 2026, with each year’s low, high and most common range. Yahoo Finance BTC-USD daily closes."
+description: "How many days Bitcoin closed in each $10,000 USD bracket, year by year from Sep 17, 2014 to Dec 12, 2026, with each year’s low, high and most common range. Yahoo Finance BTC-USD daily closes."
 url: "https://andresblitz.com/bitcoin/by-year/"
 last_updated: "2026-12-12"
 lang: "en"
@@ -773,7 +773,7 @@ Markets · Bitcoin
 
 # Bitcoin days in each $10,000 bracket, by year
 
-Each row is a calendar year and each column a $10,000 price range; the number is how many days that year Bitcoin closed inside the range. 2014 starts on September 17, 2014, the first day of the Yahoo Finance series, and 2026 runs through December 11, 2026 (345 days so far), with most of its closes in the $60k–$70k range.
+Each row is a calendar year and each column a $10,000 price range; the number is how many days that year Bitcoin closed inside the range. 2014 starts on September 17, 2014, the first day of the Yahoo Finance series, and 2026 runs through December 12, 2026 (346 days so far), with most of its closes in the $60k–$70k range.
 
 ## Days per $10,000 bracket per year
 
@@ -792,7 +792,7 @@ Days Bitcoin closed in each $10,000 USD bracket, by calendar year (“·” = no
 | 2023 | · | 13 | 249 | 75 | 28 | · | · | · | · | · | · | · | · | **365** |
 | 2024 | · | · | · | 3 | 41 | 58 | 191 | 21 | 5 | 38 | 9 | · | · | **366** |
 | 2025 | · | · | · | · | · | · | · | 5 | 76 | 76 | 103 | 95 | 10 | **365** |
-| 2026 | · | · | · | · | 7 | 14 | 131 | 109 | 67 | 17 | · | · | · | **345** |
+| 2026 | · | · | · | · | 8 | 14 | 131 | 109 | 67 | 17 | · | · | · | **346** |
 
 Each year at a glance (daily closes, USD)
 | Year | Days | Low | High | Last | Most common range |
@@ -809,9 +809,9 @@ Each year at a glance (daily closes, USD)
 | 2023 | 365 | $16,625 | $44,167 | $42,265 | $20k–$30k (249 d) |
 | 2024 | 366 | $39,507 | $106,141 | $93,429 | $60k–$70k (191 d) |
 | 2025 | 365 | $76,272 | $124,753 | $87,509 | $100k–$110k (103 d) |
-| 2026 | 345 | $43,018 | $96,929 | $46,930 | $60k–$70k (131 d) |
+| 2026 | 346 | $43,018 | $96,929 | $47,602 | $60k–$70k (131 d) |
 
-2014 is partial (from September 17, 2014) and 2026 is year to date (through December 11, 2026). “Last” is the year’s final close, or the latest close for the current year.
+2014 is partial (from September 17, 2014) and 2026 is year to date (through December 12, 2026). “Last” is the year’s final close, or the latest close for the current year.
 
 **Reference only.** Historical prices from public sources, which may be delayed. This is not financial advice: no buy or sell buttons, signals, predictions or affiliate links.
 
@@ -843,7 +843,7 @@ Source: [Yahoo Finance BTC-USD](https://finance.yahoo.com/quote/BTC-USD/) daily 
 
 ---
 title: "Días del bitcoin en cada precio: historial en dólares desde 2014"
-description: "Cuántos días cerró el bitcoin en cada rango de US$10.000 desde el 17 de septiembre de 2014: 4.469 cierres diarios de Yahoo Finance (BTC-USD). Tabla, último cierre y fuentes."
+description: "Cuántos días cerró el bitcoin en cada rango de US$10.000 desde el 17 de septiembre de 2014: 4.470 cierres diarios de Yahoo Finance (BTC-USD). Tabla, último cierre y fuentes."
 url: "https://andresblitz.com/bitcoin/es/"
 last_updated: "2026-12-12"
 lang: "es"
@@ -855,13 +855,13 @@ Mercados · Bitcoin
 
 # Días del bitcoin en cada precio
 
-En pocas palabras: el bitcoin tiene 4.469 cierres diarios registrados desde el 17 de septiembre de 2014. Esta página los agrupa por rangos de precio en dólares y cuenta los días de cada rango: el 44,1 % de esos días cerró por debajo de US$10.000 y en 217 días cerró por encima de US$100.000. Es solo un registro del pasado, sin pronósticos.
+En pocas palabras: el bitcoin tiene 4.470 cierres diarios registrados desde el 17 de septiembre de 2014. Esta página los agrupa por rangos de precio en dólares y cuenta los días de cada rango: el 44,1 % de esos días cerró por debajo de US$10.000 y en 217 días cerró por encima de US$100.000. Es solo un registro del pasado, sin pronósticos.
 
 ## Días que el bitcoin cerró en cada rango de US$10.000
 
-Último cierre: **US$46.930,45** el 11 de diciembre de 2026 ([Yahoo Finance BTC-USD](https://finance.yahoo.com/quote/BTC-USD/)). Cierre más alto: US$124.752,53 el 6 de octubre de 2025.
+Último cierre: **US$47.602,06** el 12 de diciembre de 2026 ([Yahoo Finance BTC-USD](https://finance.yahoo.com/quote/BTC-USD/)). Cierre más alto: US$124.752,53 el 6 de octubre de 2025.
 
-Días por cierre diario, rangos de US$10.000 (17 de septiembre de 2014 – 11 de diciembre de 2026, 4.469 días completos)
+Días por cierre diario, rangos de US$10.000 (17 de septiembre de 2014 – 12 de diciembre de 2026, 4.470 días completos)
 | Rango de precio (USD) | Días | Porcentaje | Barra |
 | --- | --- | --- | --- |
 | US$120.000–US$130.000 | 10 | 0,2 % |  |
@@ -872,7 +872,7 @@ Días por cierre diario, rangos de US$10.000 (17 de septiembre de 2014 – 11 de
 | US$70.000–US$80.000 | 135 | 3,0 % |  |
 | US$60.000–US$70.000 | 362 | 8,1 % |  |
 | US$50.000–US$60.000 | 176 | 3,9 % |  |
-| US$40.000–US$50.000 (último cierre) | 265 | 5,9 % |  |
+| US$40.000–US$50.000 (último cierre) | 266 | 6,0 % |  |
 | US$30.000–US$40.000 | 250 | 5,6 % |  |
 | US$20.000–US$30.000 | 382 | 8,5 % |  |
 | US$10.000–US$20.000 | 431 | 9,6 % |  |
@@ -886,7 +886,7 @@ Cada día completo cuenta una vez, en el rango que contiene su cierre diario (d�
 
 ### ¿Qué muestra esta tabla?
 
-Cuántos días cerró el bitcoin dentro de cada rango de US$10.000, desde el 17 de septiembre de 2014 hasta el 11 de diciembre de 2026, con los cierres diarios BTC-USD de Yahoo Finance.
+Cuántos días cerró el bitcoin dentro de cada rango de US$10.000, desde el 17 de septiembre de 2014 hasta el 12 de diciembre de 2026, con los cierres diarios BTC-USD de Yahoo Finance.
 
 ### ¿Los precios están en dólares?
 
@@ -914,7 +914,7 @@ Fuente: [Yahoo Finance BTC-USD](https://finance.yahoo.com/quote/BTC-USD/) cierre
 
 ---
 title: "Bitcoin’s Highest Close Ever: $124,752.53 on October 6, 2025"
-description: "Bitcoin’s highest daily close is $124,752.53 on Oct 6, 2025 (Yahoo Finance BTC-USD). As of Dec 11, 2026: 431 days since, latest close $46,930.45, 62.4% below it."
+description: "Bitcoin’s highest daily close is $124,752.53 on Oct 6, 2025 (Yahoo Finance BTC-USD). As of Dec 12, 2026: 432 days since, latest close $47,602.06, 61.8% below it."
 url: "https://andresblitz.com/bitcoin/highest-close/"
 last_updated: "2026-12-12"
 lang: "en"
@@ -926,13 +926,13 @@ Markets · Bitcoin
 
 # Bitcoin’s highest close ever
 
-Bitcoin’s highest daily close is **$124,752.53** on October 6, 2025. As of December 11, 2026, that was **431 days** ago, and the latest close of $46,930.45 is 62.4% below it. This counts closing prices only, not intraday highs.
+Bitcoin’s highest daily close is **$124,752.53** on October 6, 2025. As of December 12, 2026, that was **432 days** ago, and the latest close of $47,602.06 is 61.8% below it. This counts closing prices only, not intraday highs.
 
 ## Highest daily close (Yahoo Finance BTC-USD)
 
 $124,752.53 October 6, 2025
 
-<table class="bt"><caption>As of December 11, 2026 (last completed close)</caption><tbody><tr><th scope="row">Highest close</th><td class="n">$124,752.53</td></tr><tr><th scope="row">Date of highest close</th><td class="n">October 6, 2025</td></tr><tr><th scope="row">Days since the highest close</th><td class="n">431</td></tr><tr><th scope="row">Latest close</th><td class="n">$46,930.45 (December 11, 2026)</td></tr><tr><th scope="row">Latest close vs. highest close</th><td class="n">62.4% below ($77,822.08)</td></tr><tr><th scope="row">Lowest close in the record</th><td class="n">$178.10 (January 14, 2015)</td></tr></tbody></table>
+<table class="bt"><caption>As of December 12, 2026 (last completed close)</caption><tbody><tr><th scope="row">Highest close</th><td class="n">$124,752.53</td></tr><tr><th scope="row">Date of highest close</th><td class="n">October 6, 2025</td></tr><tr><th scope="row">Days since the highest close</th><td class="n">432</td></tr><tr><th scope="row">Latest close</th><td class="n">$47,602.06 (December 12, 2026)</td></tr><tr><th scope="row">Latest close vs. highest close</th><td class="n">61.8% below ($77,150.47)</td></tr><tr><th scope="row">Lowest close in the record</th><td class="n">$178.10 (January 14, 2015)</td></tr></tbody></table>
 
 Ten highest daily closes
 | Rank | Date | Close (USD) |
@@ -977,7 +977,7 @@ $124,752.53 on October 6, 2025, using Yahoo Finance BTC-USD daily closes since S
 
 ### How many days since Bitcoin’s highest close?
 
-431 days as of December 11, 2026. The latest close then was $46,930.45, 62.4% below the high.
+432 days as of December 12, 2026. The latest close then was $47,602.06, 61.8% below the high.
 
 ### Why is this lower than the all-time high I see elsewhere?
 
@@ -1013,11 +1013,11 @@ Markets · Bitcoin
 
 # Bitcoin: days spent at each price
 
-In plain English: Bitcoin has 4,469 daily closes on record since September 17, 2014, and this page sorts every one of them into US-dollar price ranges and counts the days in each. That shows where the price has actually spent its time: 44.1% of those days closed below $10,000, and 265 closed in the $40k–$50k range where the last close sits. It is a record of the past only, with no forecasts.
+In plain English: Bitcoin has 4,470 daily closes on record since September 17, 2014, and this page sorts every one of them into US-dollar price ranges and counts the days in each. That shows where the price has actually spent its time: 44.1% of those days closed below $10,000, and 266 closed in the $40k–$50k range where the last close sits. It is a record of the past only, with no forecasts.
 
 How many days has Bitcoin spent at each price? This chart splits the BTC/USD price into equal brackets and counts the days Bitcoin closed inside each one, from September 17, 2014. Pick a bracket size of $2,000, $3,000, $4,000, $5,000, $10,000 or $15,000. Today counts at the live price, so its bar can move while the day is still open. Prices are in US dollars and the chart can be used from any country.
 
-History starts **September 17, 2014** and runs through **December 11, 2026** (4,469 completed daily closes). With $10,000 brackets, Bitcoin closed most often between **$0 and $10k** (1,972 days). Highest close $124,752.53 on October 6, 2025. History baked Dec 12, 2026, 11:30 a.m. PT.
+History starts **September 17, 2014** and runs through **December 12, 2026** (4,470 completed daily closes). With $10,000 brackets, Bitcoin closed most often between **$0 and $10k** (1,972 days). Highest close $124,752.53 on October 6, 2025. History baked Dec 13, 2026, 12:06 a.m. PT.
 
  
 
@@ -1025,13 +1025,13 @@ History starts **September 17, 2014** and runs through **December 11, 2026** (4,
 
 Yahoo Finance BTC-USD daily closes
 
-Last close: **$46,930.45** on December 11, 2026 ([Yahoo Finance BTC-USD](https://finance.yahoo.com/quote/BTC-USD/)).
+Last close: **$47,602.06** on December 12, 2026 ([Yahoo Finance BTC-USD](https://finance.yahoo.com/quote/BTC-USD/)).
 
 Bitcoin now (BTC/USD)—Live price loads in your browser.
 
 Bracket size: **$10,000** 
 
-Days by daily close, $10,000 brackets (September 17, 2014 – December 11, 2026, 4,469 completed days)
+Days by daily close, $10,000 brackets (September 17, 2014 – December 12, 2026, 4,470 completed days)
 | Price bracket (USD) | Days | Share | First reached |
 | --- | --- | --- | --- |
 | $120k–$130k | 10 | 0.2% | August 12, 2025 (2024–now) |
@@ -1042,7 +1042,7 @@ Days by daily close, $10,000 brackets (September 17, 2014 – December 11, 2026,
 | $70k–$80k | 135 | 3.0% | March 11, 2024 (2020–2024) |
 | $60k–$70k | 362 | 8.1% | March 13, 2021 (2020–2024) |
 | $50k–$60k | 176 | 3.9% | February 17, 2021 (2020–2024) |
-| $40k–$50k | 265 | 5.9% | January 8, 2021 (2020–2024) |
+| $40k–$50k | 266 | 6.0% | January 8, 2021 (2020–2024) |
 | $30k–$40k | 250 | 5.6% | January 2, 2021 (2020–2024) |
 | $20k–$30k | 382 | 8.5% | December 16, 2020 (2020–2024) |
 | $10k–$20k | 431 | 9.6% | November 28, 2017 (2016–2020) |
@@ -1244,7 +1244,7 @@ lang: "es"
 
 # Convertidor cripto a bolívares, pesos y dólares
 
-Bitcoin, sats, Ethereum, USDT y otras criptomonedas ↔ VES, ARS (oficial y blue), COP, MXN, PEN, CLP, USD y CAD con tasas de referencia. Actualizado 12 dic 2026, 19:30 UTC.
+Bitcoin, sats, Ethereum, USDT y otras criptomonedas ↔ VES, ARS (oficial y blue), COP, MXN, PEN, CLP, USD y CAD con tasas de referencia. Actualizado 13 dic 2026, 8:07 UTC.
 
 Referencial, no es asesoría financiera.
 
@@ -1260,15 +1260,15 @@ Activa JavaScript para usar el convertidor; abajo está la tabla de referencia.
 
 | Moneda | Valor | Tasa usada |
 | --- | --- | --- |
-| Bolívares (tasa BCV) | 42.444.155 VES | Banco Central de Venezuela vía ve.dolarapi.com |
-| Pesos argentinos (oficial) | 78.993.150 ARS | dolarapi.com |
-| Pesos argentinos (blue) | 80.186.400 ARS | dolarapi.com |
-| Pesos colombianos (TRM) | 167.392.451 COP | datos.gov.co (Superintendencia Financiera) |
-| Pesos mexicanos (FIX) | 950.887 MXN | mx.dolarapi.com (FIX de Banxico) |
-| Soles peruanos | 165.538,28 PEN | open.er-api.com (ExchangeRate-API, tasa de mercado de referencia) |
-| Pesos chilenos | 49.118.466 CLP | mindicador.cl (dólar observado, Banco Central de Chile) |
-| Dólares estadounidenses | 47.730 USD | — |
-| Dólares canadienses | 68.592,78 CAD | Bank of Canada Valet API (FXUSDCAD) |
+| Bolívares (tasa BCV) | 43.207.137 VES | Banco Central de Venezuela vía ve.dolarapi.com |
+| Pesos argentinos (oficial) | 80.413.140 ARS | dolarapi.com |
+| Pesos argentinos (blue) | 81.627.840 ARS | dolarapi.com |
+| Pesos colombianos (TRM) | 170.401.517 COP | datos.gov.co (Superintendencia Financiera) |
+| Pesos mexicanos (FIX) | 967.980 MXN | mx.dolarapi.com (FIX de Banxico) |
+| Soles peruanos | 168.628,4 PEN | open.er-api.com (ExchangeRate-API, tasa de mercado de referencia) |
+| Pesos chilenos | 50.001.425 CLP | mindicador.cl (dólar observado, Banco Central de Chile) |
+| Dólares estadounidenses | 48.588 USD | — |
+| Dólares canadienses | 69.825,81 CAD | Bank of Canada Valet API (FXUSDCAD) |
 
 Historial del bitcoin: [días en cada precio desde 2014](https://andresblitz.com/bitcoin/es/), con el [gráfico interactivo por rangos de precio](https://andresblitz.com/bitcoin/) (en inglés).
 
@@ -1353,9 +1353,9 @@ Compra $ 1.758,90
 
 ### Dólar cripto (USDT)
 
-$ 1.756,06
+$ 1.759,95
 
-Compra $ 1.751,65
+Compra $ 1.753,23
 
 ### Dólar tarjeta
 
@@ -1363,7 +1363,7 @@ $ 2.151,50
 
 Compra $ 2.086,50
 
-Fuente: dolarapi.com, actualizado 12 dic 2026, 3:05 p. m. (hora de Buenos Aires)
+Fuente: dolarapi.com, actualizado 13 dic 2026, 1:16 a. m. (hora de Buenos Aires)
 
 ## Conversor de pesos a dólares (ARS ↔ USD)
 
@@ -1620,13 +1620,13 @@ lang: "es"
 
 # Dólar cripto hoy: USDT P2P vs. tasa oficial
 
-Precio mediano del USDT en el mercado entre personas (P2P) en Venezuela, Argentina y Colombia, y su brecha con la tasa oficial. Actualizado 12 dic, 19:30 UTC.
+Precio mediano del USDT en el mercado entre personas (P2P) en Venezuela, Argentina y Colombia, y su brecha con la tasa oficial. Actualizado 13 dic, 08:06 UTC.
 
 Referencial, no es asesoría financiera.
 
--   En Venezuela, USDT está 23,4 % sobre la tasa BCV hoy, más alto que la semana pasada (22,1 %).
--   En Argentina, USDT está 6,0 % sobre el dólar oficial hoy, más bajo que la semana pasada (7,7 %).
--   En Colombia, USDT está 1,0 % bajo la TRM hoy, casi igual que la semana pasada (-0,7 %).
+-   En Venezuela, USDT está 22,8 % sobre la tasa BCV hoy, más alto que la semana pasada (21,7 %).
+-   En Argentina, USDT está 6,1 % sobre el dólar oficial hoy, más bajo que la semana pasada (7,6 %).
+-   En Colombia, USDT está 0,8 % bajo la TRM hoy, casi igual que la semana pasada (-0,8 %).
 
   
 
@@ -1638,7 +1638,7 @@ USDT/VES
 
 USDT P2P
 
-1.097,07
+1.092,27
 
 lo que se paga por un dólar digital entre personas
 
@@ -1650,11 +1650,11 @@ la referencia de bancos y trámites
 
 Brecha
 
-+23,37 %
++22,83 %
 
 cuánto más cuesta el dólar fuera del canal oficial
 
-[CriptoYa (mediana P2P)](https://criptoya.com/)12 dic, 19:30 UTCOficial: Banco Central de Venezuela vía ve.dolarapi.com
+[CriptoYa (mediana P2P)](https://criptoya.com/)13 dic, 08:06 UTCOficial: Banco Central de Venezuela vía ve.dolarapi.com
 
 ### Argentina
 
@@ -1662,7 +1662,7 @@ USDT/ARS
 
 USDT P2P
 
-1.753,76
+1.756,16
 
 lo que se paga por un dólar digital entre personas
 
@@ -1674,11 +1674,11 @@ la referencia de bancos y trámites
 
 Brecha
 
-+5,97 %
++6,11 %
 
 cuánto más cuesta el dólar fuera del canal oficial
 
-[CriptoYa (mediana P2P)](https://criptoya.com/)12 dic, 19:30 UTCOficial: dolarapi.com
+[CriptoYa (mediana P2P)](https://criptoya.com/)13 dic, 08:06 UTCOficial: dolarapi.com
 
 ### Colombia
 
@@ -1686,7 +1686,7 @@ USDT/COP
 
 USDT P2P
 
-3.471,97
+3.478,29
 
 lo que se paga por un dólar digital entre personas
 
@@ -1698,11 +1698,11 @@ la referencia de bancos y trámites
 
 Brecha
 
-\-1,00 %
+\-0,82 %
 
 cuánto más cuesta el dólar fuera del canal oficial
 
-[CriptoYa (mediana P2P)](https://criptoya.com/)12 dic, 19:30 UTCOficial: datos.gov.co (Superintendencia Financiera)
+[CriptoYa (mediana P2P)](https://criptoya.com/)13 dic, 08:06 UTCOficial: datos.gov.co (Superintendencia Financiera)
 
 ## Brecha USDT vs. oficial, últimos 7 días (%)
 
@@ -1713,26 +1713,26 @@ Cada punto es una actualización (se actualiza varias veces al día). La tabla t
 USDT P2P frente a la tasa oficial
 | País | USDT P2P | Oficial | Brecha | Fuente y hora |
 | --- | --- | --- | --- | --- |
-| Venezuela VES | 1.097,07 | [889,26](https://andresblitz.com/tasa-bcv/) Tasa BCV | +23,37 % | CriptoYa (mediana P2P) · 12 dic, 19:30 UTC  
+| Venezuela VES | 1.092,27 | [889,26](https://andresblitz.com/tasa-bcv/) Tasa BCV | +22,83 % | CriptoYa (mediana P2P) · 13 dic, 08:06 UTC  
 Oficial: Banco Central de Venezuela vía ve.dolarapi.com · 30 oct, 04:00 UTC |
-| Argentina ARS | 1.753,76 | [1.655,00](https://andresblitz.com/dolar-argentina/) Dólar oficial | +5,97 % | CriptoYa (mediana P2P) · 12 dic, 19:30 UTC  
-Oficial: dolarapi.com · 11 dic, 18:05 UTC |
-| Colombia COP | 3.471,97 | [3.507,07](https://andresblitz.com/dolar-colombia/) TRM | \-1,00 % | CriptoYa (mediana P2P) · 12 dic, 19:30 UTC  
+| Argentina ARS | 1.756,16 | [1.655,00](https://andresblitz.com/dolar-argentina/) Dólar oficial | +6,11 % | CriptoYa (mediana P2P) · 13 dic, 08:06 UTC  
+Oficial: dolarapi.com · 11 dic, 18:55 UTC |
+| Colombia COP | 3.478,29 | [3.507,07](https://andresblitz.com/dolar-colombia/) TRM | \-0,82 % | CriptoYa (mediana P2P) · 13 dic, 08:06 UTC  
 Oficial: datos.gov.co (Superintendencia Financiera) · 12 dic, 05:00 UTC |
 
 ## Bitcoin y otras criptomonedas (USD)
 
 | Moneda | USD | 24 h |
 | --- | --- | --- |
-| BTC | 47.451,00 | +1,65 % |
-| ETH | 1.462,35 | +1,42 % |
-| USDT | 0,9997 | +0,03 % |
-| USDC | 0,9999 | +0,02 % |
-| SOL | 57,49 | +2,31 % |
-| XRP | 0,7798 | +1,65 % |
-| BNB | 449,74 | +1,34 % |
+| BTC | 47.730,00 | +2,25 % |
+| ETH | 1.492,02 | +2,26 % |
+| USDT | 0,9997 | 0,00 % |
+| USDC | 0,9998 | \-0,01 % |
+| SOL | 58,23 | +0,60 % |
+| XRP | 0,7933 | +1,93 % |
+| BNB | 456,47 | +1,81 % |
 
-Precios: [CoinGecko](https://www.coingecko.com/es) · actualizado 12 dic, 19:30 UTC.
+Precios: [CoinGecko](https://www.coingecko.com/es) · actualizado 13 dic, 08:06 UTC.
 
 Historial del bitcoin: [días en cada precio desde 2014](https://andresblitz.com/bitcoin/es/), con el [gráfico interactivo por rangos de precio](https://andresblitz.com/bitcoin/) (en inglés).
 
@@ -1882,9 +1882,9 @@ Cuántos soles (PEN) cuesta un dólar estadounidense hoy, con la fuente de cada 
 
 ### Dólar de referencia (mercado internacional)
 
-$ 3.4682
+$ 3.4706
 
-soles por 1 dólar · fecha 11 de diciembre de 2026
+soles por 1 dólar · fecha 12 de diciembre de 2026
 
 ### Mercado · compra
 
@@ -1898,7 +1898,7 @@ lo que pagan por un dólar
 
 lo que cuesta un dólar
 
-Fuente: open.er-api.com (ExchangeRate-API, tasa de mercado de referencia), actualizado 11 dic. 2026, 7:02 p. m. (hora de Lima)
+Fuente: open.er-api.com (ExchangeRate-API, tasa de mercado de referencia), actualizado 12 dic. 2026, 7:02 p. m. (hora de Lima)
 
 ## Conversor de soles a dólares (PEN ↔ USD)
 
