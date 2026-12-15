@@ -2,7 +2,7 @@
 title: "Dólar hoy en Chile: dólar observado y conversor de pesos"
 description: "Dólar observado de hoy en Chile según el Banco Central, precio de compra y venta en el mercado y conversor de pesos chilenos a dólares."
 url: "https://andresblitz.com/dolar-chile/"
-last_updated: "2026-12-13"
+last_updated: "2026-12-14"
 lang: "es-CL"
 ---
 
@@ -22,17 +22,17 @@ pesos por 1 dólar · fecha 14 de diciembre de 2026
 
 ### Mercado · compra
 
-$ 1.028,09
+$ 1.031,77
 
 lo que pagan por un dólar
 
 ### Mercado · venta
 
-$ 1.029,89
+$ 1.032,67
 
 lo que cuesta un dólar
 
-Fuente: cl.dolarapi.com, actualizado 14-12-2026, 9:06 a. m. (hora de Chile)
+Fuente: cl.dolarapi.com, actualizado 14-12-2026, 5:07 p. m. (hora de Chile)
 
 ## Conversor de pesos chilenos a dólares (CLP ↔ USD)
 
