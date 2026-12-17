@@ -14,25 +14,25 @@ El tipo de cambio FIX que publica el Banco de México y una cotización de merca
 
 ## Dólar hoy en México: FIX de Banxico y precio de ventanilla
 
-### Tipo de cambio FIX (Banxico)
+### Dólar de referencia (mercado internacional)
 
-$ 19.9660
+$ 19.9577
 
 pesos por 1 dólar · fecha 16 de diciembre de 2026
 
 ### Mercado · compra
 
-$ 19.9615
+—
 
 lo que pagan por un dólar
 
 ### Mercado · venta
 
-$ 19.9680
+—
 
 lo que cuesta un dólar
 
-Fuente: mx.dolarapi.com (FIX de Banxico), actualizado 16 dic 2026, 12:00 p.m. (hora del centro de México)
+Fuente: open.er-api.com (ExchangeRate-API, tasa de mercado de referencia), actualizado 16 dic 2026, 6:02 p.m. (hora del centro de México)
 
 ## Conversor de pesos mexicanos a dólares (MXN ↔ USD)
 

@@ -22,17 +22,17 @@ pesos por 1 dólar · fecha 17 de diciembre de 2026
 
 ### Mercado · compra
 
-$ 1.014,58
+$ 1.008,55
 
 lo que pagan por un dólar
 
 ### Mercado · venta
 
-$ 1.017,65
+$ 1.009,85
 
 lo que cuesta un dólar
 
-Fuente: mindicador.cl (dólar observado, Banco Central de Chile), actualizado 17-12-2026, 12:00 a. m. (hora de Chile)
+Fuente: mindicador.cl (dólar observado, Banco Central de Chile), actualizado 17-12-2026, 9:06 a. m. (hora de Chile)
 
 ## Conversor de pesos chilenos a dólares (CLP ↔ USD)
 
