@@ -1,6 +1,6 @@
 {
  "feed": "https://andresblitz.com/rates/feed.xml",
- "generated": "2026-12-17T03:27:56.377Z",
+ "generated": "2026-12-17T10:25:12.986Z",
  "skipped": [],
  "series": {
   "dolar-argentina": {
@@ -61,41 +61,41 @@
   },
   "usdt-ve": {
    "title": "Venezuela: USDT P2P (VES)",
-   "value": 1062.2475,
+   "value": 1061.4975,
    "unit": "VES por USDT",
-   "extra": "brecha +19.45 % vs. Tasa BCV",
+   "extra": "brecha +19.37 % vs. Tasa BCV",
    "source": "CriptoYa (mediana P2P)",
-   "time": "2026-12-17T03:27:40.000Z",
+   "time": "2026-12-17T10:25:05.000Z",
    "url": "https://andresblitz.com/dolar-cripto/"
   },
   "usdt-ar": {
    "title": "Argentina: USDT P2P (ARS)",
-   "value": 1747.77,
+   "value": 1745.625,
    "unit": "ARS por USDT",
-   "extra": "brecha +6.25 % vs. Dólar oficial",
+   "extra": "brecha +6.12 % vs. Dólar oficial",
    "source": "CriptoYa (mediana P2P)",
-   "time": "2026-12-17T03:27:25.000Z",
+   "time": "2026-12-17T10:24:59.000Z",
    "url": "https://andresblitz.com/dolar-cripto/"
   },
   "usdt-co": {
    "title": "Colombia: USDT P2P (COP)",
-   "value": 3458.6525,
+   "value": 3461.6425,
    "unit": "COP por USDT",
-   "extra": "brecha -0.5 % vs. TRM",
+   "extra": "brecha -0.42 % vs. TRM",
    "source": "CriptoYa (mediana P2P)",
-   "time": "2026-12-17T03:27:48.000Z",
+   "time": "2026-12-17T10:25:02.000Z",
    "url": "https://andresblitz.com/dolar-cripto/"
   },
   "bitcoin": {
    "title": "Bitcoin (BTC/USD)",
-   "value": 44804,
+   "value": 45171,
    "unit": "USD",
-   "change24h": 0.27,
-   "extra": "CAD 64813",
+   "change24h": 3.04,
+   "extra": "CAD 65273",
    "source": "CoinGecko",
-   "time": "2026-12-17T03:26:38.000Z",
+   "time": "2026-12-17T10:24:26.000Z",
    "url": "https://www.coingecko.com/es/monedas/bitcoin",
-   "fetched": "2026-12-17T03:27:54.570Z"
+   "fetched": "2026-12-17T10:25:09.797Z"
   },
   "usdcad": {
    "title": "USD/CAD (Banco de Canadá)",
@@ -118,7 +118,7 @@
    "value": 4,
    "unit": "%",
    "source": "Bank of England Database (IUDBEDR)",
-   "time": "2026-12-15T12:00:00.000Z",
+   "time": "2026-12-16T12:00:00.000Z",
    "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate"
   },
   "fed-funds-target": {

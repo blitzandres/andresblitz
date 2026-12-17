@@ -1,6 +1,6 @@
 ---
 title: "How Many Days Has Bitcoin Closed Above $70,000? (631 Days)"
-description: "Bitcoin has closed above $70,000 on 631 of 4,473 days since Sep 17, 2014 (14.1%). First close above: Mar 11, 2024. Most recent: Nov 12, 2026. Yahoo Finance BTC-USD daily closes."
+description: "Bitcoin has closed above $70,000 on 631 of 4,474 days since Sep 17, 2014 (14.1%). First close above: Mar 11, 2024. Most recent: Nov 12, 2026. Yahoo Finance BTC-USD daily closes."
 url: "https://andresblitz.com/bitcoin/above-70k/"
 last_updated: "2026-12-16"
 lang: "en"
@@ -12,20 +12,20 @@ Markets · Bitcoin
 
 # How many days has Bitcoin closed above $70,000?
 
-**631 days.** Bitcoin closed above $70,000 on 631 of the 4,473 completed daily closes since September 17, 2014, which is 14.1% of all days. The first close above $70,000 was $72,123.91 on March 11, 2024; the most recent was $71,342.97 on November 12, 2026. The latest close, $44,234.39 on December 15, 2026, is 36.8% below $70,000.
+**631 days.** Bitcoin closed above $70,000 on 631 of the 4,474 completed daily closes since September 17, 2014, which is 14.1% of all days. The first close above $70,000 was $72,123.91 on March 11, 2024; the most recent was $71,342.97 on November 12, 2026. The latest close, $43,988.54 on December 16, 2026, is 37.2% below $70,000.
 
 ## Days Bitcoin closed above $70,000
 
-631 of 4,473 days · 14.1%
+631 of 4,474 days · 14.1%
 
-<table class="bt"><caption>Bitcoin daily closes above $70,000, September 17, 2014 – December 15, 2026</caption><tbody><tr><th scope="row">Days closed above $70,000</th><td class="n">631</td></tr><tr><th scope="row">Share of all completed days</th><td class="n">14.1%</td></tr><tr><th scope="row">Days in the record</th><td class="n">4,473</td></tr><tr><th scope="row">First close above</th><td class="n">March 11, 2024 ($72,123.91)</td></tr><tr><th scope="row">Most recent close above</th><td class="n">November 12, 2026 ($71,342.97)</td></tr><tr><th scope="row">Longest run of closes above</th><td class="n">456 days (Nov 6, 2024 – Feb 4, 2026)</td></tr><tr><th scope="row">Current run above</th><td class="n">0 (latest close $44,234.39)</td></tr></tbody></table>
+<table class="bt"><caption>Bitcoin daily closes above $70,000, September 17, 2014 – December 16, 2026</caption><tbody><tr><th scope="row">Days closed above $70,000</th><td class="n">631</td></tr><tr><th scope="row">Share of all completed days</th><td class="n">14.1%</td></tr><tr><th scope="row">Days in the record</th><td class="n">4,474</td></tr><tr><th scope="row">First close above</th><td class="n">March 11, 2024 ($72,123.91)</td></tr><tr><th scope="row">Most recent close above</th><td class="n">November 12, 2026 ($71,342.97)</td></tr><tr><th scope="row">Longest run of closes above</th><td class="n">456 days (Nov 6, 2024 – Feb 4, 2026)</td></tr><tr><th scope="row">Current run above</th><td class="n">0 (latest close $43,988.54)</td></tr></tbody></table>
 
 Closes above $70,000 by calendar year
 | Year | Days above | Days in data | Share |
 | --- | --- | --- | --- |
 | 2024 | 73 | 366 | 19.9% |
 | 2025 | 365 | 365 | 100.0% |
-| 2026 | 193 | 349 | 55.3% |
+| 2026 | 193 | 350 | 55.1% |
 
 Other levels (same data)
 | Closed above | Days | Share | Most recent |
@@ -43,7 +43,7 @@ A day counts when that day’s Yahoo Finance BTC-USD close is above $70,000. Tod
 
 ### How many days has Bitcoin closed above $70,000?
 
-631 of 4,473 completed daily closes from September 17, 2014 to December 15, 2026 (14.1%), using Yahoo Finance BTC-USD daily closes.
+631 of 4,474 completed daily closes from September 17, 2014 to December 16, 2026 (14.1%), using Yahoo Finance BTC-USD daily closes.
 
 ### When did Bitcoin first close above $70,000?
 
