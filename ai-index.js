@@ -444,7 +444,7 @@ export const site = {
       "kind": "page",
       "lang": "es-MX",
       "summary": "Tipo de cambio FIX del Banco de México para hoy, precio de compra y venta del dólar en el mercado y conversor de pesos mexicanos a dólares.",
-      "last_updated": "2026-12-16",
+      "last_updated": "2026-12-17",
       "topics": [
         "FIX",
         "Banxico",

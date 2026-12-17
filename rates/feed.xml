@@ -6,8 +6,56 @@
 <atom:link href="https://andresblitz.com/rates/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Tipos de cambio de Venezuela, Argentina, Colombia, México, Perú y Chile, bitcoin, USD/CAD y tasas de política monetaria, con fuente y hora de cada dato.</description>
 <language>es</language>
-<lastBuildDate>Thu, 17 Dec 2026 16:51:32 GMT</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 21:05:10 GMT</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>Colombia: USDT P2P (COP): 3.443,875 COP por USDT</title>
+<link>https://andresblitz.com/dolar-cripto/</link>
+<guid isPermaLink="false">usdt-co:2026-12-17T21:05:10.000Z:3443.875</guid>
+<pubDate>Thu, 17 Dec 2026 21:05:10 GMT</pubDate>
+<description>Colombia: USDT P2P (COP): 3.443,875 COP por USDT · brecha -0.93 % vs. TRM. Fuente: CriptoYa (mediana P2P). Dato del 2026-12-17T21:05:10Z.</description>
+<source url="https://andresblitz.com/rates/feed.xml">CriptoYa (mediana P2P)</source>
+</item>
+<item>
+<title>Argentina: USDT P2P (ARS): 1.737,5 ARS por USDT</title>
+<link>https://andresblitz.com/dolar-cripto/</link>
+<guid isPermaLink="false">usdt-ar:2026-12-17T21:05:07.000Z:1737.5</guid>
+<pubDate>Thu, 17 Dec 2026 21:05:07 GMT</pubDate>
+<description>Argentina: USDT P2P (ARS): 1.737,5 ARS por USDT · brecha +5.62 % vs. Dólar oficial. Fuente: CriptoYa (mediana P2P). Dato del 2026-12-17T21:05:07Z.</description>
+<source url="https://andresblitz.com/rates/feed.xml">CriptoYa (mediana P2P)</source>
+</item>
+<item>
+<title>Venezuela: USDT P2P (VES): 1.067,375 VES por USDT</title>
+<link>https://andresblitz.com/dolar-cripto/</link>
+<guid isPermaLink="false">usdt-ve:2026-12-17T21:04:53.000Z:1067.375</guid>
+<pubDate>Thu, 17 Dec 2026 21:04:53 GMT</pubDate>
+<description>Venezuela: USDT P2P (VES): 1.067,375 VES por USDT · brecha +20.03 % vs. Tasa BCV. Fuente: CriptoYa (mediana P2P). Dato del 2026-12-17T21:04:53Z.</description>
+<source url="https://andresblitz.com/rates/feed.xml">CriptoYa (mediana P2P)</source>
+</item>
+<item>
+<title>Bitcoin (BTC/USD): 46.089 USD</title>
+<link>https://www.coingecko.com/es/monedas/bitcoin</link>
+<guid isPermaLink="false">bitcoin:2026-12-17T21:04:40.000Z:46089</guid>
+<pubDate>Thu, 17 Dec 2026 21:04:40 GMT</pubDate>
+<description>Bitcoin (BTC/USD): 46.089 USD (+5.25 % en 24 h) · CAD 66547. Fuente: CoinGecko. Dato del 2026-12-17T21:04:40Z.</description>
+<source url="https://andresblitz.com/rates/feed.xml">CoinGecko</source>
+</item>
+<item>
+<title>Argentina: Dólar blue: 1.695 ARS por USD</title>
+<link>https://andresblitz.com/dolar-argentina/</link>
+<guid isPermaLink="false">dolar-argentina-blue:2026-12-17T20:02:00.000Z:1695</guid>
+<pubDate>Thu, 17 Dec 2026 20:02:00 GMT</pubDate>
+<description>Argentina: Dólar blue: 1.695 ARS por USD. Fuente: dolarapi.com. Dato del 2026-12-17T20:02:00Z.</description>
+<source url="https://andresblitz.com/rates/feed.xml">dolarapi.com</source>
+</item>
+<item>
+<title>Argentina: Dólar oficial: 1.645 ARS por USD</title>
+<link>https://andresblitz.com/dolar-argentina/</link>
+<guid isPermaLink="false">dolar-argentina:2026-12-17T17:05:00.000Z:1645</guid>
+<pubDate>Thu, 17 Dec 2026 17:05:00 GMT</pubDate>
+<description>Argentina: Dólar oficial: 1.645 ARS por USD. Fuente: dolarapi.com. Dato del 2026-12-17T17:05:00Z.</description>
+<source url="https://andresblitz.com/rates/feed.xml">dolarapi.com</source>
+</item>
 <item>
 <title>Venezuela: USDT P2P (VES): 1.061,4997 VES por USDT</title>
 <link>https://andresblitz.com/dolar-cripto/</link>
@@ -225,6 +273,14 @@
 <source url="https://andresblitz.com/rates/feed.xml">dolarapi.com</source>
 </item>
 <item>
+<title>México: Tipo de cambio FIX (Banxico): 19,9257 MXN por USD</title>
+<link>https://andresblitz.com/dolar-mexico/</link>
+<guid isPermaLink="false">dolar-mexico:2026-12-16T18:00:00.000Z:19.9257</guid>
+<pubDate>Wed, 16 Dec 2026 18:00:00 GMT</pubDate>
+<description>México: Tipo de cambio FIX (Banxico): 19,9257 MXN por USD. Fuente: mx.dolarapi.com (FIX de Banxico). Dato del 2026-12-16T18:00:00Z.</description>
+<source url="https://andresblitz.com/rates/feed.xml">mx.dolarapi.com (FIX de Banxico)</source>
+</item>
+<item>
 <title>México: Tipo de cambio FIX (Banxico): 19,966 MXN por USD</title>
 <link>https://andresblitz.com/dolar-mexico/</link>
 <guid isPermaLink="false">dolar-mexico:2026-12-16T18:00:00.000Z:19.966</guid>
@@ -351,62 +407,6 @@
 <pubDate>Wed, 16 Dec 2026 05:00:00 GMT</pubDate>
 <description>Colombia: TRM: 3.505,18 COP por USD. Fuente: datos.gov.co (Superintendencia Financiera). Dato del 2026-12-16T05:00:00Z.</description>
 <source url="https://andresblitz.com/rates/feed.xml">datos.gov.co (Superintendencia Financiera)</source>
-</item>
-<item>
-<title>Chile: Dólar observado (Banco Central de Chile): 1.023,86 CLP por USD</title>
-<link>https://andresblitz.com/dolar-chile/</link>
-<guid isPermaLink="false">dolar-chile:2026-12-16T03:00:00.000Z:1023.86</guid>
-<pubDate>Wed, 16 Dec 2026 03:00:00 GMT</pubDate>
-<description>Chile: Dólar observado (Banco Central de Chile): 1.023,86 CLP por USD. Fuente: mindicador.cl (dólar observado, Banco Central de Chile). Dato del 2026-12-16T03:00:00Z.</description>
-<source url="https://andresblitz.com/rates/feed.xml">mindicador.cl (dólar observado, Banco Central de Chile)</source>
-</item>
-<item>
-<title>Perú: Dólar de referencia (mercado internacional): 3,479 PEN por USD</title>
-<link>https://andresblitz.com/dolar-peru/</link>
-<guid isPermaLink="false">dolar-peru:2026-12-16T00:02:31.000Z:3.478989</guid>
-<pubDate>Wed, 16 Dec 2026 00:02:31 GMT</pubDate>
-<description>Perú: Dólar de referencia (mercado internacional): 3,479 PEN por USD. Fuente: open.er-api.com (ExchangeRate-API, tasa de mercado de referencia). Dato del 2026-12-16T00:02:31Z.</description>
-<source url="https://andresblitz.com/rates/feed.xml">open.er-api.com (ExchangeRate-API, tasa de mercado de referencia)</source>
-</item>
-<item>
-<title>Argentina: Dólar blue: 1.705 ARS por USD</title>
-<link>https://andresblitz.com/dolar-argentina/</link>
-<guid isPermaLink="false">dolar-argentina-blue:2026-12-15T21:01:00.000Z:1705</guid>
-<pubDate>Tue, 15 Dec 2026 21:01:00 GMT</pubDate>
-<description>Argentina: Dólar blue: 1.705 ARS por USD. Fuente: dolarapi.com. Dato del 2026-12-15T21:01:00Z.</description>
-<source url="https://andresblitz.com/rates/feed.xml">dolarapi.com</source>
-</item>
-<item>
-<title>USD/CAD (Banco de Canadá): 1,4412 CAD por USD</title>
-<link>https://www.bankofcanada.ca/rates/exchange/daily-exchange-rates/</link>
-<guid isPermaLink="false">usdcad:2026-12-15T20:30:00.000Z:1.4412</guid>
-<pubDate>Tue, 15 Dec 2026 20:30:00 GMT</pubDate>
-<description>USD/CAD (Banco de Canadá): 1,4412 CAD por USD. Fuente: Bank of Canada Valet API (FXUSDCAD). Dato del 2026-12-15T20:30:00Z.</description>
-<source url="https://andresblitz.com/rates/feed.xml">Bank of Canada Valet API (FXUSDCAD)</source>
-</item>
-<item>
-<title>Argentina: Dólar oficial: 1.650 ARS por USD</title>
-<link>https://andresblitz.com/dolar-argentina/</link>
-<guid isPermaLink="false">dolar-argentina:2026-12-15T18:05:00.000Z:1650</guid>
-<pubDate>Tue, 15 Dec 2026 18:05:00 GMT</pubDate>
-<description>Argentina: Dólar oficial: 1.650 ARS por USD. Fuente: dolarapi.com. Dato del 2026-12-15T18:05:00Z.</description>
-<source url="https://andresblitz.com/rates/feed.xml">dolarapi.com</source>
-</item>
-<item>
-<title>México: Tipo de cambio FIX (Banxico): 19,8737 MXN por USD</title>
-<link>https://andresblitz.com/dolar-mexico/</link>
-<guid isPermaLink="false">dolar-mexico:2026-12-15T18:00:00.000Z:19.8737</guid>
-<pubDate>Tue, 15 Dec 2026 18:00:00 GMT</pubDate>
-<description>México: Tipo de cambio FIX (Banxico): 19,8737 MXN por USD. Fuente: mx.dolarapi.com (FIX de Banxico). Dato del 2026-12-15T18:00:00Z.</description>
-<source url="https://andresblitz.com/rates/feed.xml">mx.dolarapi.com (FIX de Banxico)</source>
-</item>
-<item>
-<title>Tasa de política: Banco de Canadá: 2,75 %</title>
-<link>https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/</link>
-<guid isPermaLink="false">boc-policy:2026-12-15T16:00:00.000Z:2.75</guid>
-<pubDate>Tue, 15 Dec 2026 16:00:00 GMT</pubDate>
-<description>Tasa de política: Banco de Canadá: 2,75 %. Fuente: Bank of Canada Valet API (V39079). Dato del 2026-12-15T16:00:00Z.</description>
-<source url="https://andresblitz.com/rates/feed.xml">Bank of Canada Valet API (V39079)</source>
 </item>
 </channel>
 </rss>
