@@ -1,6 +1,6 @@
 {
  "feed": "https://andresblitz.com/rates/feed.xml",
- "generated": "2026-12-18T05:49:12.803Z",
+ "generated": "2026-12-18T12:27:10.873Z",
  "skipped": [],
  "series": {
   "dolar-argentina": {
@@ -16,7 +16,7 @@
    "value": 1695,
    "unit": "ARS por USD",
    "source": "dolarapi.com",
-   "time": "2026-12-17T21:55:00.000Z",
+   "time": "2026-12-18T12:03:00.000Z",
    "url": "https://andresblitz.com/dolar-argentina/"
   },
   "dolar-colombia": {
@@ -61,41 +61,41 @@
   },
   "usdt-ve": {
    "title": "Venezuela: USDT P2P (VES)",
-   "value": 1077.365,
+   "value": 1073.3497,
    "unit": "VES por USDT",
-   "extra": "brecha +21.15 % vs. Tasa BCV",
+   "extra": "brecha +20.7 % vs. Tasa BCV",
    "source": "CriptoYa (mediana P2P)",
-   "time": "2026-12-18T05:48:50.000Z",
+   "time": "2026-12-18T12:27:03.000Z",
    "url": "https://andresblitz.com/dolar-cripto/"
   },
   "usdt-ar": {
    "title": "Argentina: USDT P2P (ARS)",
-   "value": 1742.98,
+   "value": 1741.9,
    "unit": "ARS por USDT",
-   "extra": "brecha +5.96 % vs. Dólar oficial",
+   "extra": "brecha +5.89 % vs. Dólar oficial",
    "source": "CriptoYa (mediana P2P)",
-   "time": "2026-12-18T05:49:03.000Z",
+   "time": "2026-12-18T12:26:47.000Z",
    "url": "https://andresblitz.com/dolar-cripto/"
   },
   "usdt-co": {
    "title": "Colombia: USDT P2P (COP)",
-   "value": 3433.92,
+   "value": 3435.98,
    "unit": "COP por USDT",
-   "extra": "brecha -0.74 % vs. TRM",
+   "extra": "brecha -0.68 % vs. TRM",
    "source": "CriptoYa (mediana P2P)",
-   "time": "2026-12-18T05:25:14.000Z",
+   "time": "2026-12-18T12:26:52.000Z",
    "url": "https://andresblitz.com/dolar-cripto/"
   },
   "bitcoin": {
    "title": "Bitcoin (BTC/USD)",
-   "value": 44751,
+   "value": 44505,
    "unit": "USD",
-   "change24h": -0.49,
-   "extra": "CAD 64503",
+   "change24h": -2.72,
+   "extra": "CAD 64272",
    "source": "CoinGecko",
-   "time": "2026-12-18T05:48:04.000Z",
+   "time": "2026-12-18T12:26:26.000Z",
    "url": "https://www.coingecko.com/es/monedas/bitcoin",
-   "fetched": "2026-12-18T05:49:10.256Z"
+   "fetched": "2026-12-18T12:27:06.608Z"
   },
   "usdcad": {
    "title": "USD/CAD (Banco de Canadá)",
@@ -118,7 +118,7 @@
    "value": 4,
    "unit": "%",
    "source": "Bank of England Database (IUDBEDR)",
-   "time": "2026-12-16T12:00:00.000Z",
+   "time": "2026-12-17T12:00:00.000Z",
    "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate"
   },
   "fed-funds-target": {

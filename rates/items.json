@@ -1,5 +1,61 @@
 [
  {
+  "guid": "usdt-ve:2026-12-18T12:27:03.000Z:1073.3497",
+  "key": "usdt-ve",
+  "title": "Venezuela: USDT P2P (VES)",
+  "value": 1073.3497,
+  "unit": "VES por USDT",
+  "extra": "brecha +20.7 % vs. Tasa BCV",
+  "source": "CriptoYa (mediana P2P)",
+  "time": "2026-12-18T12:27:03.000Z",
+  "url": "https://andresblitz.com/dolar-cripto/"
+ },
+ {
+  "guid": "usdt-co:2026-12-18T12:26:52.000Z:3435.98",
+  "key": "usdt-co",
+  "title": "Colombia: USDT P2P (COP)",
+  "value": 3435.98,
+  "unit": "COP por USDT",
+  "extra": "brecha -0.68 % vs. TRM",
+  "source": "CriptoYa (mediana P2P)",
+  "time": "2026-12-18T12:26:52.000Z",
+  "url": "https://andresblitz.com/dolar-cripto/"
+ },
+ {
+  "guid": "usdt-ar:2026-12-18T12:26:47.000Z:1741.9",
+  "key": "usdt-ar",
+  "title": "Argentina: USDT P2P (ARS)",
+  "value": 1741.9,
+  "unit": "ARS por USDT",
+  "extra": "brecha +5.89 % vs. Dólar oficial",
+  "source": "CriptoYa (mediana P2P)",
+  "time": "2026-12-18T12:26:47.000Z",
+  "url": "https://andresblitz.com/dolar-cripto/"
+ },
+ {
+  "guid": "bitcoin:2026-12-18T12:26:26.000Z:44505",
+  "key": "bitcoin",
+  "title": "Bitcoin (BTC/USD)",
+  "value": 44505,
+  "unit": "USD",
+  "change24h": -2.72,
+  "extra": "CAD 64272",
+  "source": "CoinGecko",
+  "time": "2026-12-18T12:26:26.000Z",
+  "url": "https://www.coingecko.com/es/monedas/bitcoin",
+  "fetched": "2026-12-18T12:27:06.608Z"
+ },
+ {
+  "guid": "dolar-argentina-blue:2026-12-18T12:03:00.000Z:1695",
+  "key": "dolar-argentina-blue",
+  "title": "Argentina: Dólar blue",
+  "value": 1695,
+  "unit": "ARS por USD",
+  "source": "dolarapi.com",
+  "time": "2026-12-18T12:03:00.000Z",
+  "url": "https://andresblitz.com/dolar-argentina/"
+ },
+ {
   "guid": "usdt-ar:2026-12-18T05:49:03.000Z:1742.98",
   "key": "usdt-ar",
   "title": "Argentina: USDT P2P (ARS)",
@@ -294,6 +350,16 @@
   "url": "https://andresblitz.com/dolar-argentina/"
  },
  {
+  "guid": "boe-bank-rate:2026-12-17T12:00:00.000Z:4",
+  "key": "boe-bank-rate",
+  "title": "Tasa de política: Banco de Inglaterra (Bank Rate)",
+  "value": 4,
+  "unit": "%",
+  "source": "Bank of England Database (IUDBEDR)",
+  "time": "2026-12-17T12:00:00.000Z",
+  "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate"
+ },
+ {
   "guid": "usdt-ve:2026-12-17T10:25:05.000Z:1061.4975",
   "key": "usdt-ve",
   "title": "Venezuela: USDT P2P (VES)",
@@ -480,65 +546,5 @@
   "source": "CriptoYa (mediana P2P)",
   "time": "2026-12-16T23:13:01.000Z",
   "url": "https://andresblitz.com/dolar-cripto/"
- },
- {
-  "guid": "dolar-argentina-blue:2026-12-16T21:05:00.000Z:1700",
-  "key": "dolar-argentina-blue",
-  "title": "Argentina: Dólar blue",
-  "value": 1700,
-  "unit": "ARS por USD",
-  "source": "dolarapi.com",
-  "time": "2026-12-16T21:05:00.000Z",
-  "url": "https://andresblitz.com/dolar-argentina/"
- },
- {
-  "guid": "usdcad:2026-12-16T20:30:00.000Z:1.447",
-  "key": "usdcad",
-  "title": "USD/CAD (Banco de Canadá)",
-  "value": 1.447,
-  "unit": "CAD por USD",
-  "source": "Bank of Canada Valet API (FXUSDCAD)",
-  "time": "2026-12-16T20:30:00.000Z",
-  "url": "https://www.bankofcanada.ca/rates/exchange/daily-exchange-rates/"
- },
- {
-  "guid": "dolar-argentina:2026-12-16T18:55:00.000Z:1645",
-  "key": "dolar-argentina",
-  "title": "Argentina: Dólar oficial",
-  "value": 1645,
-  "unit": "ARS por USD",
-  "source": "dolarapi.com",
-  "time": "2026-12-16T18:55:00.000Z",
-  "url": "https://andresblitz.com/dolar-argentina/"
- },
- {
-  "guid": "dolar-argentina:2026-12-16T18:05:00.000Z:1645",
-  "key": "dolar-argentina",
-  "title": "Argentina: Dólar oficial",
-  "value": 1645,
-  "unit": "ARS por USD",
-  "source": "dolarapi.com",
-  "time": "2026-12-16T18:05:00.000Z",
-  "url": "https://andresblitz.com/dolar-argentina/"
- },
- {
-  "guid": "dolar-mexico:2026-12-16T18:00:00.000Z:19.9257",
-  "key": "dolar-mexico",
-  "title": "México: Tipo de cambio FIX (Banxico)",
-  "value": 19.9257,
-  "unit": "MXN por USD",
-  "source": "mx.dolarapi.com (FIX de Banxico)",
-  "time": "2026-12-16T18:00:00.000Z",
-  "url": "https://andresblitz.com/dolar-mexico/"
- },
- {
-  "guid": "dolar-mexico:2026-12-16T18:00:00.000Z:19.966",
-  "key": "dolar-mexico",
-  "title": "México: Tipo de cambio FIX (Banxico)",
-  "value": 19.966,
-  "unit": "MXN por USD",
-  "source": "mx.dolarapi.com (FIX de Banxico)",
-  "time": "2026-12-16T18:00:00.000Z",
-  "url": "https://andresblitz.com/dolar-mexico/"
  }
 ]

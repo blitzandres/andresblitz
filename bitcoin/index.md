@@ -12,11 +12,11 @@ Markets · Bitcoin
 
 # Bitcoin: days spent at each price
 
-In plain English: Bitcoin has 4,474 daily closes on record since September 17, 2014, and this page sorts every one of them into US-dollar price ranges and counts the days in each. That shows where the price has actually spent its time: 44.1% of those days closed below $10,000, and 270 closed in the $40k–$50k range where the last close sits. It is a record of the past only, with no forecasts.
+In plain English: Bitcoin has 4,475 daily closes on record since September 17, 2014, and this page sorts every one of them into US-dollar price ranges and counts the days in each. That shows where the price has actually spent its time: 44.1% of those days closed below $10,000, and 271 closed in the $40k–$50k range where the last close sits. It is a record of the past only, with no forecasts.
 
 How many days has Bitcoin spent at each price? This chart splits the BTC/USD price into equal brackets and counts the days Bitcoin closed inside each one, from September 17, 2014. Pick a bracket size of $2,000, $3,000, $4,000, $5,000, $10,000 or $15,000. Today counts at the live price, so its bar can move while the day is still open. Prices are in US dollars and the chart can be used from any country.
 
-History starts **September 17, 2014** and runs through **December 16, 2026** (4,474 completed daily closes). With $10,000 brackets, Bitcoin closed most often between **$0 and $10k** (1,972 days). Highest close $124,752.53 on October 6, 2025. History baked Dec 17, 2026, 2:25 a.m. PT.
+History starts **September 17, 2014** and runs through **December 17, 2026** (4,475 completed daily closes). With $10,000 brackets, Bitcoin closed most often between **$0 and $10k** (1,972 days). Highest close $124,752.53 on October 6, 2025. History baked Dec 18, 2026, 4:27 a.m. PT.
 
  
 
@@ -24,13 +24,13 @@ History starts **September 17, 2014** and runs through **December 16, 2026** (4,
 
 Yahoo Finance BTC-USD daily closes
 
-Last close: **$43,988.54** on December 16, 2026 ([Yahoo Finance BTC-USD](https://finance.yahoo.com/quote/BTC-USD/)).
+Last close: **$44,772.54** on December 17, 2026 ([Yahoo Finance BTC-USD](https://finance.yahoo.com/quote/BTC-USD/)).
 
 Bitcoin now (BTC/USD)—Live price loads in your browser.
 
 Bracket size: **$10,000** 
 
-Days by daily close, $10,000 brackets (September 17, 2014 – December 16, 2026, 4,474 completed days)
+Days by daily close, $10,000 brackets (September 17, 2014 – December 17, 2026, 4,475 completed days)
 | Price bracket (USD) | Days | Share | First reached |
 | --- | --- | --- | --- |
 | $120k–$130k | 10 | 0.2% | August 12, 2025 (2024–now) |
@@ -41,7 +41,7 @@ Days by daily close, $10,000 brackets (September 17, 2014 – December 16, 2026,
 | $70k–$80k | 135 | 3.0% | March 11, 2024 (2020–2024) |
 | $60k–$70k | 362 | 8.1% | March 13, 2021 (2020–2024) |
 | $50k–$60k | 176 | 3.9% | February 17, 2021 (2020–2024) |
-| $40k–$50k | 270 | 6.0% | January 8, 2021 (2020–2024) |
+| $40k–$50k | 271 | 6.1% | January 8, 2021 (2020–2024) |
 | $30k–$40k | 250 | 5.6% | January 2, 2021 (2020–2024) |
 | $20k–$30k | 382 | 8.5% | December 16, 2020 (2020–2024) |
 | $10k–$20k | 431 | 9.6% | November 28, 2017 (2016–2020) |
