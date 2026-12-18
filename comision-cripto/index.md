@@ -52,12 +52,12 @@ Tasa que ofrece (VES por USD)
 
 | Prioridad | sat/vB | Envío típico (~140 vB) |
 | --- | --- | --- |
-| Rápida (~10 min) | 2 | 280 sats ≈ 0,13 USD |
-| Media (~30 min) | 1 | 140 sats ≈ 0,06 USD |
-| Normal (~1 h) | 1 | 140 sats ≈ 0,06 USD |
-| Económica | 1 | 140 sats ≈ 0,06 USD |
+| Rápida (~10 min) | 6 | 840 sats ≈ 0,38 USD |
+| Media (~30 min) | 6 | 840 sats ≈ 0,38 USD |
+| Normal (~1 h) | 4 | 560 sats ≈ 0,25 USD |
+| Económica | 2 | 280 sats ≈ 0,13 USD |
 
-Fuente: [mempool.space](https://mempool.space/), 17 dic 2026, 3:27 UTC. Solo como referencia: tu plataforma o billetera fija la comisión real, y las plataformas suelen cobrar un monto fijo distinto.
+Fuente: [mempool.space](https://mempool.space/), 18 dic 2026, 0:24 UTC. Solo como referencia: tu plataforma o billetera fija la comisión real, y las plataformas suelen cobrar un monto fijo distinto.
 
 ## Cómo se calcula
 

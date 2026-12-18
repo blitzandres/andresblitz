@@ -4,17 +4,17 @@
  "base": "USD",
  "source": "mx.dolarapi.com (FIX de Banxico)",
  "label": "Tipo de cambio FIX (Banxico)",
- "updated": "2026-12-16T18:00:00.000Z",
+ "updated": "2026-12-17T18:00:00.000Z",
  "rates": {
   "ref": {
    "compra": null,
    "venta": 19.9257,
-   "f": "2026-12-16T12:00:00-06:00"
+   "f": "2026-12-17T12:00:00-06:00"
   },
   "mercado": {
-   "compra": 19.9615,
-   "venta": 19.968,
-   "f": "2026-12-16T00:00:00.000Z"
+   "compra": 19.949,
+   "venta": 19.955,
+   "f": "2026-12-17T00:00:00.000Z"
   }
  }
 }

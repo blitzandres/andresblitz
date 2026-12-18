@@ -18,21 +18,21 @@ El tipo de cambio FIX que publica el Banco de México y una cotización de merca
 
 $ 19.9257
 
-pesos por 1 dólar · fecha 16 de diciembre de 2026
+pesos por 1 dólar · fecha 17 de diciembre de 2026
 
 ### Mercado · compra
 
-$ 19.9615
+$ 19.9490
 
 lo que pagan por un dólar
 
 ### Mercado · venta
 
-$ 19.9680
+$ 19.9550
 
 lo que cuesta un dólar
 
-Fuente: mx.dolarapi.com (FIX de Banxico), actualizado 16 dic 2026, 12:00 p.m. (hora del centro de México)
+Fuente: mx.dolarapi.com (FIX de Banxico), actualizado 17 dic 2026, 12:00 p.m. (hora del centro de México)
 
 ## Conversor de pesos mexicanos a dólares (MXN ↔ USD)
 
