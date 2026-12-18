@@ -16,41 +16,41 @@ Cotizaciones del dólar estadounidense en pesos argentinos (ARS). Valores de ven
 
 ### Dólar oficial
 
-$ 1.645,00
+$ 1.650,00
 
-Compra $ 1.595,00
+Compra $ 1.600,00
 
 ### Dólar blue
 
-$ 1.695,00
+$ 1.690,00
 
-Compra $ 1.675,00
+Compra $ 1.670,00
 
 ### Dólar MEP (bolsa)
 
-$ 1.678,50
+$ 1.654,50
 
-Compra $ 1.638,70
+Compra $ 1.654,00
 
 ### Contado con liqui (CCL)
 
-$ 1.746,70
+$ 1.747,20
 
-Compra $ 1.742,60
+Compra $ 1.746,10
 
 ### Dólar cripto (USDT)
 
-$ 1.744,52
+$ 1.747,49
 
-Compra $ 1.740,40
+Compra $ 1.742,88
 
 ### Dólar tarjeta
 
-$ 2.138,50
+$ 2.145,00
 
-Compra $ 2.073,50
+Compra $ 2.080,00
 
-Fuente: dolarapi.com, actualizado 18 dic 2026, 9:03 a. m. (hora de Buenos Aires)
+Fuente: dolarapi.com, actualizado 18 dic 2026, 2:38 p. m. (hora de Buenos Aires)
 
 ## Conversor de pesos a dólares (ARS ↔ USD)
 

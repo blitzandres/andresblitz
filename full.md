@@ -479,7 +479,7 @@ Your email is only used for what you sign up for, and it is never sold or shared
 title: "How Many Days Has Bitcoin Closed Above $100,000? (217 Days)"
 description: "Bitcoin has closed above $100,000 on 217 of 4,475 days since Sep 17, 2014 (4.8%). First close above: Dec 8, 2024. Most recent: Nov 12, 2025. Yahoo Finance BTC-USD daily closes."
 url: "https://andresblitz.com/bitcoin/above-100k/"
-last_updated: "2026-12-17"
+last_updated: "2026-12-18"
 lang: "en"
 ---
 
@@ -549,7 +549,7 @@ Source: [Yahoo Finance BTC-USD](https://finance.yahoo.com/quote/BTC-USD/) daily 
 title: "How Many Days Has Bitcoin Closed Above $50,000? (1,169 Days)"
 description: "Bitcoin has closed above $50,000 on 1,169 of 4,475 days since Sep 17, 2014 (26.1%). First close above: Feb 17, 2021. Most recent: Dec 9, 2026. Yahoo Finance BTC-USD daily closes."
 url: "https://andresblitz.com/bitcoin/above-50k/"
-last_updated: "2026-12-17"
+last_updated: "2026-12-18"
 lang: "en"
 ---
 
@@ -621,7 +621,7 @@ Source: [Yahoo Finance BTC-USD](https://finance.yahoo.com/quote/BTC-USD/) daily 
 title: "How Many Days Has Bitcoin Closed Above $70,000? (631 Days)"
 description: "Bitcoin has closed above $70,000 on 631 of 4,475 days since Sep 17, 2014 (14.1%). First close above: Mar 11, 2024. Most recent: Nov 12, 2026. Yahoo Finance BTC-USD daily closes."
 url: "https://andresblitz.com/bitcoin/above-70k/"
-last_updated: "2026-12-17"
+last_updated: "2026-12-18"
 lang: "en"
 ---
 
@@ -692,7 +692,7 @@ Source: [Yahoo Finance BTC-USD](https://finance.yahoo.com/quote/BTC-USD/) daily 
 title: "How Many Days Has Bitcoin Closed Above $90,000? (348 Days)"
 description: "Bitcoin has closed above $90,000 on 348 of 4,475 days since Sep 17, 2014 (7.8%). First close above: Nov 13, 2024. Most recent: Jan 19, 2026. Yahoo Finance BTC-USD daily closes."
 url: "https://andresblitz.com/bitcoin/above-90k/"
-last_updated: "2026-12-17"
+last_updated: "2026-12-18"
 lang: "en"
 ---
 
@@ -763,7 +763,7 @@ Source: [Yahoo Finance BTC-USD](https://finance.yahoo.com/quote/BTC-USD/) daily 
 title: "Bitcoin Days in Each $10,000 Price Bracket by Year (2014–2026)"
 description: "How many days Bitcoin closed in each $10,000 USD bracket, year by year from Sep 17, 2014 to Dec 17, 2026, with each year’s low, high and most common range. Yahoo Finance BTC-USD daily closes."
 url: "https://andresblitz.com/bitcoin/by-year/"
-last_updated: "2026-12-17"
+last_updated: "2026-12-18"
 lang: "en"
 ---
 
@@ -845,7 +845,7 @@ Source: [Yahoo Finance BTC-USD](https://finance.yahoo.com/quote/BTC-USD/) daily 
 title: "Días del bitcoin en cada precio: historial en dólares desde 2014"
 description: "Cuántos días cerró el bitcoin en cada rango de US$10.000 desde el 17 de septiembre de 2014: 4.475 cierres diarios de Yahoo Finance (BTC-USD). Tabla, último cierre y fuentes."
 url: "https://andresblitz.com/bitcoin/es/"
-last_updated: "2026-12-17"
+last_updated: "2026-12-18"
 lang: "es"
 ---
 
@@ -916,7 +916,7 @@ Fuente: [Yahoo Finance BTC-USD](https://finance.yahoo.com/quote/BTC-USD/) cierre
 title: "Bitcoin’s Highest Close Ever: $124,752.53 on October 6, 2025"
 description: "Bitcoin’s highest daily close is $124,752.53 on Oct 6, 2025 (Yahoo Finance BTC-USD). As of Dec 17, 2026: 437 days since, latest close $44,772.54, 64.1% below it."
 url: "https://andresblitz.com/bitcoin/highest-close/"
-last_updated: "2026-12-17"
+last_updated: "2026-12-18"
 lang: "en"
 ---
 
@@ -1003,7 +1003,7 @@ Source: [Yahoo Finance BTC-USD](https://finance.yahoo.com/quote/BTC-USD/) daily 
 title: "Bitcoin Price History Brackets: Days Spent at Each Price"
 description: "Days Bitcoin spent at each USD price since 2014, in $2k, $3k, $4k, $5k, $10k or $15k brackets. BTC/USD close history. Prices in US dollars, usable from any country."
 url: "https://andresblitz.com/bitcoin/"
-last_updated: "2026-12-17"
+last_updated: "2026-12-18"
 lang: "en"
 ---
 
@@ -1186,12 +1186,12 @@ Tasa que ofrece (VES por USD)
 
 | Prioridad | sat/vB | Envío típico (~140 vB) |
 | --- | --- | --- |
-| Rápida (~10 min) | 1 | 140 sats ≈ 0,06 USD |
-| Media (~30 min) | 1 | 140 sats ≈ 0,06 USD |
+| Rápida (~10 min) | 3 | 420 sats ≈ 0,19 USD |
+| Media (~30 min) | 3 | 420 sats ≈ 0,19 USD |
 | Normal (~1 h) | 1 | 140 sats ≈ 0,06 USD |
 | Económica | 1 | 140 sats ≈ 0,06 USD |
 
-Fuente: [mempool.space](https://mempool.space/), 18 dic 2026, 12:27 UTC. Solo como referencia: tu plataforma o billetera fija la comisión real, y las plataformas suelen cobrar un monto fijo distinto.
+Fuente: [mempool.space](https://mempool.space/), 18 dic 2026, 17:50 UTC. Solo como referencia: tu plataforma o billetera fija la comisión real, y las plataformas suelen cobrar un monto fijo distinto.
 
 ## Cómo se calcula
 
@@ -1244,7 +1244,7 @@ lang: "es"
 
 # Convertidor cripto a bolívares, pesos y dólares
 
-Bitcoin, sats, Ethereum, USDT y otras criptomonedas ↔ VES, ARS (oficial y blue), COP, MXN, PEN, CLP, USD y CAD con tasas de referencia. Actualizado 18 dic 2026, 12:27 UTC.
+Bitcoin, sats, Ethereum, USDT y otras criptomonedas ↔ VES, ARS (oficial y blue), COP, MXN, PEN, CLP, USD y CAD con tasas de referencia. Actualizado 18 dic 2026, 17:50 UTC.
 
 Referencial, no es asesoría financiera.
 
@@ -1260,15 +1260,15 @@ Activa JavaScript para usar el convertidor; abajo está la tabla de referencia.
 
 | Moneda | Valor | Tasa usada |
 | --- | --- | --- |
-| Bolívares (tasa BCV) | 39.576.307 VES | Banco Central de Venezuela vía ve.dolarapi.com |
-| Pesos argentinos (oficial) | 73.210.725 ARS | dolarapi.com |
-| Pesos argentinos (blue) | 75.435.975 ARS | dolarapi.com |
-| Pesos colombianos (TRM) | 153.961.932 COP | datos.gov.co (Superintendencia Financiera) |
-| Pesos mexicanos (FIX) | 886.793 MXN | mx.dolarapi.com (FIX de Banxico) |
-| Soles peruanos | 154.435,87 PEN | open.er-api.com (ExchangeRate-API, tasa de mercado de referencia) |
-| Pesos chilenos | 45.070.214 CLP | mindicador.cl (dólar observado, Banco Central de Chile) |
-| Dólares estadounidenses | 44.505 USD | — |
-| Dólares canadienses | 64.305,27 CAD | Bank of Canada Valet API (FXUSDCAD) |
+| Bolívares (tasa BCV) | 40.600.729 VES | Banco Central de Venezuela vía ve.dolarapi.com |
+| Pesos argentinos (oficial) | 75.334.050 ARS | dolarapi.com |
+| Pesos argentinos (blue) | 77.160.330 ARS | dolarapi.com |
+| Pesos colombianos (TRM) | 157.947.196 COP | datos.gov.co (Superintendencia Financiera) |
+| Pesos mexicanos (FIX) | 909.748 MXN | mx.dolarapi.com (FIX de Banxico) |
+| Soles peruanos | 158.433,4 PEN | open.er-api.com (ExchangeRate-API, tasa de mercado de referencia) |
+| Pesos chilenos | 46.235.931 CLP | cl.dolarapi.com |
+| Dólares estadounidenses | 45.657 USD | — |
+| Dólares canadienses | 65.969,8 CAD | Bank of Canada Valet API (FXUSDCAD) |
 
 Historial del bitcoin: [días en cada precio desde 2014](https://andresblitz.com/bitcoin/es/), con el [gráfico interactivo por rangos de precio](https://andresblitz.com/bitcoin/) (en inglés).
 
@@ -1329,41 +1329,41 @@ Cotizaciones del dólar estadounidense en pesos argentinos (ARS). Valores de ven
 
 ### Dólar oficial
 
-$ 1.645,00
+$ 1.650,00
 
-Compra $ 1.595,00
+Compra $ 1.600,00
 
 ### Dólar blue
 
-$ 1.695,00
+$ 1.690,00
 
-Compra $ 1.675,00
+Compra $ 1.670,00
 
 ### Dólar MEP (bolsa)
 
-$ 1.678,50
+$ 1.654,50
 
-Compra $ 1.638,70
+Compra $ 1.654,00
 
 ### Contado con liqui (CCL)
 
-$ 1.746,70
+$ 1.747,20
 
-Compra $ 1.742,60
+Compra $ 1.746,10
 
 ### Dólar cripto (USDT)
 
-$ 1.744,52
+$ 1.747,49
 
-Compra $ 1.740,40
+Compra $ 1.742,88
 
 ### Dólar tarjeta
 
-$ 2.138,50
+$ 2.145,00
 
-Compra $ 2.073,50
+Compra $ 2.080,00
 
-Fuente: dolarapi.com, actualizado 18 dic 2026, 9:03 a. m. (hora de Buenos Aires)
+Fuente: dolarapi.com, actualizado 18 dic 2026, 2:38 p. m. (hora de Buenos Aires)
 
 ## Conversor de pesos a dólares (ARS ↔ USD)
 
@@ -1443,9 +1443,9 @@ El dólar observado que informa el Banco Central de Chile y una cotización de c
 
 ## Dólar hoy en Chile: dólar observado y precio de mercado
 
-### Dólar observado (Banco Central de Chile)
+### Dólar de cierre de mercado
 
-$ 1.012,70
+$ 1.012,68
 
 pesos por 1 dólar · fecha 18 de diciembre de 2026
 
@@ -1461,7 +1461,7 @@ $ 1.015,37
 
 lo que cuesta un dólar
 
-Fuente: mindicador.cl (dólar observado, Banco Central de Chile), actualizado 18-12-2026, 9:07 a. m. (hora de Chile)
+Fuente: cl.dolarapi.com, actualizado 18-12-2026, 9:07 a. m. (hora de Chile)
 
 ## Conversor de pesos chilenos a dólares (CLP ↔ USD)
 
@@ -1620,13 +1620,13 @@ lang: "es"
 
 # Dólar cripto hoy: USDT P2P vs. tasa oficial
 
-Precio mediano del USDT en el mercado entre personas (P2P) en Venezuela, Argentina y Colombia, y su brecha con la tasa oficial. Actualizado 18 dic, 12:27 UTC.
+Precio mediano del USDT en el mercado entre personas (P2P) en Venezuela, Argentina y Colombia, y su brecha con la tasa oficial. Actualizado 18 dic, 17:50 UTC.
 
 Referencial, no es asesoría financiera.
 
--   En Venezuela, USDT está 20,7 % sobre la tasa BCV hoy, más bajo que la semana pasada (23,4 %).
+-   En Venezuela, USDT está 20,8 % sobre la tasa BCV hoy, más bajo que la semana pasada (23,4 %).
 -   En Argentina, USDT está 5,9 % sobre el dólar oficial hoy, casi igual que la semana pasada (6,0 %).
--   En Colombia, USDT está 0,7 % bajo la TRM hoy, más alto que la semana pasada (-1,5 %).
+-   En Colombia, USDT está 0,6 % bajo la TRM hoy, más alto que la semana pasada (-1,5 %).
 
   
 
@@ -1638,7 +1638,7 @@ USDT/VES
 
 USDT P2P
 
-1.073,35
+1.074,25
 
 lo que se paga por un dólar digital entre personas
 
@@ -1650,11 +1650,11 @@ la referencia de bancos y trámites
 
 Brecha
 
-+20,70 %
++20,80 %
 
 cuánto más cuesta el dólar fuera del canal oficial
 
-[CriptoYa (mediana P2P)](https://criptoya.com/)18 dic, 12:27 UTCOficial: Banco Central de Venezuela vía ve.dolarapi.com
+[CriptoYa (mediana P2P)](https://criptoya.com/)18 dic, 17:50 UTCOficial: Banco Central de Venezuela vía ve.dolarapi.com
 
 ### Argentina
 
@@ -1662,7 +1662,7 @@ USDT/ARS
 
 USDT P2P
 
-1.741,90
+1.741,60
 
 lo que se paga por un dólar digital entre personas
 
@@ -1674,11 +1674,11 @@ la referencia de bancos y trámites
 
 Brecha
 
-+5,89 %
++5,87 %
 
 cuánto más cuesta el dólar fuera del canal oficial
 
-[CriptoYa (mediana P2P)](https://criptoya.com/)18 dic, 12:26 UTCOficial: dolarapi.com
+[CriptoYa (mediana P2P)](https://criptoya.com/)18 dic, 17:50 UTCOficial: dolarapi.com
 
 ### Colombia
 
@@ -1686,7 +1686,7 @@ USDT/COP
 
 USDT P2P
 
-3.435,98
+3.438,00
 
 lo que se paga por un dólar digital entre personas
 
@@ -1698,11 +1698,11 @@ la referencia de bancos y trámites
 
 Brecha
 
-\-0,68 %
+\-0,62 %
 
 cuánto más cuesta el dólar fuera del canal oficial
 
-[CriptoYa (mediana P2P)](https://criptoya.com/)18 dic, 12:26 UTCOficial: datos.gov.co (Superintendencia Financiera)
+[CriptoYa (mediana P2P)](https://criptoya.com/)18 dic, 17:50 UTCOficial: datos.gov.co (Superintendencia Financiera)
 
 ## Brecha USDT vs. oficial, últimos 7 días (%)
 
@@ -1713,26 +1713,26 @@ Cada punto es una actualización (se actualiza varias veces al día). La tabla t
 USDT P2P frente a la tasa oficial
 | País | USDT P2P | Oficial | Brecha | Fuente y hora |
 | --- | --- | --- | --- | --- |
-| Venezuela VES | 1.073,35 | [889,26](https://andresblitz.com/tasa-bcv/) Tasa BCV | +20,70 % | CriptoYa (mediana P2P) · 18 dic, 12:27 UTC  
+| Venezuela VES | 1.074,25 | [889,26](https://andresblitz.com/tasa-bcv/) Tasa BCV | +20,80 % | CriptoYa (mediana P2P) · 18 dic, 17:50 UTC  
 Oficial: Banco Central de Venezuela vía ve.dolarapi.com · 30 oct, 04:00 UTC |
-| Argentina ARS | 1.741,90 | [1.645,00](https://andresblitz.com/dolar-argentina/) Dólar oficial | +5,89 % | CriptoYa (mediana P2P) · 18 dic, 12:26 UTC  
+| Argentina ARS | 1.741,60 | [1.645,00](https://andresblitz.com/dolar-argentina/) Dólar oficial | +5,87 % | CriptoYa (mediana P2P) · 18 dic, 17:50 UTC  
 Oficial: dolarapi.com · 17 dic, 18:55 UTC |
-| Colombia COP | 3.435,98 | [3.459,43](https://andresblitz.com/dolar-colombia/) TRM | \-0,68 % | CriptoYa (mediana P2P) · 18 dic, 12:26 UTC  
+| Colombia COP | 3.438,00 | [3.459,43](https://andresblitz.com/dolar-colombia/) TRM | \-0,62 % | CriptoYa (mediana P2P) · 18 dic, 17:50 UTC  
 Oficial: datos.gov.co (Superintendencia Financiera) · 18 dic, 05:00 UTC |
 
 ## Bitcoin y otras criptomonedas (USD)
 
 | Moneda | USD | 24 h |
 | --- | --- | --- |
-| BTC | 44.751,00 | \-0,49 % |
-| ETH | 1.438,83 | \-0,10 % |
-| USDT | 0,9990 | \-0,02 % |
-| USDC | 0,9995 | \-0,01 % |
-| SOL | 55,30 | \-2,95 % |
-| XRP | 0,7619 | \-0,58 % |
-| BNB | 434,41 | \-0,42 % |
+| BTC | 44.505,00 | \-2,72 % |
+| ETH | 1.494,89 | +0,28 % |
+| USDT | 0,9991 | \-0,01 % |
+| USDC | 0,9996 | \-0,00 % |
+| SOL | 57,34 | \-1,63 % |
+| XRP | 0,7653 | \-1,69 % |
+| BNB | 442,14 | \-0,57 % |
 
-Precios: [CoinGecko](https://www.coingecko.com/es) · actualizado 18 dic, 12:27 UTC.
+Precios: [CoinGecko](https://www.coingecko.com/es) · actualizado 18 dic, 17:50 UTC.
 
 Historial del bitcoin: [días en cada precio desde 2014](https://andresblitz.com/bitcoin/es/), con el [gráfico interactivo por rangos de precio](https://andresblitz.com/bitcoin/) (en inglés).
 
