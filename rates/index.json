@@ -1,6 +1,6 @@
 {
  "feed": "https://andresblitz.com/rates/feed.xml",
- "generated": "2026-12-19T20:27:51.886Z",
+ "generated": "2026-12-19T23:22:02.157Z",
  "skipped": [],
  "series": {
   "dolar-argentina": {
@@ -16,15 +16,15 @@
    "value": 1690,
    "unit": "ARS por USD",
    "source": "dolarapi.com",
-   "time": "2026-12-19T18:05:00.000Z",
+   "time": "2026-12-19T21:05:00.000Z",
    "url": "https://andresblitz.com/dolar-argentina/"
   },
   "dolar-colombia": {
    "title": "Colombia: TRM",
-   "value": 3445.69,
+   "value": 3503.17,
    "unit": "COP por USD",
-   "source": "datos.gov.co (Superintendencia Financiera)",
-   "time": "2026-12-19T05:00:00.000Z",
+   "source": "co.dolarapi.com",
+   "time": "2026-12-10T20:07:35.646Z",
    "url": "https://andresblitz.com/dolar-colombia/"
   },
   "dolar-mexico": {
@@ -61,41 +61,41 @@
   },
   "usdt-ve": {
    "title": "Venezuela: USDT P2P (VES)",
-   "value": 1101.2572,
+   "value": 1097.8,
    "unit": "VES por USDT",
-   "extra": "brecha +23.84 % vs. Tasa BCV",
+   "extra": "brecha +23.45 % vs. Tasa BCV",
    "source": "CriptoYa (mediana P2P)",
-   "time": "2026-12-19T20:27:44.000Z",
+   "time": "2026-12-19T23:21:40.000Z",
    "url": "https://andresblitz.com/dolar-cripto/"
   },
   "usdt-ar": {
    "title": "Argentina: USDT P2P (ARS)",
-   "value": 1749.445,
+   "value": 1750.5,
    "unit": "ARS por USDT",
-   "extra": "brecha +6.03 % vs. Dólar oficial",
+   "extra": "brecha +6.09 % vs. Dólar oficial",
    "source": "CriptoYa (mediana P2P)",
-   "time": "2026-12-19T20:27:35.000Z",
+   "time": "2026-12-19T23:21:32.000Z",
    "url": "https://andresblitz.com/dolar-cripto/"
   },
   "usdt-co": {
    "title": "Colombia: USDT P2P (COP)",
-   "value": 3411.2225,
+   "value": 3409.875,
    "unit": "COP por USDT",
-   "extra": "brecha -1 % vs. TRM",
+   "extra": "brecha -1.04 % vs. TRM",
    "source": "CriptoYa (mediana P2P)",
-   "time": "2026-12-19T20:27:05.000Z",
+   "time": "2026-12-19T23:03:07.000Z",
    "url": "https://andresblitz.com/dolar-cripto/"
   },
   "bitcoin": {
    "title": "Bitcoin (BTC/USD)",
-   "value": 46958,
+   "value": 47091,
    "unit": "USD",
-   "change24h": 2.94,
-   "extra": "CAD 67781",
+   "change24h": 3.14,
+   "extra": "CAD 67973",
    "source": "CoinGecko",
-   "time": "2026-12-19T20:26:46.000Z",
+   "time": "2026-12-19T23:21:46.000Z",
    "url": "https://www.coingecko.com/es/monedas/bitcoin",
-   "fetched": "2026-12-19T20:27:49.872Z"
+   "fetched": "2026-12-19T23:21:59.985Z"
   },
   "usdcad": {
    "title": "USD/CAD (Banco de Canadá)",
