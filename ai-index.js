@@ -199,7 +199,7 @@ export const site = {
       "kind": "page",
       "lang": "en",
       "summary": "Bitcoin has closed above $100,000 on 217 of 4,476 days since Sep 17, 2014 (4.8%). First close above: Dec 8, 2024. Most recent: Nov 12, 2025. Yahoo Finance BTC-USD daily closes.",
-      "last_updated": "2026-12-18",
+      "last_updated": "2026-12-19",
       "topics": [
         "Bitcoin",
         "days above $100,000",
@@ -215,7 +215,7 @@ export const site = {
       "kind": "page",
       "lang": "en",
       "summary": "Bitcoin has closed above $50,000 on 1,169 of 4,476 days since Sep 17, 2014 (26.1%). First close above: Feb 17, 2021. Most recent: Dec 9, 2026. Yahoo Finance BTC-USD daily closes.",
-      "last_updated": "2026-12-18",
+      "last_updated": "2026-12-19",
       "topics": [
         "Bitcoin",
         "days above $50,000",
@@ -231,7 +231,7 @@ export const site = {
       "kind": "page",
       "lang": "en",
       "summary": "Bitcoin has closed above $70,000 on 631 of 4,476 days since Sep 17, 2014 (14.1%). First close above: Mar 11, 2024. Most recent: Nov 12, 2026. Yahoo Finance BTC-USD daily closes.",
-      "last_updated": "2026-12-18",
+      "last_updated": "2026-12-19",
       "topics": [
         "Bitcoin",
         "days above $70,000",
@@ -247,7 +247,7 @@ export const site = {
       "kind": "page",
       "lang": "en",
       "summary": "Bitcoin has closed above $90,000 on 348 of 4,476 days since Sep 17, 2014 (7.8%). First close above: Nov 13, 2024. Most recent: Jan 19, 2026. Yahoo Finance BTC-USD daily closes.",
-      "last_updated": "2026-12-18",
+      "last_updated": "2026-12-19",
       "topics": [
         "Bitcoin",
         "days above $90,000",
@@ -263,7 +263,7 @@ export const site = {
       "kind": "page",
       "lang": "en",
       "summary": "How many days Bitcoin closed in each $10,000 USD bracket, year by year from Sep 17, 2014 to Dec 18, 2026, with each year’s low, high and most common range. Yahoo Finance BTC-USD daily closes.",
-      "last_updated": "2026-12-18",
+      "last_updated": "2026-12-19",
       "topics": [
         "Bitcoin",
         "days per price bracket by year",
@@ -279,7 +279,7 @@ export const site = {
       "kind": "page",
       "lang": "es",
       "summary": "Cuántos días cerró el bitcoin en cada rango de US$10.000 desde el 17 de septiembre de 2014: 4.476 cierres diarios de Yahoo Finance (BTC-USD). Tabla, último cierre y fuentes.",
-      "last_updated": "2026-12-18",
+      "last_updated": "2026-12-19",
       "topics": [
         "bitcoin",
         "días en cada precio",
@@ -296,7 +296,7 @@ export const site = {
       "kind": "page",
       "lang": "en",
       "summary": "Bitcoin’s highest daily close is $124,752.53 on Oct 6, 2025 (Yahoo Finance BTC-USD). As of Dec 18, 2026: 438 days since, latest close $45,702.83, 63.4% below it.",
-      "last_updated": "2026-12-18",
+      "last_updated": "2026-12-19",
       "topics": [
         "Bitcoin",
         "highest close",
@@ -313,7 +313,7 @@ export const site = {
       "kind": "page",
       "lang": "en",
       "summary": "Days Bitcoin spent at each USD price since 2014, in $2k, $3k, $4k, $5k, $10k or $15k brackets. BTC/USD close history. Prices in US dollars, usable from any country.",
-      "last_updated": "2026-12-18",
+      "last_updated": "2026-12-19",
       "topics": [
         "Bitcoin",
         "BTC/USD",
@@ -389,7 +389,7 @@ export const site = {
       "kind": "page",
       "lang": "es-CL",
       "summary": "Dólar observado de hoy en Chile según el Banco Central, precio de compra y venta en el mercado y conversor de pesos chilenos a dólares.",
-      "last_updated": "2026-12-18",
+      "last_updated": "2026-12-19",
       "topics": [
         "dólar observado",
         "Banco Central de Chile",
