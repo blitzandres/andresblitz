@@ -40,9 +40,9 @@ Compra $ 1.746,30
 
 ### Dólar cripto (USDT)
 
-$ 1.743,82
+$ 1.745,74
 
-Compra $ 1.740,56
+Compra $ 1.742,42
 
 ### Dólar tarjeta
 
@@ -50,7 +50,7 @@ $ 2.145,00
 
 Compra $ 2.080,00
 
-Fuente: dolarapi.com, actualizado 19 dic 2026, 1:50 p. m. (hora de Buenos Aires)
+Fuente: dolarapi.com, actualizado 19 dic 2026, 3:05 p. m. (hora de Buenos Aires)
 
 ## Conversor de pesos a dólares (ARS ↔ USD)
 
