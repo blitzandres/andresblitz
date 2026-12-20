@@ -1,5 +1,51 @@
 [
  {
+  "guid": "usdt-ar:2026-12-20T08:40:25.000Z:1756.33",
+  "key": "usdt-ar",
+  "title": "Argentina: USDT P2P (ARS)",
+  "value": 1756.33,
+  "unit": "ARS por USDT",
+  "extra": "brecha +6.44 % vs. Dólar oficial",
+  "source": "CriptoYa (mediana P2P)",
+  "time": "2026-12-20T08:40:25.000Z",
+  "url": "https://andresblitz.com/dolar-cripto/"
+ },
+ {
+  "guid": "usdt-co:2026-12-20T08:40:24.000Z:3414.31",
+  "key": "usdt-co",
+  "title": "Colombia: USDT P2P (COP)",
+  "value": 3414.31,
+  "unit": "COP por USDT",
+  "extra": "brecha -0.91 % vs. TRM",
+  "source": "CriptoYa (mediana P2P)",
+  "time": "2026-12-20T08:40:24.000Z",
+  "url": "https://andresblitz.com/dolar-cripto/"
+ },
+ {
+  "guid": "usdt-ve:2026-12-20T08:40:23.000Z:1102.25",
+  "key": "usdt-ve",
+  "title": "Venezuela: USDT P2P (VES)",
+  "value": 1102.25,
+  "unit": "VES por USDT",
+  "extra": "brecha +23.95 % vs. Tasa BCV",
+  "source": "CriptoYa (mediana P2P)",
+  "time": "2026-12-20T08:40:23.000Z",
+  "url": "https://andresblitz.com/dolar-cripto/"
+ },
+ {
+  "guid": "bitcoin:2026-12-20T08:40:01.000Z:46586",
+  "key": "bitcoin",
+  "title": "Bitcoin (BTC/USD)",
+  "value": 46586,
+  "unit": "USD",
+  "change24h": -1.11,
+  "extra": "CAD 67245",
+  "source": "CoinGecko",
+  "time": "2026-12-20T08:40:01.000Z",
+  "url": "https://www.coingecko.com/es/monedas/bitcoin",
+  "fetched": "2026-12-20T08:40:29.395Z"
+ },
+ {
   "guid": "usdt-ar:2026-12-20T02:14:49.000Z:1752.505",
   "key": "usdt-ar",
   "title": "Argentina: USDT P2P (ARS)",
@@ -506,48 +552,5 @@
   "source": "dolarapi.com",
   "time": "2026-12-18T18:05:00.000Z",
   "url": "https://andresblitz.com/dolar-argentina/"
- },
- {
-  "guid": "dolar-mexico:2026-12-18T18:00:00.000Z:20.0927",
-  "key": "dolar-mexico",
-  "title": "México: Tipo de cambio FIX (Banxico)",
-  "value": 20.0927,
-  "unit": "MXN por USD",
-  "source": "mx.dolarapi.com (FIX de Banxico)",
-  "time": "2026-12-18T18:00:00.000Z",
-  "url": "https://andresblitz.com/dolar-mexico/"
- },
- {
-  "guid": "usdt-co:2026-12-18T17:50:45.000Z:3437.9975",
-  "key": "usdt-co",
-  "title": "Colombia: USDT P2P (COP)",
-  "value": 3437.9975,
-  "unit": "COP por USDT",
-  "extra": "brecha -0.62 % vs. TRM",
-  "source": "CriptoYa (mediana P2P)",
-  "time": "2026-12-18T17:50:45.000Z",
-  "url": "https://andresblitz.com/dolar-cripto/"
- },
- {
-  "guid": "usdt-ve:2026-12-18T17:50:43.000Z:1074.2517",
-  "key": "usdt-ve",
-  "title": "Venezuela: USDT P2P (VES)",
-  "value": 1074.2517,
-  "unit": "VES por USDT",
-  "extra": "brecha +20.8 % vs. Tasa BCV",
-  "source": "CriptoYa (mediana P2P)",
-  "time": "2026-12-18T17:50:43.000Z",
-  "url": "https://andresblitz.com/dolar-cripto/"
- },
- {
-  "guid": "usdt-ar:2026-12-18T17:50:42.000Z:1741.6",
-  "key": "usdt-ar",
-  "title": "Argentina: USDT P2P (ARS)",
-  "value": 1741.6,
-  "unit": "ARS por USDT",
-  "extra": "brecha +5.87 % vs. Dólar oficial",
-  "source": "CriptoYa (mediana P2P)",
-  "time": "2026-12-18T17:50:42.000Z",
-  "url": "https://andresblitz.com/dolar-cripto/"
  }
 ]
