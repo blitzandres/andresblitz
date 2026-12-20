@@ -2,13 +2,14 @@
  "country": "dolar-colombia",
  "currency": "COP",
  "base": "USD",
- "source": "co.dolarapi.com",
- "updated": "2026-12-10T20:07:35.646Z",
+ "source": "datos.gov.co (Superintendencia Financiera)",
+ "updated": "2026-12-19T05:00:00.000Z",
  "rates": {
   "trm": {
    "compra": null,
-   "venta": 3503.17,
-   "f": "2026-12-10T20:07:35.646Z"
+   "venta": 3445.69,
+   "f": "2026-12-19T00:00:00-05:00",
+   "hasta": "2026-12-21"
   },
   "mercado": {
    "compra": 3535.07,
