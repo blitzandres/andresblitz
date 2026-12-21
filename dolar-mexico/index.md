@@ -16,7 +16,7 @@ El tipo de cambio FIX que publica el Banco de México y una cotización de merca
 
 ### Tipo de cambio FIX (Banxico)
 
-$ 20.0927
+$ 19.9452
 
 pesos por 1 dólar · fecha 18 de diciembre de 2026
 

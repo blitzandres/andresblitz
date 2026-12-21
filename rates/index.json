@@ -1,22 +1,22 @@
 {
  "feed": "https://andresblitz.com/rates/feed.xml",
- "generated": "2026-12-21T08:42:48.553Z",
+ "generated": "2026-12-21T18:49:15.572Z",
  "skipped": [],
  "series": {
   "dolar-argentina": {
    "title": "Argentina: Dólar oficial",
-   "value": 1650,
+   "value": 1655,
    "unit": "ARS por USD",
    "source": "dolarapi.com",
-   "time": "2026-12-18T18:55:00.000Z",
+   "time": "2026-12-21T15:05:00.000Z",
    "url": "https://andresblitz.com/dolar-argentina/"
   },
   "dolar-argentina-blue": {
    "title": "Argentina: Dólar blue",
-   "value": 1690,
+   "value": 1705,
    "unit": "ARS por USD",
    "source": "dolarapi.com",
-   "time": "2026-12-20T21:23:00.000Z",
+   "time": "2026-12-21T18:05:00.000Z",
    "url": "https://andresblitz.com/dolar-argentina/"
   },
   "dolar-colombia": {
@@ -29,7 +29,7 @@
   },
   "dolar-mexico": {
    "title": "México: Tipo de cambio FIX (Banxico)",
-   "value": 20.0927,
+   "value": 19.9452,
    "unit": "MXN por USD",
    "source": "mx.dolarapi.com (FIX de Banxico)",
    "time": "2026-12-18T18:00:00.000Z",
@@ -44,11 +44,11 @@
    "url": "https://andresblitz.com/dolar-peru/"
   },
   "dolar-chile": {
-   "title": "Chile: Dólar observado (Banco Central de Chile)",
-   "value": 1013.92,
+   "title": "Chile: Dólar de cierre de mercado",
+   "value": 1013.2,
    "unit": "CLP por USD",
-   "source": "mindicador.cl (dólar observado, Banco Central de Chile)",
-   "time": "2026-12-21T03:00:00.000Z",
+   "source": "cl.dolarapi.com",
+   "time": "2026-12-21T12:07:00.049Z",
    "url": "https://andresblitz.com/dolar-chile/"
   },
   "tasa-bcv": {
@@ -61,41 +61,41 @@
   },
   "usdt-ve": {
    "title": "Venezuela: USDT P2P (VES)",
-   "value": 1096.562,
+   "value": 1089.2875,
    "unit": "VES por USDT",
-   "extra": "brecha +23.31 % vs. Tasa BCV",
+   "extra": "brecha +22.49 % vs. Tasa BCV",
    "source": "CriptoYa (mediana P2P)",
-   "time": "2026-12-21T08:42:22.000Z",
+   "time": "2026-12-21T18:49:08.000Z",
    "url": "https://andresblitz.com/dolar-cripto/"
   },
   "usdt-ar": {
    "title": "Argentina: USDT P2P (ARS)",
-   "value": 1752.505,
+   "value": 1750.53,
    "unit": "ARS por USDT",
-   "extra": "brecha +6.21 % vs. Dólar oficial",
+   "extra": "brecha +6.09 % vs. Dólar oficial",
    "source": "CriptoYa (mediana P2P)",
-   "time": "2026-12-21T08:42:40.000Z",
+   "time": "2026-12-21T18:49:08.000Z",
    "url": "https://andresblitz.com/dolar-cripto/"
   },
   "usdt-co": {
    "title": "Colombia: USDT P2P (COP)",
-   "value": 3414.8175,
+   "value": 3413,
    "unit": "COP por USDT",
-   "extra": "brecha -0.9 % vs. TRM",
+   "extra": "brecha -0.95 % vs. TRM",
    "source": "CriptoYa (mediana P2P)",
-   "time": "2026-12-21T08:26:59.000Z",
+   "time": "2026-12-21T18:48:57.000Z",
    "url": "https://andresblitz.com/dolar-cripto/"
   },
   "bitcoin": {
    "title": "Bitcoin (BTC/USD)",
-   "value": 45593,
+   "value": 44780,
    "unit": "USD",
-   "change24h": -2.08,
-   "extra": "CAD 65725",
+   "change24h": -4.41,
+   "extra": "CAD 64370",
    "source": "CoinGecko",
-   "time": "2026-12-21T08:42:38.000Z",
+   "time": "2026-12-21T18:48:41.000Z",
    "url": "https://www.coingecko.com/es/monedas/bitcoin",
-   "fetched": "2026-12-21T08:42:46.771Z"
+   "fetched": "2026-12-21T18:49:13.070Z"
   },
   "usdcad": {
    "title": "USD/CAD (Banco de Canadá)",
@@ -110,7 +110,7 @@
    "value": 2.75,
    "unit": "%",
    "source": "Bank of Canada Valet API (V39079)",
-   "time": "2026-12-17T16:00:00.000Z",
+   "time": "2026-12-18T16:00:00.000Z",
    "url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/"
   },
   "boe-bank-rate": {
@@ -118,7 +118,7 @@
    "value": 4,
    "unit": "%",
    "source": "Bank of England Database (IUDBEDR)",
-   "time": "2026-12-17T12:00:00.000Z",
+   "time": "2026-12-18T12:00:00.000Z",
    "url": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate"
   },
   "fed-funds-target": {
@@ -127,7 +127,7 @@
    "unit": "%",
    "extra": "EFFR 4.14%",
    "source": "Federal Reserve Bank of New York Markets API (EFFR)",
-   "time": "2026-12-17T16:00:00.000Z",
+   "time": "2026-12-18T16:00:00.000Z",
    "url": "https://www.newyorkfed.org/markets/reference-rates/effr"
   },
   "pboc-lpr": {
