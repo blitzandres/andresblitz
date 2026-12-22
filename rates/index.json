@@ -1,6 +1,6 @@
 {
  "feed": "https://andresblitz.com/rates/feed.xml",
- "generated": "2026-12-22T01:16:53.754Z",
+ "generated": "2026-12-22T07:53:34.740Z",
  "skipped": [],
  "series": {
   "dolar-argentina": {
@@ -8,7 +8,7 @@
    "value": 1655,
    "unit": "ARS por USD",
    "source": "dolarapi.com",
-   "time": "2026-12-21T18:05:00.000Z",
+   "time": "2026-12-21T18:55:00.000Z",
    "url": "https://andresblitz.com/dolar-argentina/"
   },
   "dolar-argentina-blue": {
@@ -16,7 +16,7 @@
    "value": 1705,
    "unit": "ARS por USD",
    "source": "dolarapi.com",
-   "time": "2026-12-21T21:05:00.000Z",
+   "time": "2026-12-22T02:35:00.000Z",
    "url": "https://andresblitz.com/dolar-argentina/"
   },
   "dolar-colombia": {
@@ -45,10 +45,10 @@
   },
   "dolar-chile": {
    "title": "Chile: Dólar observado (Banco Central de Chile)",
-   "value": 1013.92,
+   "value": 1005.62,
    "unit": "CLP por USD",
    "source": "mindicador.cl (dólar observado, Banco Central de Chile)",
-   "time": "2026-12-21T03:00:00.000Z",
+   "time": "2026-12-22T03:00:00.000Z",
    "url": "https://andresblitz.com/dolar-chile/"
   },
   "tasa-bcv": {
@@ -61,41 +61,41 @@
   },
   "usdt-ve": {
    "title": "Venezuela: USDT P2P (VES)",
-   "value": 1083.225,
+   "value": 1081.9502,
    "unit": "VES por USDT",
-   "extra": "brecha +21.81 % vs. Tasa BCV",
+   "extra": "brecha +21.67 % vs. Tasa BCV",
    "source": "CriptoYa (mediana P2P)",
-   "time": "2026-12-22T01:16:37.000Z",
+   "time": "2026-12-22T07:53:04.000Z",
    "url": "https://andresblitz.com/dolar-cripto/"
   },
   "usdt-ar": {
    "title": "Argentina: USDT P2P (ARS)",
-   "value": 1752,
+   "value": 1753.15,
    "unit": "ARS por USDT",
-   "extra": "brecha +5.86 % vs. Dólar oficial",
+   "extra": "brecha +5.93 % vs. Dólar oficial",
    "source": "CriptoYa (mediana P2P)",
-   "time": "2026-12-22T01:16:41.000Z",
+   "time": "2026-12-22T07:53:30.000Z",
    "url": "https://andresblitz.com/dolar-cripto/"
   },
   "usdt-co": {
    "title": "Colombia: USDT P2P (COP)",
-   "value": 3420.7775,
+   "value": 3422.6975,
    "unit": "COP por USDT",
-   "extra": "brecha -0.72 % vs. TRM",
+   "extra": "brecha +0.5 % vs. TRM",
    "source": "CriptoYa (mediana P2P)",
-   "time": "2026-12-22T01:16:15.000Z",
+   "time": "2026-12-22T07:53:29.000Z",
    "url": "https://andresblitz.com/dolar-cripto/"
   },
   "bitcoin": {
    "title": "Bitcoin (BTC/USD)",
-   "value": 44887,
+   "value": 44893,
    "unit": "USD",
-   "change24h": -2.17,
-   "extra": "CAD 64501",
+   "change24h": -2.3,
+   "extra": "CAD 64574",
    "source": "CoinGecko",
-   "time": "2026-12-22T01:16:45.000Z",
+   "time": "2026-12-22T07:52:27.000Z",
    "url": "https://www.coingecko.com/es/monedas/bitcoin",
-   "fetched": "2026-12-22T01:16:48.539Z"
+   "fetched": "2026-12-22T07:53:33.121Z"
   },
   "usdcad": {
    "title": "USD/CAD (Banco de Canadá)",
