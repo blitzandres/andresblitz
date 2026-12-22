@@ -14,25 +14,25 @@ El dólar observado que informa el Banco Central de Chile y una cotización de c
 
 ## Dólar hoy en Chile: dólar observado y precio de mercado
 
-### Dólar observado (Banco Central de Chile)
+### Dólar de cierre de mercado
 
-$ 1.005,62
+$ 1.002,40
 
 pesos por 1 dólar · fecha 22 de diciembre de 2026
 
 ### Mercado · compra
 
-$ 1.004,05
+$ 1.006,69
 
 lo que pagan por un dólar
 
 ### Mercado · venta
 
-$ 1.004,95
+$ 1.007,99
 
 lo que cuesta un dólar
 
-Fuente: mindicador.cl (dólar observado, Banco Central de Chile), actualizado 22-12-2026, 12:00 a. m. (hora de Chile)
+Fuente: cl.dolarapi.com, actualizado 22-12-2026, 9:07 a. m. (hora de Chile)
 
 ## Conversor de pesos chilenos a dólares (CLP ↔ USD)
 
