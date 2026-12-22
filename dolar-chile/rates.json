@@ -4,17 +4,17 @@
  "base": "USD",
  "source": "cl.dolarapi.com",
  "label": "Dólar de cierre de mercado",
- "updated": "2026-12-22T12:07:10.384Z",
+ "updated": "2026-12-22T20:06:35.565Z",
  "rates": {
   "ref": {
    "compra": null,
    "venta": 1002.4,
-   "f": "2026-12-22T12:07:10.384Z"
+   "f": "2026-12-22T20:06:35.565Z"
   },
   "mercado": {
-   "compra": 1006.69,
-   "venta": 1007.99,
-   "f": "2026-12-22T12:07:10.384Z"
+   "compra": 1016.6,
+   "venta": 1017.5,
+   "f": "2026-12-22T20:06:35.565Z"
   }
  }
 }
