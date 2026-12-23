@@ -10,13 +10,13 @@ lang: "es"
 
 # Dólar cripto hoy: USDT P2P vs. tasa oficial
 
-Precio mediano del USDT en el mercado entre personas (P2P) en Venezuela, Argentina y Colombia, y su brecha con la tasa oficial. Actualizado 22 dic, 21:22 UTC.
+Precio mediano del USDT en el mercado entre personas (P2P) en Venezuela, Argentina y Colombia, y su brecha con la tasa oficial. Actualizado 23 dic, 01:39 UTC.
 
 Referencial, no es asesoría financiera.
 
--   En Venezuela, USDT está 22,3 % sobre la tasa BCV hoy, más alto que la semana pasada (18,1 %).
--   En Argentina, USDT está 5,9 % sobre el dólar oficial hoy, casi igual que la semana pasada (5,9 %).
--   En Colombia, USDT está 1,3 % sobre la TRM hoy, más alto que la semana pasada (-0,9 %).
+-   En Venezuela, USDT está 22,1 % sobre la tasa BCV hoy, más alto que la semana pasada (19,7 %).
+-   En Argentina, USDT está 5,9 % sobre el dólar oficial hoy, casi igual que la semana pasada (5,7 %).
+-   En Colombia, USDT está 0,5 % bajo la TRM hoy, más alto que la semana pasada (-1,3 %).
 
   
 
@@ -28,7 +28,7 @@ USDT/VES
 
 USDT P2P
 
-1.087,18
+1.085,40
 
 lo que se paga por un dólar digital entre personas
 
@@ -40,11 +40,11 @@ la referencia de bancos y trámites
 
 Brecha
 
-+22,26 %
++22,06 %
 
 cuánto más cuesta el dólar fuera del canal oficial
 
-[CriptoYa (mediana P2P)](https://criptoya.com/)22 dic, 21:21 UTCOficial: Banco Central de Venezuela vía ve.dolarapi.com
+[CriptoYa (mediana P2P)](https://criptoya.com/)23 dic, 01:39 UTCOficial: Banco Central de Venezuela vía ve.dolarapi.com
 
 ### Argentina
 
@@ -52,7 +52,7 @@ USDT/ARS
 
 USDT P2P
 
-1.751,76
+1.752,88
 
 lo que se paga por un dólar digital entre personas
 
@@ -64,11 +64,11 @@ la referencia de bancos y trámites
 
 Brecha
 
-+5,85 %
++5,91 %
 
 cuánto más cuesta el dólar fuera del canal oficial
 
-[CriptoYa (mediana P2P)](https://criptoya.com/)22 dic, 21:21 UTCOficial: dolarapi.com
+[CriptoYa (mediana P2P)](https://criptoya.com/)23 dic, 01:39 UTCOficial: dolarapi.com
 
 ### Colombia
 
@@ -76,23 +76,23 @@ USDT/COP
 
 USDT P2P
 
-3.449,99
+3.454,25
 
 lo que se paga por un dólar digital entre personas
 
 TRM
 
-[3.405,82](https://andresblitz.com/dolar-colombia/)
+[3.472,70](https://andresblitz.com/dolar-colombia/)
 
 la referencia de bancos y trámites
 
 Brecha
 
-+1,30 %
+\-0,53 %
 
 cuánto más cuesta el dólar fuera del canal oficial
 
-[CriptoYa (mediana P2P)](https://criptoya.com/)22 dic, 21:21 UTCOficial: datos.gov.co (Superintendencia Financiera)
+[CriptoYa (mediana P2P)](https://criptoya.com/)23 dic, 01:39 UTCOficial: datos.gov.co (Superintendencia Financiera)
 
 ## Brecha USDT vs. oficial, últimos 7 días (%)
 
@@ -103,26 +103,26 @@ Cada punto es una actualización (se actualiza varias veces al día). La tabla t
 USDT P2P frente a la tasa oficial
 | País | USDT P2P | Oficial | Brecha | Fuente y hora |
 | --- | --- | --- | --- | --- |
-| Venezuela VES | 1.087,18 | [889,26](https://andresblitz.com/tasa-bcv/) Tasa BCV | +22,26 % | CriptoYa (mediana P2P) · 22 dic, 21:21 UTC  
+| Venezuela VES | 1.085,40 | [889,26](https://andresblitz.com/tasa-bcv/) Tasa BCV | +22,06 % | CriptoYa (mediana P2P) · 23 dic, 01:39 UTC  
 Oficial: Banco Central de Venezuela vía ve.dolarapi.com · 30 oct, 04:00 UTC |
-| Argentina ARS | 1.751,76 | [1.655,00](https://andresblitz.com/dolar-argentina/) Dólar oficial | +5,85 % | CriptoYa (mediana P2P) · 22 dic, 21:21 UTC  
-Oficial: dolarapi.com · 22 dic, 12:05 UTC |
-| Colombia COP | 3.449,99 | [3.405,82](https://andresblitz.com/dolar-colombia/) TRM | +1,30 % | CriptoYa (mediana P2P) · 22 dic, 21:21 UTC  
-Oficial: datos.gov.co (Superintendencia Financiera) · 22 dic, 05:00 UTC |
+| Argentina ARS | 1.752,88 | [1.655,00](https://andresblitz.com/dolar-argentina/) Dólar oficial | +5,91 % | CriptoYa (mediana P2P) · 23 dic, 01:39 UTC  
+Oficial: dolarapi.com · 22 dic, 18:05 UTC |
+| Colombia COP | 3.454,25 | [3.472,70](https://andresblitz.com/dolar-colombia/) TRM | \-0,53 % | CriptoYa (mediana P2P) · 23 dic, 01:39 UTC  
+Oficial: datos.gov.co (Superintendencia Financiera) · 23 dic, 05:00 UTC |
 
 ## Bitcoin y otras criptomonedas (USD)
 
 | Moneda | USD | 24 h |
 | --- | --- | --- |
-| BTC | 45.557,00 | +0,97 % |
-| ETH | 1.525,06 | +3,34 % |
-| USDT | 0,9991 | \-0,02 % |
-| USDC | 0,9996 | \-0,01 % |
-| SOL | 59,95 | +4,43 % |
-| XRP | 0,7738 | +3,23 % |
-| BNB | 455,87 | +3,88 % |
+| BTC | 47.253,00 | +5,26 % |
+| ETH | 1.520,24 | +2,90 % |
+| USDT | 0,9991 | \-0,03 % |
+| USDC | 0,9995 | \-0,03 % |
+| SOL | 58,95 | +2,71 % |
+| XRP | 0,7675 | +2,37 % |
+| BNB | 453,39 | +3,12 % |
 
-Precios: [CoinGecko](https://www.coingecko.com/es) · actualizado 22 dic, 21:22 UTC.
+Precios: [CoinGecko](https://www.coingecko.com/es) · actualizado 23 dic, 01:39 UTC.
 
 Historial del bitcoin: [días en cada precio desde 2014](https://andresblitz.com/bitcoin/es/), con el [gráfico interactivo por rangos de precio](https://andresblitz.com/bitcoin/) (en inglés).
 
