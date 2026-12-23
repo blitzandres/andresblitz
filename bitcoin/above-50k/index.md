@@ -1,6 +1,6 @@
 ---
 title: "How Many Days Has Bitcoin Closed Above $50,000? (1,169 Days)"
-description: "Bitcoin has closed above $50,000 on 1,169 of 4,479 days since Sep 17, 2014 (26.1%). First close above: Feb 17, 2021. Most recent: Dec 9, 2026. Yahoo Finance BTC-USD daily closes."
+description: "Bitcoin has closed above $50,000 on 1,169 of 4,480 days since Sep 17, 2014 (26.1%). First close above: Feb 17, 2021. Most recent: Dec 9, 2026. Yahoo Finance BTC-USD daily closes."
 url: "https://andresblitz.com/bitcoin/above-50k/"
 last_updated: "2026-12-22"
 lang: "en"
@@ -12,13 +12,13 @@ Markets · Bitcoin
 
 # How many days has Bitcoin closed above $50,000?
 
-**1,169 days.** Bitcoin closed above $50,000 on 1,169 of the 4,479 completed daily closes since September 17, 2014, which is 26.1% of all days. The first close above $50,000 was $52,149.01 on February 17, 2021; the most recent was $50,420.13 on December 9, 2026. The latest close, $44,984.32 on December 21, 2026, is 10.0% below $50,000.
+**1,169 days.** Bitcoin closed above $50,000 on 1,169 of the 4,480 completed daily closes since September 17, 2014, which is 26.1% of all days. The first close above $50,000 was $52,149.01 on February 17, 2021; the most recent was $50,420.13 on December 9, 2026. The latest close, $47,983.52 on December 22, 2026, is 4.0% below $50,000.
 
 ## Days Bitcoin closed above $50,000
 
-1,169 of 4,479 days · 26.1%
+1,169 of 4,480 days · 26.1%
 
-<table class="bt"><caption>Bitcoin daily closes above $50,000, September 17, 2014 – December 21, 2026</caption><tbody><tr><th scope="row">Days closed above $50,000</th><td class="n">1,169</td></tr><tr><th scope="row">Share of all completed days</th><td class="n">26.1%</td></tr><tr><th scope="row">Days in the record</th><td class="n">4,479</td></tr><tr><th scope="row">First close above</th><td class="n">February 17, 2021 ($52,149.01)</td></tr><tr><th scope="row">Most recent close above</th><td class="n">December 9, 2026 ($50,420.13)</td></tr><tr><th scope="row">Longest run of closes above</th><td class="n">1,024 days (Feb 14, 2024 – Dec 3, 2026)</td></tr><tr><th scope="row">Current run above</th><td class="n">0 (latest close $44,984.32)</td></tr></tbody></table>
+<table class="bt"><caption>Bitcoin daily closes above $50,000, September 17, 2014 – December 22, 2026</caption><tbody><tr><th scope="row">Days closed above $50,000</th><td class="n">1,169</td></tr><tr><th scope="row">Share of all completed days</th><td class="n">26.1%</td></tr><tr><th scope="row">Days in the record</th><td class="n">4,480</td></tr><tr><th scope="row">First close above</th><td class="n">February 17, 2021 ($52,149.01)</td></tr><tr><th scope="row">Most recent close above</th><td class="n">December 9, 2026 ($50,420.13)</td></tr><tr><th scope="row">Longest run of closes above</th><td class="n">1,024 days (Feb 14, 2024 – Dec 3, 2026)</td></tr><tr><th scope="row">Current run above</th><td class="n">0 (latest close $47,983.52)</td></tr></tbody></table>
 
 Closes above $50,000 by calendar year
 | Year | Days above | Days in data | Share |
@@ -26,7 +26,7 @@ Closes above $50,000 by calendar year
 | 2021 | 144 | 365 | 39.5% |
 | 2024 | 322 | 366 | 88.0% |
 | 2025 | 365 | 365 | 100.0% |
-| 2026 | 338 | 355 | 95.2% |
+| 2026 | 338 | 356 | 94.9% |
 
 Other levels (same data)
 | Closed above | Days | Share | Most recent |
@@ -44,7 +44,7 @@ A day counts when that day’s Yahoo Finance BTC-USD close is above $50,000. Tod
 
 ### How many days has Bitcoin closed above $50,000?
 
-1,169 of 4,479 completed daily closes from September 17, 2014 to December 21, 2026 (26.1%), using Yahoo Finance BTC-USD daily closes.
+1,169 of 4,480 completed daily closes from September 17, 2014 to December 22, 2026 (26.1%), using Yahoo Finance BTC-USD daily closes.
 
 ### When did Bitcoin first close above $50,000?
 

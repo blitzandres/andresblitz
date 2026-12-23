@@ -6,8 +6,40 @@
 <atom:link href="https://andresblitz.com/rates/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Tipos de cambio de Venezuela, Argentina, Colombia, México, Perú y Chile, bitcoin, USD/CAD y tasas de política monetaria, con fuente y hora de cada dato.</description>
 <language>es</language>
-<lastBuildDate>Wed, 23 Dec 2026 05:00:00 GMT</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 08:38:14 GMT</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>Bitcoin (BTC/USD): 47.256 USD</title>
+<link>https://www.coingecko.com/es/monedas/bitcoin</link>
+<guid isPermaLink="false">bitcoin:2026-12-23T08:38:14.000Z:47256</guid>
+<pubDate>Wed, 23 Dec 2026 08:38:14 GMT</pubDate>
+<description>Bitcoin (BTC/USD): 47.256 USD (+3.89 % en 24 h) · CAD 67909. Fuente: CoinGecko. Dato del 2026-12-23T08:38:14Z.</description>
+<source url="https://andresblitz.com/rates/feed.xml">CoinGecko</source>
+</item>
+<item>
+<title>Venezuela: USDT P2P (VES): 1.084,2548 VES por USDT</title>
+<link>https://andresblitz.com/dolar-cripto/</link>
+<guid isPermaLink="false">usdt-ve:2026-12-23T08:38:11.000Z:1084.2548</guid>
+<pubDate>Wed, 23 Dec 2026 08:38:11 GMT</pubDate>
+<description>Venezuela: USDT P2P (VES): 1.084,2548 VES por USDT · brecha +21.93 % vs. Tasa BCV. Fuente: CriptoYa (mediana P2P). Dato del 2026-12-23T08:38:11Z.</description>
+<source url="https://andresblitz.com/rates/feed.xml">CriptoYa (mediana P2P)</source>
+</item>
+<item>
+<title>Colombia: USDT P2P (COP): 3.451,71 COP por USDT</title>
+<link>https://andresblitz.com/dolar-cripto/</link>
+<guid isPermaLink="false">usdt-co:2026-12-23T08:38:06.000Z:3451.71</guid>
+<pubDate>Wed, 23 Dec 2026 08:38:06 GMT</pubDate>
+<description>Colombia: USDT P2P (COP): 3.451,71 COP por USDT · brecha -0.6 % vs. TRM. Fuente: CriptoYa (mediana P2P). Dato del 2026-12-23T08:38:06Z.</description>
+<source url="https://andresblitz.com/rates/feed.xml">CriptoYa (mediana P2P)</source>
+</item>
+<item>
+<title>Argentina: USDT P2P (ARS): 1.755,64 ARS por USDT</title>
+<link>https://andresblitz.com/dolar-cripto/</link>
+<guid isPermaLink="false">usdt-ar:2026-12-23T08:37:59.000Z:1755.64</guid>
+<pubDate>Wed, 23 Dec 2026 08:37:59 GMT</pubDate>
+<description>Argentina: USDT P2P (ARS): 1.755,64 ARS por USDT · brecha +6.08 % vs. Dólar oficial. Fuente: CriptoYa (mediana P2P). Dato del 2026-12-23T08:37:59Z.</description>
+<source url="https://andresblitz.com/rates/feed.xml">CriptoYa (mediana P2P)</source>
+</item>
 <item>
 <title>Colombia: TRM: 3.472,7 COP por USD</title>
 <link>https://andresblitz.com/dolar-colombia/</link>
@@ -15,6 +47,14 @@
 <pubDate>Wed, 23 Dec 2026 05:00:00 GMT</pubDate>
 <description>Colombia: TRM: 3.472,7 COP por USD. Fuente: datos.gov.co (Superintendencia Financiera). Dato del 2026-12-23T05:00:00Z.</description>
 <source url="https://andresblitz.com/rates/feed.xml">datos.gov.co (Superintendencia Financiera)</source>
+</item>
+<item>
+<title>Chile: Dólar observado (Banco Central de Chile): 1.010,87 CLP por USD</title>
+<link>https://andresblitz.com/dolar-chile/</link>
+<guid isPermaLink="false">dolar-chile:2026-12-23T03:00:00.000Z:1010.87</guid>
+<pubDate>Wed, 23 Dec 2026 03:00:00 GMT</pubDate>
+<description>Chile: Dólar observado (Banco Central de Chile): 1.010,87 CLP por USD. Fuente: mindicador.cl (dólar observado, Banco Central de Chile). Dato del 2026-12-23T03:00:00Z.</description>
+<source url="https://andresblitz.com/rates/feed.xml">mindicador.cl (dólar observado, Banco Central de Chile)</source>
 </item>
 <item>
 <title>Argentina: USDT P2P (ARS): 1.752,875 ARS por USDT</title>
@@ -367,46 +407,6 @@
 <pubDate>Mon, 21 Dec 2026 18:05:00 GMT</pubDate>
 <description>Argentina: Dólar blue: 1.705 ARS por USD. Fuente: dolarapi.com. Dato del 2026-12-21T18:05:00Z.</description>
 <source url="https://andresblitz.com/rates/feed.xml">dolarapi.com</source>
-</item>
-<item>
-<title>México: Tipo de cambio FIX (Banxico): 19,9452 MXN por USD</title>
-<link>https://andresblitz.com/dolar-mexico/</link>
-<guid isPermaLink="false">dolar-mexico:2026-12-21T18:00:00.000Z:19.9452</guid>
-<pubDate>Mon, 21 Dec 2026 18:00:00 GMT</pubDate>
-<description>México: Tipo de cambio FIX (Banxico): 19,9452 MXN por USD. Fuente: mx.dolarapi.com (FIX de Banxico). Dato del 2026-12-21T18:00:00Z.</description>
-<source url="https://andresblitz.com/rates/feed.xml">mx.dolarapi.com (FIX de Banxico)</source>
-</item>
-<item>
-<title>Tasa de política: Banco de Canadá: 2,75 %</title>
-<link>https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/</link>
-<guid isPermaLink="false">boc-policy:2026-12-21T16:00:00.000Z:2.75</guid>
-<pubDate>Mon, 21 Dec 2026 16:00:00 GMT</pubDate>
-<description>Tasa de política: Banco de Canadá: 2,75 %. Fuente: Bank of Canada Valet API (V39079). Dato del 2026-12-21T16:00:00Z.</description>
-<source url="https://andresblitz.com/rates/feed.xml">Bank of Canada Valet API (V39079)</source>
-</item>
-<item>
-<title>Tasa de política: Reserva Federal (rango objetivo): 4,00–4,25 %</title>
-<link>https://www.newyorkfed.org/markets/reference-rates/effr</link>
-<guid isPermaLink="false">fed-funds-target:2026-12-21T16:00:00.000Z:4,00–4,25</guid>
-<pubDate>Mon, 21 Dec 2026 16:00:00 GMT</pubDate>
-<description>Tasa de política: Reserva Federal (rango objetivo): 4,00–4,25 % · EFFR 4.14%. Fuente: Federal Reserve Bank of New York Markets API (EFFR). Dato del 2026-12-21T16:00:00Z.</description>
-<source url="https://andresblitz.com/rates/feed.xml">Federal Reserve Bank of New York Markets API (EFFR)</source>
-</item>
-<item>
-<title>Argentina: Dólar oficial: 1.655 ARS por USD</title>
-<link>https://andresblitz.com/dolar-argentina/</link>
-<guid isPermaLink="false">dolar-argentina:2026-12-21T15:05:00.000Z:1655</guid>
-<pubDate>Mon, 21 Dec 2026 15:05:00 GMT</pubDate>
-<description>Argentina: Dólar oficial: 1.655 ARS por USD. Fuente: dolarapi.com. Dato del 2026-12-21T15:05:00Z.</description>
-<source url="https://andresblitz.com/rates/feed.xml">dolarapi.com</source>
-</item>
-<item>
-<title>Chile: Dólar de cierre de mercado: 1.013,2 CLP por USD</title>
-<link>https://andresblitz.com/dolar-chile/</link>
-<guid isPermaLink="false">dolar-chile:2026-12-21T12:07:00.049Z:1013.2</guid>
-<pubDate>Mon, 21 Dec 2026 12:07:00 GMT</pubDate>
-<description>Chile: Dólar de cierre de mercado: 1.013,2 CLP por USD. Fuente: cl.dolarapi.com. Dato del 2026-12-21T12:07:00.049Z.</description>
-<source url="https://andresblitz.com/rates/feed.xml">cl.dolarapi.com</source>
 </item>
 </channel>
 </rss>
