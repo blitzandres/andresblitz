@@ -1,14 +1,16 @@
 {
  "feed": "https://andresblitz.com/rates/feed.xml",
- "generated": "2026-12-23T21:28:37.473Z",
- "skipped": [],
+ "generated": "2026-12-24T01:45:43.341Z",
+ "skipped": [
+  "pboc: https://www.chinamoney.com.cn/r/cms/www/chinamoney/data/currency/bk-lpr.json 403"
+ ],
  "series": {
   "dolar-argentina": {
    "title": "Argentina: Dólar oficial",
    "value": 1655,
    "unit": "ARS por USD",
    "source": "dolarapi.com",
-   "time": "2026-12-23T18:05:00.000Z",
+   "time": "2026-12-23T18:55:00.000Z",
    "url": "https://andresblitz.com/dolar-argentina/"
   },
   "dolar-argentina-blue": {
@@ -16,7 +18,7 @@
    "value": 1705,
    "unit": "ARS por USD",
    "source": "dolarapi.com",
-   "time": "2026-12-23T21:05:00.000Z",
+   "time": "2026-12-23T23:40:00.000Z",
    "url": "https://andresblitz.com/dolar-argentina/"
   },
   "dolar-colombia": {
@@ -37,10 +39,10 @@
   },
   "dolar-peru": {
    "title": "Perú: Dólar de referencia (mercado internacional)",
-   "value": 3.483958,
+   "value": 3.487728,
    "unit": "PEN por USD",
    "source": "open.er-api.com (ExchangeRate-API, tasa de mercado de referencia)",
-   "time": "2026-12-23T00:02:31.000Z",
+   "time": "2026-12-24T00:02:31.000Z",
    "url": "https://andresblitz.com/dolar-peru/"
   },
   "dolar-chile": {
@@ -61,41 +63,41 @@
   },
   "usdt-ve": {
    "title": "Venezuela: USDT P2P (VES)",
-   "value": 1086.7998,
+   "value": 1096.5,
    "unit": "VES por USDT",
-   "extra": "brecha +22.21 % vs. Tasa BCV",
+   "extra": "brecha +23.31 % vs. Tasa BCV",
    "source": "CriptoYa (mediana P2P)",
-   "time": "2026-12-23T21:28:29.000Z",
+   "time": "2026-12-24T01:45:38.000Z",
    "url": "https://andresblitz.com/dolar-cripto/"
   },
   "usdt-ar": {
    "title": "Argentina: USDT P2P (ARS)",
-   "value": 1747.6,
+   "value": 1752.195,
    "unit": "ARS por USDT",
-   "extra": "brecha +5.6 % vs. Dólar oficial",
+   "extra": "brecha +5.87 % vs. Dólar oficial",
    "source": "CriptoYa (mediana P2P)",
-   "time": "2026-12-23T21:28:26.000Z",
+   "time": "2026-12-24T01:45:30.000Z",
    "url": "https://andresblitz.com/dolar-cripto/"
   },
   "usdt-co": {
    "title": "Colombia: USDT P2P (COP)",
-   "value": 3415.9975,
+   "value": 3406.7325,
    "unit": "COP por USDT",
-   "extra": "brecha -1.63 % vs. TRM",
+   "extra": "brecha -1.28 % vs. TRM",
    "source": "CriptoYa (mediana P2P)",
-   "time": "2026-12-23T21:28:31.000Z",
+   "time": "2026-12-24T01:45:33.000Z",
    "url": "https://andresblitz.com/dolar-cripto/"
   },
   "bitcoin": {
    "title": "Bitcoin (BTC/USD)",
-   "value": 46875,
+   "value": 47079,
    "unit": "USD",
-   "change24h": -1.86,
-   "extra": "CAD 67342",
+   "change24h": -0.23,
+   "extra": "CAD 67601",
    "source": "CoinGecko",
-   "time": "2026-12-23T21:28:08.000Z",
+   "time": "2026-12-24T01:44:43.000Z",
    "url": "https://www.coingecko.com/es/monedas/bitcoin",
-   "fetched": "2026-12-23T21:28:34.793Z"
+   "fetched": "2026-12-24T01:45:41.964Z"
   },
   "usdcad": {
    "title": "USD/CAD (Banco de Canadá)",
@@ -137,7 +139,8 @@
    "extra": "LPR 5 años 3.50%",
    "source": "China Foreign Exchange Trade System (chinamoney.com.cn)",
    "time": "2026-12-21T01:00:00.000Z",
-   "url": "https://www.chinamoney.com.cn/english/bmklpr/"
+   "url": "https://www.chinamoney.com.cn/english/bmklpr/",
+   "stale": true
   }
  }
 }
