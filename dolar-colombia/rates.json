@@ -3,7 +3,7 @@
  "currency": "COP",
  "base": "USD",
  "source": "datos.gov.co (Superintendencia Financiera)",
- "updated": "2026-12-24T05:00:00.000Z",
+ "updated": "2026-12-24T12:07:23.277Z",
  "rates": {
   "trm": {
    "compra": null,
@@ -12,9 +12,9 @@
    "hasta": "2026-12-24"
   },
   "mercado": {
-   "compra": 3535.07,
-   "venta": 3538.57,
-   "f": "2026-12-10T20:07:35.646Z"
+   "compra": 3426.85,
+   "venta": 3430.35,
+   "f": "2026-12-24T12:07:23.277Z"
   }
  }
 }
