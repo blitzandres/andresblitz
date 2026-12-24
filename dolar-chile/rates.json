@@ -4,12 +4,12 @@
  "base": "USD",
  "source": "mindicador.cl (dólar observado, Banco Central de Chile)",
  "label": "Dólar observado (Banco Central de Chile)",
- "updated": "2026-12-23T20:06:44.105Z",
+ "updated": "2026-12-24T03:00:00.000Z",
  "rates": {
   "ref": {
    "compra": null,
-   "venta": 1010.87,
-   "f": "2026-12-23T03:00:00.000Z"
+   "venta": 1017.05,
+   "f": "2026-12-24T03:00:00.000Z"
   },
   "mercado": {
    "compra": 1012.5,
