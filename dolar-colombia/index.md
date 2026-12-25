@@ -22,17 +22,17 @@ pesos por 1 dólar · vigente desde 25 de diciembre de 2026
 
 ### Mercado · compra
 
-$ 3.426,85
+$ 3.401,02
 
 lo que pagan por tu dólar
 
 ### Mercado · venta
 
-$ 3.430,35
+$ 3.404,52
 
 lo que cuesta comprar un dólar
 
-Fuente: datos.gov.co (Superintendencia Financiera), actualizado 25/12/2026, 12:00 a. m. (hora de Colombia)
+Fuente: datos.gov.co (Superintendencia Financiera), actualizado 25/12/2026, 7:07 a. m. (hora de Colombia)
 
 ## Conversor de pesos colombianos a dólares (COP ↔ USD)
 

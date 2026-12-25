@@ -2,7 +2,7 @@
 title: "Bitcoin’s Highest Close Ever: $124,752.53 on October 6, 2025"
 description: "Bitcoin’s highest daily close is $124,752.53 on Oct 6, 2025 (Yahoo Finance BTC-USD). As of Dec 24, 2026: 444 days since, latest close $49,187.50, 60.6% below it."
 url: "https://andresblitz.com/bitcoin/highest-close/"
-last_updated: "2026-12-24"
+last_updated: "2026-12-25"
 lang: "en"
 ---
 
