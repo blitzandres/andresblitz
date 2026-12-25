@@ -389,7 +389,7 @@ export const site = {
       "kind": "page",
       "lang": "es-CL",
       "summary": "Dólar observado de hoy en Chile según el Banco Central, precio de compra y venta en el mercado y conversor de pesos chilenos a dólares.",
-      "last_updated": "2026-12-24",
+      "last_updated": "2026-12-25",
       "topics": [
         "dólar observado",
         "Banco Central de Chile",
@@ -407,7 +407,7 @@ export const site = {
       "kind": "page",
       "lang": "es-CO",
       "summary": "TRM de hoy en Colombia: tasa representativa del mercado certificada por la Superintendencia Financiera, precio del dólar en casas de cambio y conversor de pesos colombianos a dólares.",
-      "last_updated": "2026-12-24",
+      "last_updated": "2026-12-25",
       "topics": [
         "TRM",
         "dólar hoy",
