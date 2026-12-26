@@ -1,6 +1,6 @@
 {
  "feed": "https://andresblitz.com/rates/feed.xml",
- "generated": "2026-12-26T14:49:56.923Z",
+ "generated": "2026-12-26T19:21:12.541Z",
  "skipped": [],
  "series": {
   "dolar-argentina": {
@@ -16,7 +16,7 @@
    "value": 1705,
    "unit": "ARS por USD",
    "source": "dolarapi.com",
-   "time": "2026-12-26T12:02:00.000Z",
+   "time": "2026-12-26T18:04:00.000Z",
    "url": "https://andresblitz.com/dolar-argentina/"
   },
   "dolar-colombia": {
@@ -61,41 +61,41 @@
   },
   "usdt-ve": {
    "title": "Venezuela: USDT P2P (VES)",
-   "value": 1116.775,
+   "value": 1119.7712,
    "unit": "VES por USDT",
-   "extra": "brecha +25.59 % vs. Tasa BCV",
+   "extra": "brecha +25.92 % vs. Tasa BCV",
    "source": "CriptoYa (mediana P2P)",
-   "time": "2026-12-26T14:49:24.000Z",
+   "time": "2026-12-26T19:21:04.000Z",
    "url": "https://andresblitz.com/dolar-cripto/"
   },
   "usdt-ar": {
    "title": "Argentina: USDT P2P (ARS)",
-   "value": 1761.05,
+   "value": 1761.625,
    "unit": "ARS por USDT",
-   "extra": "brecha +6.41 % vs. Dólar oficial",
+   "extra": "brecha +6.44 % vs. Dólar oficial",
    "source": "CriptoYa (mediana P2P)",
-   "time": "2026-12-26T14:49:34.000Z",
+   "time": "2026-12-26T19:21:03.000Z",
    "url": "https://andresblitz.com/dolar-cripto/"
   },
   "usdt-co": {
    "title": "Colombia: USDT P2P (COP)",
-   "value": 3386.495,
+   "value": 3382.8575,
    "unit": "COP por USDT",
-   "extra": "brecha 0 % vs. TRM",
+   "extra": "brecha -0.11 % vs. TRM",
    "source": "CriptoYa (mediana P2P)",
-   "time": "2026-12-26T14:49:47.000Z",
+   "time": "2026-12-26T19:20:48.000Z",
    "url": "https://andresblitz.com/dolar-cripto/"
   },
   "bitcoin": {
    "title": "Bitcoin (BTC/USD)",
-   "value": 49361,
+   "value": 49450,
    "unit": "USD",
-   "change24h": -0.1,
-   "extra": "CAD 70885",
+   "change24h": 0.17,
+   "extra": "CAD 71012",
    "source": "CoinGecko",
-   "time": "2026-12-26T14:48:50.000Z",
+   "time": "2026-12-26T19:20:50.000Z",
    "url": "https://www.coingecko.com/es/monedas/bitcoin",
-   "fetched": "2026-12-26T14:49:54.807Z"
+   "fetched": "2026-12-26T19:21:10.297Z"
   },
   "usdcad": {
    "title": "USD/CAD (Banco de Canadá)",
