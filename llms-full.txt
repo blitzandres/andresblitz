@@ -1186,12 +1186,12 @@ Tasa que ofrece (VES por USD)
 
 | Prioridad | sat/vB | Envío típico (~140 vB) |
 | --- | --- | --- |
-| Rápida (~10 min) | 1 | 140 sats ≈ 0,07 USD |
+| Rápida (~10 min) | 2 | 280 sats ≈ 0,14 USD |
 | Media (~30 min) | 1 | 140 sats ≈ 0,07 USD |
 | Normal (~1 h) | 1 | 140 sats ≈ 0,07 USD |
 | Económica | 1 | 140 sats ≈ 0,07 USD |
 
-Fuente: [mempool.space](https://mempool.space/), 27 dic 2026, 16:30 UTC. Solo como referencia: tu plataforma o billetera fija la comisión real, y las plataformas suelen cobrar un monto fijo distinto.
+Fuente: [mempool.space](https://mempool.space/), 27 dic 2026, 20:55 UTC. Solo como referencia: tu plataforma o billetera fija la comisión real, y las plataformas suelen cobrar un monto fijo distinto.
 
 ## Cómo se calcula
 
@@ -1244,7 +1244,7 @@ lang: "es"
 
 # Convertidor cripto a bolívares, pesos y dólares
 
-Bitcoin, sats, Ethereum, USDT y otras criptomonedas ↔ VES, ARS (oficial y blue), COP, MXN, PEN, CLP, USD y CAD con tasas de referencia. Actualizado 27 dic 2026, 16:30 UTC.
+Bitcoin, sats, Ethereum, USDT y otras criptomonedas ↔ VES, ARS (oficial y blue), COP, MXN, PEN, CLP, USD y CAD con tasas de referencia. Actualizado 27 dic 2026, 20:55 UTC.
 
 Referencial, no es asesoría financiera.
 
@@ -1260,15 +1260,15 @@ Activa JavaScript para usar el convertidor; abajo está la tabla de referencia.
 
 | Moneda | Valor | Tasa usada |
 | --- | --- | --- |
-| Bolívares (tasa BCV) | 44.340.048 VES | Banco Central de Venezuela vía ve.dolarapi.com |
-| Pesos argentinos (oficial) | 82.521.610 ARS | dolarapi.com |
-| Pesos argentinos (blue) | 85.014.710 ARS | dolarapi.com |
-| Pesos colombianos (TRM) | 168.862.649 COP | datos.gov.co (Superintendencia Financiera) |
-| Pesos mexicanos (FIX) | 989.811 MXN | mx.dolarapi.com (FIX de Banxico) |
-| Soles peruanos | 173.840,22 PEN | open.er-api.com (ExchangeRate-API, tasa de mercado de referencia) |
-| Pesos chilenos | 50.712.147 CLP | mindicador.cl (dólar observado, Banco Central de Chile) |
-| Dólares estadounidenses | 49.862 USD | — |
-| Dólares canadienses | 71.497,12 CAD | Bank of Canada Valet API (FXUSDCAD) |
+| Bolívares (tasa BCV) | 44.306.256 VES | Banco Central de Venezuela vía ve.dolarapi.com |
+| Pesos argentinos (oficial) | 82.458.720 ARS | dolarapi.com |
+| Pesos argentinos (blue) | 84.949.920 ARS | dolarapi.com |
+| Pesos colombianos (TRM) | 168.733.958 COP | datos.gov.co (Superintendencia Financiera) |
+| Pesos mexicanos (FIX) | 989.056 MXN | mx.dolarapi.com (FIX de Banxico) |
+| Soles peruanos | 173.707,74 PEN | open.er-api.com (ExchangeRate-API, tasa de mercado de referencia) |
+| Pesos chilenos | 50.673.499 CLP | mindicador.cl (dólar observado, Banco Central de Chile) |
+| Dólares estadounidenses | 49.824 USD | — |
+| Dólares canadienses | 71.442,63 CAD | Bank of Canada Valet API (FXUSDCAD) |
 
 Historial del bitcoin: [días en cada precio desde 2014](https://andresblitz.com/bitcoin/es/), con el [gráfico interactivo por rangos de precio](https://andresblitz.com/bitcoin/) (en inglés).
 
@@ -1315,7 +1315,7 @@ Feed de tasas: [RSS](https://andresblitz.com/rates/feed.xml)
 title: "Dólar hoy en Argentina: oficial, blue, MEP, CCL y cripto"
 description: "Cotización del dólar hoy en Argentina: oficial, blue, MEP, contado con liquidación, cripto y tarjeta, con conversor de pesos a dólares y explicación de cada tipo de cambio."
 url: "https://andresblitz.com/dolar-argentina/"
-last_updated: "2026-12-26"
+last_updated: "2026-12-27"
 lang: "es-AR"
 ---
 
@@ -1363,7 +1363,7 @@ $ 2.151,50
 
 Compra $ 2.086,50
 
-Fuente: dolarapi.com, actualizado 27 dic 2026, 12:04 p. m. (hora de Buenos Aires)
+Fuente: dolarapi.com, actualizado 27 dic 2026, 3:05 p. m. (hora de Buenos Aires)
 
 ## Conversor de pesos a dólares (ARS ↔ USD)
 
@@ -1431,7 +1431,7 @@ Todas estas tasas también se publican juntas en el [feed RSS de tasas](https://
 title: "Dólar hoy en Chile: dólar observado y conversor de pesos"
 description: "Dólar observado de hoy en Chile según el Banco Central, precio de compra y venta en el mercado y conversor de pesos chilenos a dólares."
 url: "https://andresblitz.com/dolar-chile/"
-last_updated: "2026-12-26"
+last_updated: "2026-12-27"
 lang: "es-CL"
 ---
 
@@ -1518,7 +1518,7 @@ Todas estas tasas también se publican juntas en el [feed RSS de tasas](https://
 title: "Dólar hoy en Colombia: TRM oficial y conversor de pesos"
 description: "TRM de hoy en Colombia: tasa representativa del mercado certificada por la Superintendencia Financiera, precio del dólar en casas de cambio y conversor de pesos colombianos a dólares."
 url: "https://andresblitz.com/dolar-colombia/"
-last_updated: "2026-12-26"
+last_updated: "2026-12-27"
 lang: "es-CO"
 ---
 
@@ -1620,13 +1620,13 @@ lang: "es"
 
 # Dólar cripto hoy: USDT P2P vs. tasa oficial
 
-Precio mediano del USDT en el mercado entre personas (P2P) en Venezuela, Argentina y Colombia, y su brecha con la tasa oficial. Actualizado 27 dic, 16:30 UTC.
+Precio mediano del USDT en el mercado entre personas (P2P) en Venezuela, Argentina y Colombia, y su brecha con la tasa oficial. Actualizado 27 dic, 20:55 UTC.
 
 Referencial, no es asesoría financiera.
 
--   En Venezuela, USDT está 25,2 % sobre la tasa BCV hoy, más alto que la semana pasada (23,3 %).
--   En Argentina, USDT está 6,6 % sobre el dólar oficial hoy, casi igual que la semana pasada (6,2 %).
--   En Colombia, USDT está 0,1 % bajo la TRM hoy, más alto que la semana pasada (-0,9 %).
+-   En Venezuela, USDT está 24,6 % sobre la tasa BCV hoy, más alto que la semana pasada (22,5 %).
+-   En Argentina, USDT está 6,6 % sobre el dólar oficial hoy, más alto que la semana pasada (6,1 %).
+-   En Colombia, USDT está 0,0 % sobre la TRM hoy, más alto que la semana pasada (-0,9 %).
 
   
 
@@ -1638,7 +1638,7 @@ USDT/VES
 
 USDT P2P
 
-1.113,72
+1.108,12
 
 lo que se paga por un dólar digital entre personas
 
@@ -1650,11 +1650,11 @@ la referencia de bancos y trámites
 
 Brecha
 
-+25,24 %
++24,61 %
 
 cuánto más cuesta el dólar fuera del canal oficial
 
-[CriptoYa (mediana P2P)](https://criptoya.com/)27 dic, 16:30 UTCOficial: Banco Central de Venezuela vía ve.dolarapi.com
+[CriptoYa (mediana P2P)](https://criptoya.com/)27 dic, 20:55 UTCOficial: Banco Central de Venezuela vía ve.dolarapi.com
 
 ### Argentina
 
@@ -1662,7 +1662,7 @@ USDT/ARS
 
 USDT P2P
 
-1.764,75
+1.764,65
 
 lo que se paga por un dólar digital entre personas
 
@@ -1678,7 +1678,7 @@ Brecha
 
 cuánto más cuesta el dólar fuera del canal oficial
 
-[CriptoYa (mediana P2P)](https://criptoya.com/)27 dic, 16:30 UTCOficial: dolarapi.com
+[CriptoYa (mediana P2P)](https://criptoya.com/)27 dic, 20:55 UTCOficial: dolarapi.com
 
 ### Colombia
 
@@ -1686,7 +1686,7 @@ USDT/COP
 
 USDT P2P
 
-3.384,85
+3.386,62
 
 lo que se paga por un dólar digital entre personas
 
@@ -1698,11 +1698,11 @@ la referencia de bancos y trámites
 
 Brecha
 
-\-0,05 %
+0,00 %
 
 cuánto más cuesta el dólar fuera del canal oficial
 
-[CriptoYa (mediana P2P)](https://criptoya.com/)27 dic, 16:30 UTCOficial: datos.gov.co (Superintendencia Financiera)
+[CriptoYa (mediana P2P)](https://criptoya.com/)27 dic, 20:55 UTCOficial: datos.gov.co (Superintendencia Financiera)
 
 ## Brecha USDT vs. oficial, últimos 7 días (%)
 
@@ -1713,26 +1713,26 @@ Cada punto es una actualización (se actualiza varias veces al día). La tabla t
 USDT P2P frente a la tasa oficial
 | País | USDT P2P | Oficial | Brecha | Fuente y hora |
 | --- | --- | --- | --- | --- |
-| Venezuela VES | 1.113,72 | [889,26](https://andresblitz.com/tasa-bcv/) Tasa BCV | +25,24 % | CriptoYa (mediana P2P) · 27 dic, 16:30 UTC  
+| Venezuela VES | 1.108,12 | [889,26](https://andresblitz.com/tasa-bcv/) Tasa BCV | +24,61 % | CriptoYa (mediana P2P) · 27 dic, 20:55 UTC  
 Oficial: Banco Central de Venezuela vía ve.dolarapi.com · 30 oct, 04:00 UTC |
-| Argentina ARS | 1.764,75 | [1.655,00](https://andresblitz.com/dolar-argentina/) Dólar oficial | +6,63 % | CriptoYa (mediana P2P) · 27 dic, 16:30 UTC  
+| Argentina ARS | 1.764,65 | [1.655,00](https://andresblitz.com/dolar-argentina/) Dólar oficial | +6,63 % | CriptoYa (mediana P2P) · 27 dic, 20:55 UTC  
 Oficial: dolarapi.com · 24 dic, 18:55 UTC |
-| Colombia COP | 3.384,85 | [3.386,60](https://andresblitz.com/dolar-colombia/) TRM | \-0,05 % | CriptoYa (mediana P2P) · 27 dic, 16:30 UTC  
+| Colombia COP | 3.386,62 | [3.386,60](https://andresblitz.com/dolar-colombia/) TRM | 0,00 % | CriptoYa (mediana P2P) · 27 dic, 20:55 UTC  
 Oficial: datos.gov.co (Superintendencia Financiera) · 25 dic, 05:00 UTC |
 
 ## Bitcoin y otras criptomonedas (USD)
 
 | Moneda | USD | 24 h |
 | --- | --- | --- |
-| BTC | 49.784,00 | +1,40 % |
-| ETH | 1.594,71 | +1,26 % |
+| BTC | 49.862,00 | +1,15 % |
+| ETH | 1.594,43 | +1,00 % |
 | USDT | 0,9995 | +0,02 % |
-| USDC | 0,9998 | +0,01 % |
-| SOL | 60,61 | +1,01 % |
-| XRP | 0,8022 | \-0,20 % |
-| BNB | 468,95 | +0,71 % |
+| USDC | 0,9997 | 0,00 % |
+| SOL | 60,56 | +0,51 % |
+| XRP | 0,8000 | \-0,82 % |
+| BNB | 468,67 | +0,41 % |
 
-Precios: [CoinGecko](https://www.coingecko.com/es) · actualizado 27 dic, 16:30 UTC.
+Precios: [CoinGecko](https://www.coingecko.com/es) · actualizado 27 dic, 20:55 UTC.
 
 Historial del bitcoin: [días en cada precio desde 2014](https://andresblitz.com/bitcoin/es/), con el [gráfico interactivo por rangos de precio](https://andresblitz.com/bitcoin/) (en inglés).
 
