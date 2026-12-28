@@ -16,9 +16,9 @@ El dólar observado que informa el Banco Central de Chile y una cotización de c
 
 ### Dólar observado (Banco Central de Chile)
 
-$ 1.017,05
+$ 1.015,18
 
-pesos por 1 dólar · fecha 24 de diciembre de 2026
+pesos por 1 dólar · fecha 28 de diciembre de 2026
 
 ### Mercado · compra
 
@@ -32,7 +32,7 @@ $ 1.013,83
 
 lo que cuesta un dólar
 
-Fuente: mindicador.cl (dólar observado, Banco Central de Chile), actualizado 27-12-2026, 9:43 a. m. (hora de Chile)
+Fuente: mindicador.cl (dólar observado, Banco Central de Chile), actualizado 28-12-2026, 12:00 a. m. (hora de Chile)
 
 ## Conversor de pesos chilenos a dólares (CLP ↔ USD)
 
