@@ -28,9 +28,9 @@ Compra $ 1.685,00
 
 ### Dólar MEP (bolsa)
 
-$ 1.928,80
+$ 1.664,79
 
-Compra $ 1.597,00
+Compra $ 1.664,79
 
 ### Contado con liqui (CCL)
 
@@ -50,7 +50,7 @@ $ 2.151,50
 
 Compra $ 2.086,50
 
-Fuente: dolarapi.com, actualizado 27 dic 2026, 3:05 p. m. (hora de Buenos Aires)
+Fuente: dolarapi.com, actualizado 27 dic 2026, 9:15 p. m. (hora de Buenos Aires)
 
 ## Conversor de pesos a dólares (ARS ↔ USD)
 
