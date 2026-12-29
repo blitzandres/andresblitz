@@ -2,7 +2,7 @@
 title: "Dólar hoy en Colombia: TRM oficial y conversor de pesos"
 description: "TRM de hoy en Colombia: tasa representativa del mercado certificada por la Superintendencia Financiera, precio del dólar en casas de cambio y conversor de pesos colombianos a dólares."
 url: "https://andresblitz.com/dolar-colombia/"
-last_updated: "2026-12-27"
+last_updated: "2026-12-28"
 lang: "es-CO"
 ---
 
@@ -16,23 +16,23 @@ Tasa Representativa del Mercado certificada por la Superintendencia Financiera y
 
 ### TRM vigente (dólar oficial)
 
-$ 3.386,60
+$ 3.406,91
 
-pesos por 1 dólar · vigente desde 25 de diciembre de 2026
+pesos por 1 dólar · vigente desde 29 de diciembre de 2026
 
 ### Mercado · compra
 
-$ 3.398,18
+$ 3.412,41
 
 lo que pagan por tu dólar
 
 ### Mercado · venta
 
-$ 3.401,68
+$ 3.415,91
 
 lo que cuesta comprar un dólar
 
-Fuente: datos.gov.co (Superintendencia Financiera), actualizado 28/12/2026, 7:07 a. m. (hora de Colombia)
+Fuente: datos.gov.co (Superintendencia Financiera), actualizado 29/12/2026, 12:00 a. m. (hora de Colombia)
 
 ## Conversor de pesos colombianos a dólares (COP ↔ USD)
 
