@@ -3,18 +3,18 @@
  "currency": "COP",
  "base": "USD",
  "source": "datos.gov.co (Superintendencia Financiera)",
- "updated": "2026-12-30T12:08:16.527Z",
+ "updated": "2026-12-31T05:00:00.000Z",
  "rates": {
   "trm": {
    "compra": null,
-   "venta": 3419.64,
-   "f": "2026-12-30T00:00:00-05:00",
-   "hasta": "2026-12-30"
+   "venta": 3466.66,
+   "f": "2026-12-31T00:00:00-05:00",
+   "hasta": "2027-01-04"
   },
   "mercado": {
-   "compra": 3425.97,
-   "venta": 3429.47,
-   "f": "2026-12-30T12:08:16.527Z"
+   "compra": 3479.69,
+   "venta": 3483.19,
+   "f": "2026-12-30T20:07:54.459Z"
   }
  }
 }
