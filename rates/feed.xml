@@ -6,8 +6,40 @@
 <atom:link href="https://andresblitz.com/rates/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Tipos de cambio de Venezuela, Argentina, Colombia, México, Perú y Chile, bitcoin, USD/CAD y tasas de política monetaria, con fuente y hora de cada dato.</description>
 <language>es</language>
-<lastBuildDate>Fri, 01 Jan 2027 02:35:28 GMT</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 10:08:29 GMT</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>Argentina: USDT P2P (ARS): 1.770,02 ARS por USDT</title>
+<link>https://andresblitz.com/dolar-cripto/</link>
+<guid isPermaLink="false">usdt-ar:2027-01-01T10:08:29.000Z:1770.02</guid>
+<pubDate>Fri, 01 Jan 2027 10:08:29 GMT</pubDate>
+<description>Argentina: USDT P2P (ARS): 1.770,02 ARS por USDT · brecha +6.95 % vs. Dólar oficial. Fuente: CriptoYa (mediana P2P). Dato del 2027-01-01T10:08:29Z.</description>
+<source url="https://andresblitz.com/rates/feed.xml">CriptoYa (mediana P2P)</source>
+</item>
+<item>
+<title>Venezuela: USDT P2P (VES): 1.122,8925 VES por USDT</title>
+<link>https://andresblitz.com/dolar-cripto/</link>
+<guid isPermaLink="false">usdt-ve:2027-01-01T10:08:26.000Z:1122.8925</guid>
+<pubDate>Fri, 01 Jan 2027 10:08:26 GMT</pubDate>
+<description>Venezuela: USDT P2P (VES): 1.122,8925 VES por USDT · brecha +26.27 % vs. Tasa BCV. Fuente: CriptoYa (mediana P2P). Dato del 2027-01-01T10:08:26Z.</description>
+<source url="https://andresblitz.com/rates/feed.xml">CriptoYa (mediana P2P)</source>
+</item>
+<item>
+<title>Bitcoin (BTC/USD): 49.495 USD</title>
+<link>https://www.coingecko.com/es/monedas/bitcoin</link>
+<guid isPermaLink="false">bitcoin:2027-01-01T10:08:14.000Z:49495</guid>
+<pubDate>Fri, 01 Jan 2027 10:08:14 GMT</pubDate>
+<description>Bitcoin (BTC/USD): 49.495 USD (-2.63 % en 24 h) · CAD 71520. Fuente: CoinGecko. Dato del 2027-01-01T10:08:14Z.</description>
+<source url="https://andresblitz.com/rates/feed.xml">CoinGecko</source>
+</item>
+<item>
+<title>Colombia: USDT P2P (COP): 3.427,94 COP por USDT</title>
+<link>https://andresblitz.com/dolar-cripto/</link>
+<guid isPermaLink="false">usdt-co:2027-01-01T10:07:58.000Z:3427.94</guid>
+<pubDate>Fri, 01 Jan 2027 10:07:58 GMT</pubDate>
+<description>Colombia: USDT P2P (COP): 3.427,94 COP por USDT · brecha -1.12 % vs. TRM. Fuente: CriptoYa (mediana P2P). Dato del 2027-01-01T10:07:58Z.</description>
+<source url="https://andresblitz.com/rates/feed.xml">CriptoYa (mediana P2P)</source>
+</item>
 <item>
 <title>Colombia: USDT P2P (COP): 3.430,004 COP por USDT</title>
 <link>https://andresblitz.com/dolar-cripto/</link>
@@ -375,38 +407,6 @@
 <pubDate>Wed, 30 Dec 2026 11:43:14 GMT</pubDate>
 <description>Colombia: USDT P2P (COP): 3.401,75 COP por USDT · brecha -0.52 % vs. TRM. Fuente: CriptoYa (mediana P2P). Dato del 2026-12-30T11:43:14Z.</description>
 <source url="https://andresblitz.com/rates/feed.xml">CriptoYa (mediana P2P)</source>
-</item>
-<item>
-<title>Argentina: USDT P2P (ARS): 1.747 ARS por USDT</title>
-<link>https://andresblitz.com/dolar-cripto/</link>
-<guid isPermaLink="false">usdt-ar:2026-12-30T11:42:50.000Z:1747</guid>
-<pubDate>Wed, 30 Dec 2026 11:42:50 GMT</pubDate>
-<description>Argentina: USDT P2P (ARS): 1.747 ARS por USDT · brecha +5.56 % vs. Dólar oficial. Fuente: CriptoYa (mediana P2P). Dato del 2026-12-30T11:42:50Z.</description>
-<source url="https://andresblitz.com/rates/feed.xml">CriptoYa (mediana P2P)</source>
-</item>
-<item>
-<title>Bitcoin (BTC/USD): 48.857 USD</title>
-<link>https://www.coingecko.com/es/monedas/bitcoin</link>
-<guid isPermaLink="false">bitcoin:2026-12-30T11:42:24.000Z:48857</guid>
-<pubDate>Wed, 30 Dec 2026 11:42:24 GMT</pubDate>
-<description>Bitcoin (BTC/USD): 48.857 USD (+1.18 % en 24 h) · CAD 70549. Fuente: CoinGecko. Dato del 2026-12-30T11:42:24Z.</description>
-<source url="https://andresblitz.com/rates/feed.xml">CoinGecko</source>
-</item>
-<item>
-<title>Colombia: TRM: 3.419,64 COP por USD</title>
-<link>https://andresblitz.com/dolar-colombia/</link>
-<guid isPermaLink="false">dolar-colombia:2026-12-30T05:00:00.000Z:3419.64</guid>
-<pubDate>Wed, 30 Dec 2026 05:00:00 GMT</pubDate>
-<description>Colombia: TRM: 3.419,64 COP por USD. Fuente: datos.gov.co (Superintendencia Financiera). Dato del 2026-12-30T05:00:00Z.</description>
-<source url="https://andresblitz.com/rates/feed.xml">datos.gov.co (Superintendencia Financiera)</source>
-</item>
-<item>
-<title>Bitcoin (BTC/USD): 48.099 USD</title>
-<link>https://www.coingecko.com/es/monedas/bitcoin</link>
-<guid isPermaLink="false">bitcoin:2026-12-30T03:41:22.000Z:48099</guid>
-<pubDate>Wed, 30 Dec 2026 03:41:22 GMT</pubDate>
-<description>Bitcoin (BTC/USD): 48.099 USD (-1.95 % en 24 h) · CAD 69351. Fuente: CoinGecko. Dato del 2026-12-30T03:41:22Z.</description>
-<source url="https://andresblitz.com/rates/feed.xml">CoinGecko</source>
 </item>
 </channel>
 </rss>

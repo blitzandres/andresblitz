@@ -1,5 +1,51 @@
 [
  {
+  "guid": "usdt-ar:2027-01-01T10:08:29.000Z:1770.02",
+  "key": "usdt-ar",
+  "title": "Argentina: USDT P2P (ARS)",
+  "value": 1770.02,
+  "unit": "ARS por USDT",
+  "extra": "brecha +6.95 % vs. Dólar oficial",
+  "source": "CriptoYa (mediana P2P)",
+  "time": "2027-01-01T10:08:29.000Z",
+  "url": "https://andresblitz.com/dolar-cripto/"
+ },
+ {
+  "guid": "usdt-ve:2027-01-01T10:08:26.000Z:1122.8925",
+  "key": "usdt-ve",
+  "title": "Venezuela: USDT P2P (VES)",
+  "value": 1122.8925,
+  "unit": "VES por USDT",
+  "extra": "brecha +26.27 % vs. Tasa BCV",
+  "source": "CriptoYa (mediana P2P)",
+  "time": "2027-01-01T10:08:26.000Z",
+  "url": "https://andresblitz.com/dolar-cripto/"
+ },
+ {
+  "guid": "bitcoin:2027-01-01T10:08:14.000Z:49495",
+  "key": "bitcoin",
+  "title": "Bitcoin (BTC/USD)",
+  "value": 49495,
+  "unit": "USD",
+  "change24h": -2.63,
+  "extra": "CAD 71520",
+  "source": "CoinGecko",
+  "time": "2027-01-01T10:08:14.000Z",
+  "url": "https://www.coingecko.com/es/monedas/bitcoin",
+  "fetched": "2027-01-01T10:08:36.006Z"
+ },
+ {
+  "guid": "usdt-co:2027-01-01T10:07:58.000Z:3427.94",
+  "key": "usdt-co",
+  "title": "Colombia: USDT P2P (COP)",
+  "value": 3427.94,
+  "unit": "COP por USDT",
+  "extra": "brecha -1.12 % vs. TRM",
+  "source": "CriptoYa (mediana P2P)",
+  "time": "2027-01-01T10:07:58.000Z",
+  "url": "https://andresblitz.com/dolar-cripto/"
+ },
+ {
   "guid": "usdt-co:2027-01-01T02:35:28.000Z:3430.004",
   "key": "usdt-co",
   "title": "Colombia: USDT P2P (COP)",
@@ -497,52 +543,5 @@
   "source": "CriptoYa (mediana P2P)",
   "time": "2026-12-30T11:43:14.000Z",
   "url": "https://andresblitz.com/dolar-cripto/"
- },
- {
-  "guid": "usdt-ar:2026-12-30T11:42:50.000Z:1747",
-  "key": "usdt-ar",
-  "title": "Argentina: USDT P2P (ARS)",
-  "value": 1747,
-  "unit": "ARS por USDT",
-  "extra": "brecha +5.56 % vs. Dólar oficial",
-  "source": "CriptoYa (mediana P2P)",
-  "time": "2026-12-30T11:42:50.000Z",
-  "url": "https://andresblitz.com/dolar-cripto/"
- },
- {
-  "guid": "bitcoin:2026-12-30T11:42:24.000Z:48857",
-  "key": "bitcoin",
-  "title": "Bitcoin (BTC/USD)",
-  "value": 48857,
-  "unit": "USD",
-  "change24h": 1.18,
-  "extra": "CAD 70549",
-  "source": "CoinGecko",
-  "time": "2026-12-30T11:42:24.000Z",
-  "url": "https://www.coingecko.com/es/monedas/bitcoin",
-  "fetched": "2026-12-30T11:43:27.428Z"
- },
- {
-  "guid": "dolar-colombia:2026-12-30T05:00:00.000Z:3419.64",
-  "key": "dolar-colombia",
-  "title": "Colombia: TRM",
-  "value": 3419.64,
-  "unit": "COP por USD",
-  "source": "datos.gov.co (Superintendencia Financiera)",
-  "time": "2026-12-30T05:00:00.000Z",
-  "url": "https://andresblitz.com/dolar-colombia/"
- },
- {
-  "guid": "bitcoin:2026-12-30T03:41:22.000Z:48099",
-  "key": "bitcoin",
-  "title": "Bitcoin (BTC/USD)",
-  "value": 48099,
-  "unit": "USD",
-  "change24h": -1.95,
-  "extra": "CAD 69351",
-  "source": "CoinGecko",
-  "time": "2026-12-30T03:41:22.000Z",
-  "url": "https://www.coingecko.com/es/monedas/bitcoin",
-  "fetched": "2026-12-30T03:41:32.100Z"
  }
 ]
