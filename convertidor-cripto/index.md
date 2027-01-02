@@ -2,7 +2,7 @@
 title: "Convertidor cripto: BTC, ETH y USDT a bolívares y pesos"
 description: "Convierte Bitcoin, satoshis, Ethereum, USDT y otras criptomonedas a bolívares, pesos argentinos (oficial y blue), colombianos, mexicanos y chilenos, soles, dólares y dólares canadienses, y al revés. Fuente y hora de cada tasa."
 url: "https://andresblitz.com/convertidor-cripto/"
-last_updated: "2027-01-01"
+last_updated: "2027-01-02"
 lang: "es"
 ---
 
@@ -10,7 +10,7 @@ lang: "es"
 
 # Convertidor cripto a bolívares, pesos y dólares
 
-Bitcoin, sats, Ethereum, USDT y otras criptomonedas ↔ VES, ARS (oficial y blue), COP, MXN, PEN, CLP, USD y CAD con tasas de referencia. Actualizado 2 ene 2027, 0:00 UTC.
+Bitcoin, sats, Ethereum, USDT y otras criptomonedas ↔ VES, ARS (oficial y blue), COP, MXN, PEN, CLP, USD y CAD con tasas de referencia. Actualizado 2 ene 2027, 5:48 UTC.
 
 Referencial, no es asesoría financiera.
 
@@ -26,15 +26,15 @@ Activa JavaScript para usar el convertidor; abajo está la tabla de referencia.
 
 | Moneda | Valor | Tasa usada |
 | --- | --- | --- |
-| Bolívares (tasa BCV) | 42.132.027 VES | Banco Central de Venezuela vía ve.dolarapi.com |
-| Pesos argentinos (oficial) | 78.412.245 ARS | dolarapi.com |
-| Pesos argentinos (blue) | 81.254.985 ARS | dolarapi.com |
-| Pesos colombianos (TRM) | 164.246.884 COP | datos.gov.co (Superintendencia Financiera) |
-| Pesos mexicanos (FIX) | 949.205 MXN | mx.dolarapi.com (FIX de Banxico) |
-| Soles peruanos | 165.956,7 PEN | open.er-api.com (ExchangeRate-API, tasa de mercado de referencia) |
-| Pesos chilenos | 48.447.396 CLP | cl.dolarapi.com |
-| Dólares estadounidenses | 47.379 USD | — |
-| Dólares canadienses | 68.386,85 CAD | Bank of Canada Valet API (FXUSDCAD) |
+| Bolívares (tasa BCV) | 41.594.027 VES | Banco Central de Venezuela vía ve.dolarapi.com |
+| Pesos argentinos (oficial) | 77.410.970 ARS | dolarapi.com |
+| Pesos argentinos (blue) | 80.217.410 ARS | dolarapi.com |
+| Pesos colombianos (TRM) | 162.149.555 COP | datos.gov.co (Superintendencia Financiera) |
+| Pesos mexicanos (FIX) | 937.084 MXN | mx.dolarapi.com (FIX de Banxico) |
+| Soles peruanos | 163.829,68 PEN | open.er-api.com (ExchangeRate-API, tasa de mercado de referencia) |
+| Pesos chilenos | 47.800.689 CLP | mindicador.cl (dólar observado, Banco Central de Chile) |
+| Dólares estadounidenses | 46.774 USD | — |
+| Dólares canadienses | 67.513,59 CAD | Bank of Canada Valet API (FXUSDCAD) |
 
 Historial del bitcoin: [días en cada precio desde 2014](https://andresblitz.com/bitcoin/es/), con el [gráfico interactivo por rangos de precio](https://andresblitz.com/bitcoin/) (en inglés).
 
