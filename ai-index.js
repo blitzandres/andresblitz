@@ -198,7 +198,7 @@ export const site = {
       "json": "https://andresblitz.com/api/page/bitcoin-above-100k.json",
       "kind": "page",
       "lang": "en",
-      "summary": "Bitcoin has closed above $100,000 on 217 of 4,489 days since Sep 17, 2014 (4.8%). First close above: Dec 8, 2024. Most recent: Nov 12, 2025. Yahoo Finance BTC-USD daily closes.",
+      "summary": "Bitcoin has closed above $100,000 on 217 of 4,490 days since Sep 17, 2014 (4.8%). First close above: Dec 8, 2024. Most recent: Nov 12, 2025. Yahoo Finance BTC-USD daily closes.",
       "last_updated": "2027-01-01",
       "topics": [
         "Bitcoin",
@@ -214,7 +214,7 @@ export const site = {
       "json": "https://andresblitz.com/api/page/bitcoin-above-50k.json",
       "kind": "page",
       "lang": "en",
-      "summary": "Bitcoin has closed above $50,000 on 1,169 of 4,489 days since Sep 17, 2014 (26.0%). First close above: Feb 17, 2021. Most recent: Dec 9, 2026. Yahoo Finance BTC-USD daily closes.",
+      "summary": "Bitcoin has closed above $50,000 on 1,169 of 4,490 days since Sep 17, 2014 (26.0%). First close above: Feb 17, 2021. Most recent: Dec 9, 2026. Yahoo Finance BTC-USD daily closes.",
       "last_updated": "2027-01-01",
       "topics": [
         "Bitcoin",
@@ -230,7 +230,7 @@ export const site = {
       "json": "https://andresblitz.com/api/page/bitcoin-above-70k.json",
       "kind": "page",
       "lang": "en",
-      "summary": "Bitcoin has closed above $70,000 on 631 of 4,489 days since Sep 17, 2014 (14.1%). First close above: Mar 11, 2024. Most recent: Nov 12, 2026. Yahoo Finance BTC-USD daily closes.",
+      "summary": "Bitcoin has closed above $70,000 on 631 of 4,490 days since Sep 17, 2014 (14.1%). First close above: Mar 11, 2024. Most recent: Nov 12, 2026. Yahoo Finance BTC-USD daily closes.",
       "last_updated": "2027-01-01",
       "topics": [
         "Bitcoin",
@@ -246,7 +246,7 @@ export const site = {
       "json": "https://andresblitz.com/api/page/bitcoin-above-90k.json",
       "kind": "page",
       "lang": "en",
-      "summary": "Bitcoin has closed above $90,000 on 348 of 4,489 days since Sep 17, 2014 (7.8%). First close above: Nov 13, 2024. Most recent: Jan 19, 2026. Yahoo Finance BTC-USD daily closes.",
+      "summary": "Bitcoin has closed above $90,000 on 348 of 4,490 days since Sep 17, 2014 (7.8%). First close above: Nov 13, 2024. Most recent: Jan 19, 2026. Yahoo Finance BTC-USD daily closes.",
       "last_updated": "2027-01-01",
       "topics": [
         "Bitcoin",
@@ -256,13 +256,13 @@ export const site = {
     },
     {
       "slug": "bitcoin-by-year",
-      "title": "Bitcoin Days in Each $10,000 Price Bracket by Year (2014–2026)",
+      "title": "Bitcoin Days in Each $10,000 Price Bracket by Year (2014–2027)",
       "url": "https://andresblitz.com/bitcoin/by-year/",
       "md": "https://andresblitz.com/bitcoin/by-year/index.md",
       "json": "https://andresblitz.com/api/page/bitcoin-by-year.json",
       "kind": "page",
       "lang": "en",
-      "summary": "How many days Bitcoin closed in each $10,000 USD bracket, year by year from Sep 17, 2014 to Dec 31, 2026, with each year’s low, high and most common range. Yahoo Finance BTC-USD daily closes.",
+      "summary": "How many days Bitcoin closed in each $10,000 USD bracket, year by year from Sep 17, 2014 to Jan 1, 2027, with each year’s low, high and most common range. Yahoo Finance BTC-USD daily closes.",
       "last_updated": "2027-01-01",
       "topics": [
         "Bitcoin",
@@ -278,7 +278,7 @@ export const site = {
       "json": "https://andresblitz.com/api/page/bitcoin-es.json",
       "kind": "page",
       "lang": "es",
-      "summary": "Cuántos días cerró el bitcoin en cada rango de US$10.000 desde el 17 de septiembre de 2014: 4.489 cierres diarios de Yahoo Finance (BTC-USD). Tabla, último cierre y fuentes.",
+      "summary": "Cuántos días cerró el bitcoin en cada rango de US$10.000 desde el 17 de septiembre de 2014: 4.490 cierres diarios de Yahoo Finance (BTC-USD). Tabla, último cierre y fuentes.",
       "last_updated": "2027-01-01",
       "topics": [
         "bitcoin",
@@ -295,7 +295,7 @@ export const site = {
       "json": "https://andresblitz.com/api/page/bitcoin-highest-close.json",
       "kind": "page",
       "lang": "en",
-      "summary": "Bitcoin’s highest daily close is $124,752.53 on Oct 6, 2025 (Yahoo Finance BTC-USD). As of Dec 31, 2026: 451 days since, latest close $49,323.19, 60.5% below it.",
+      "summary": "Bitcoin’s highest daily close is $124,752.53 on Oct 6, 2025 (Yahoo Finance BTC-USD). As of Jan 1, 2027: 452 days since, latest close $47,345.85, 62.0% below it.",
       "last_updated": "2027-01-01",
       "topics": [
         "Bitcoin",
@@ -462,7 +462,7 @@ export const site = {
       "kind": "page",
       "lang": "es-PE",
       "summary": "Tipo de cambio del dólar hoy en Perú en soles (S/), con la fuente indicada en cada actualización, explicación del tipo de cambio interbancario y conversor de soles a dólares.",
-      "last_updated": "2027-01-01",
+      "last_updated": "2027-01-02",
       "topics": [
         "tipo de cambio",
         "dólar hoy",

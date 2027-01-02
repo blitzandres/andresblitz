@@ -32,7 +32,7 @@ $ 3.473,31
 
 lo que cuesta comprar un dólar
 
-Fuente: datos.gov.co (Superintendencia Financiera), actualizado 1/01/2027, 3:07 p. m. (hora de Colombia)
+Fuente: datos.gov.co (Superintendencia Financiera), actualizado 2/01/2027, 7:07 a. m. (hora de Colombia)
 
 ## Conversor de pesos colombianos a dólares (COP ↔ USD)
 

@@ -10,7 +10,7 @@ lang: "es"
 
 # Convertidor cripto a bolívares, pesos y dólares
 
-Bitcoin, sats, Ethereum, USDT y otras criptomonedas ↔ VES, ARS (oficial y blue), COP, MXN, PEN, CLP, USD y CAD con tasas de referencia. Actualizado 2 ene 2027, 5:48 UTC.
+Bitcoin, sats, Ethereum, USDT y otras criptomonedas ↔ VES, ARS (oficial y blue), COP, MXN, PEN, CLP, USD y CAD con tasas de referencia. Actualizado 2 ene 2027, 13:27 UTC.
 
 Referencial, no es asesoría financiera.
 
@@ -26,15 +26,15 @@ Activa JavaScript para usar el convertidor; abajo está la tabla de referencia.
 
 | Moneda | Valor | Tasa usada |
 | --- | --- | --- |
-| Bolívares (tasa BCV) | 41.594.027 VES | Banco Central de Venezuela vía ve.dolarapi.com |
-| Pesos argentinos (oficial) | 77.410.970 ARS | dolarapi.com |
-| Pesos argentinos (blue) | 80.217.410 ARS | dolarapi.com |
-| Pesos colombianos (TRM) | 162.149.555 COP | datos.gov.co (Superintendencia Financiera) |
-| Pesos mexicanos (FIX) | 937.084 MXN | mx.dolarapi.com (FIX de Banxico) |
-| Soles peruanos | 163.829,68 PEN | open.er-api.com (ExchangeRate-API, tasa de mercado de referencia) |
-| Pesos chilenos | 47.800.689 CLP | mindicador.cl (dólar observado, Banco Central de Chile) |
-| Dólares estadounidenses | 46.774 USD | — |
-| Dólares canadienses | 67.513,59 CAD | Bank of Canada Valet API (FXUSDCAD) |
+| Bolívares (tasa BCV) | 41.832.348 VES | Banco Central de Venezuela vía ve.dolarapi.com |
+| Pesos argentinos (oficial) | 77.854.510 ARS | dolarapi.com |
+| Pesos argentinos (blue) | 80.677.030 ARS | dolarapi.com |
+| Pesos colombianos (TRM) | 163.078.620 COP | datos.gov.co (Superintendencia Financiera) |
+| Pesos mexicanos (FIX) | 942.454 MXN | mx.dolarapi.com (FIX de Banxico) |
+| Soles peruanos | 164.768,37 PEN | open.er-api.com (ExchangeRate-API, tasa de mercado de referencia) |
+| Pesos chilenos | 48.074.572 CLP | mindicador.cl (dólar observado, Banco Central de Chile) |
+| Dólares estadounidenses | 47.042 USD | — |
+| Dólares canadienses | 67.900,42 CAD | Bank of Canada Valet API (FXUSDCAD) |
 
 Historial del bitcoin: [días en cada precio desde 2014](https://andresblitz.com/bitcoin/es/), con el [gráfico interactivo por rangos de precio](https://andresblitz.com/bitcoin/) (en inglés).
 

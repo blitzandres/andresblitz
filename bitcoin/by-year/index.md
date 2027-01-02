@@ -1,6 +1,6 @@
 ---
-title: "Bitcoin Days in Each $10,000 Price Bracket by Year (2014–2026)"
-description: "How many days Bitcoin closed in each $10,000 USD bracket, year by year from Sep 17, 2014 to Dec 31, 2026, with each year’s low, high and most common range. Yahoo Finance BTC-USD daily closes."
+title: "Bitcoin Days in Each $10,000 Price Bracket by Year (2014–2027)"
+description: "How many days Bitcoin closed in each $10,000 USD bracket, year by year from Sep 17, 2014 to Jan 1, 2027, with each year’s low, high and most common range. Yahoo Finance BTC-USD daily closes."
 url: "https://andresblitz.com/bitcoin/by-year/"
 last_updated: "2027-01-01"
 lang: "en"
@@ -12,7 +12,7 @@ Markets · Bitcoin
 
 # Bitcoin days in each $10,000 bracket, by year
 
-Each row is a calendar year and each column a $10,000 price range; the number is how many days that year Bitcoin closed inside the range. 2014 starts on September 17, 2014, the first day of the Yahoo Finance series, and 2026 runs through December 31, 2026 (365 days so far), with most of its closes in the $60k–$70k range.
+Each row is a calendar year and each column a $10,000 price range; the number is how many days that year Bitcoin closed inside the range. 2014 starts on September 17, 2014, the first day of the Yahoo Finance series, and 2027 runs through January 1, 2027 (1 days so far), with most of its closes in the $40k–$50k range.
 
 ## Days per $10,000 bracket per year
 
@@ -32,6 +32,7 @@ Days Bitcoin closed in each $10,000 USD bracket, by calendar year (“·” = no
 | 2024 | · | · | · | 3 | 41 | 58 | 191 | 21 | 5 | 38 | 9 | · | · | **366** |
 | 2025 | · | · | · | · | · | · | · | 5 | 76 | 76 | 103 | 95 | 10 | **365** |
 | 2026 | · | · | · | · | 27 | 14 | 131 | 109 | 67 | 17 | · | · | · | **365** |
+| 2027 | · | · | · | · | 1 | · | · | · | · | · | · | · | · | **1** |
 
 Each year at a glance (daily closes, USD)
 | Year | Days | Low | High | Last | Most common range |
@@ -49,8 +50,9 @@ Each year at a glance (daily closes, USD)
 | 2024 | 366 | $39,507 | $106,141 | $93,429 | $60k–$70k (191 d) |
 | 2025 | 365 | $76,272 | $124,753 | $87,509 | $100k–$110k (103 d) |
 | 2026 | 365 | $43,018 | $96,929 | $49,323 | $60k–$70k (131 d) |
+| 2027 | 1 | $47,346 | $47,346 | $47,346 | $40k–$50k (1 d) |
 
-2014 is partial (from September 17, 2014) and 2026 is year to date (through December 31, 2026). “Last” is the year’s final close, or the latest close for the current year.
+2014 is partial (from September 17, 2014) and 2027 is year to date (through January 1, 2027). “Last” is the year’s final close, or the latest close for the current year.
 
 **Reference only.** Historical prices from public sources, which may be delayed. This is not financial advice: no buy or sell buttons, signals, predictions or affiliate links.
 
