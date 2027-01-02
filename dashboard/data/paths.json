@@ -1,13 +1,13 @@
 [
   {
-    "path": "/blitzandres/andresblitz/blob/main/AGENTS.md",
-    "title": "/blob/main/AGENTS.md",
+    "path": "/blitzandres/andresblitz/blob/main/CNAME",
+    "title": "/blob/main/CNAME",
     "count": 1,
     "uniques": 1
   },
   {
-    "path": "/blitzandres/andresblitz/blob/main/docs/HOMEPAGE.md",
-    "title": "/blob/main/docs/HOMEPAGE.md",
+    "path": "/blitzandres/andresblitz/blob/main/scripts/bake-btc-history.mjs",
+    "title": "/blob/main/scripts/bake-btc-history.mjs",
     "count": 1,
     "uniques": 1
   }
