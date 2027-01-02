@@ -1,6 +1,6 @@
 {
   "site": "https://andresblitz.com/",
-  "generated": "2027-01-01",
+  "generated": "2027-01-02",
   "pages": [
     {
       "url": "https://andresblitz.com/70/en/",
@@ -126,14 +126,14 @@
       "md": "https://andresblitz.com/dolar-chile/index.md",
       "title": "Dólar hoy en Chile: dólar observado y conversor de pesos",
       "summary": "Dólar observado de hoy en Chile según el Banco Central, precio de compra y venta en el mercado y conversor de pesos chilenos a dólares.",
-      "lastmod": "2026-12-31"
+      "lastmod": "2027-01-01"
     },
     {
       "url": "https://andresblitz.com/dolar-colombia/",
       "md": "https://andresblitz.com/dolar-colombia/index.md",
       "title": "Dólar hoy en Colombia: TRM oficial y conversor de pesos",
       "summary": "TRM de hoy en Colombia: tasa representativa del mercado certificada por la Superintendencia Financiera, precio del dólar en casas de cambio y conversor de pesos colombianos a dólares.",
-      "lastmod": "2026-12-31"
+      "lastmod": "2027-01-01"
     },
     {
       "url": "https://andresblitz.com/dolar-cripto/",
@@ -147,7 +147,7 @@
       "md": "https://andresblitz.com/dolar-mexico/index.md",
       "title": "Dólar hoy en México: tipo de cambio FIX de Banxico y conversor",
       "summary": "Tipo de cambio FIX del Banco de México para hoy, precio de compra y venta del dólar en el mercado y conversor de pesos mexicanos a dólares.",
-      "lastmod": "2026-12-31"
+      "lastmod": "2027-01-01"
     },
     {
       "url": "https://andresblitz.com/dolar-peru/",

@@ -1,5 +1,71 @@
 [
  {
+  "guid": "usdt-ve:2027-01-02T00:00:19.000Z:1123.5",
+  "key": "usdt-ve",
+  "title": "Venezuela: USDT P2P (VES)",
+  "value": 1123.5,
+  "unit": "VES por USDT",
+  "extra": "brecha +26.34 % vs. Tasa BCV",
+  "source": "CriptoYa (mediana P2P)",
+  "time": "2027-01-02T00:00:19.000Z",
+  "url": "https://andresblitz.com/dolar-cripto/"
+ },
+ {
+  "guid": "usdt-co:2027-01-02T00:00:10.000Z:3427.2325",
+  "key": "usdt-co",
+  "title": "Colombia: USDT P2P (COP)",
+  "value": 3427.2325,
+  "unit": "COP por USDT",
+  "extra": "brecha -1.14 % vs. TRM",
+  "source": "CriptoYa (mediana P2P)",
+  "time": "2027-01-02T00:00:10.000Z",
+  "url": "https://andresblitz.com/dolar-cripto/"
+ },
+ {
+  "guid": "usdt-ar:2027-01-01T23:59:58.000Z:1762.85",
+  "key": "usdt-ar",
+  "title": "Argentina: USDT P2P (ARS)",
+  "value": 1762.85,
+  "unit": "ARS por USDT",
+  "extra": "brecha +6.52 % vs. Dólar oficial",
+  "source": "CriptoYa (mediana P2P)",
+  "time": "2027-01-01T23:59:58.000Z",
+  "url": "https://andresblitz.com/dolar-cripto/"
+ },
+ {
+  "guid": "bitcoin:2027-01-01T23:59:32.000Z:47379",
+  "key": "bitcoin",
+  "title": "Bitcoin (BTC/USD)",
+  "value": 47379,
+  "unit": "USD",
+  "change24h": -3.96,
+  "extra": "CAD 63263",
+  "source": "CoinGecko",
+  "time": "2027-01-01T23:59:32.000Z",
+  "url": "https://www.coingecko.com/es/monedas/bitcoin",
+  "fetched": "2027-01-02T00:00:31.012Z"
+ },
+ {
+  "guid": "dolar-argentina-blue:2027-01-01T21:02:00.000Z:1715",
+  "key": "dolar-argentina-blue",
+  "title": "Argentina: Dólar blue",
+  "value": 1715,
+  "unit": "ARS por USD",
+  "source": "dolarapi.com",
+  "time": "2027-01-01T21:02:00.000Z",
+  "url": "https://andresblitz.com/dolar-argentina/"
+ },
+ {
+  "guid": "dolar-chile:2027-01-01T20:06:32.422Z:1022.55",
+  "key": "dolar-chile",
+  "title": "Chile: Dólar de cierre de mercado",
+  "value": 1022.55,
+  "unit": "CLP por USD",
+  "source": "cl.dolarapi.com",
+  "time": "2027-01-01T20:06:32.422Z",
+  "url": "https://andresblitz.com/dolar-chile/"
+ },
+ {
   "guid": "bitcoin:2027-01-01T18:27:15.000Z:49021",
   "key": "bitcoin",
   "title": "Bitcoin (BTC/USD)",
@@ -481,70 +547,5 @@
   "source": "CriptoYa (mediana P2P)",
   "time": "2026-12-30T19:20:37.000Z",
   "url": "https://andresblitz.com/dolar-cripto/"
- },
- {
-  "guid": "bitcoin:2026-12-30T19:20:36.000Z:48291",
-  "key": "bitcoin",
-  "title": "Bitcoin (BTC/USD)",
-  "value": 48291,
-  "unit": "USD",
-  "change24h": 0.95,
-  "extra": "CAD 69680",
-  "source": "CoinGecko",
-  "time": "2026-12-30T19:20:36.000Z",
-  "url": "https://www.coingecko.com/es/monedas/bitcoin",
-  "fetched": "2026-12-30T19:21:09.843Z"
- },
- {
-  "guid": "usdt-ve:2026-12-30T19:20:36.000Z:1113.9005",
-  "key": "usdt-ve",
-  "title": "Venezuela: USDT P2P (VES)",
-  "value": 1113.9005,
-  "unit": "VES por USDT",
-  "extra": "brecha +25.26 % vs. Tasa BCV",
-  "source": "CriptoYa (mediana P2P)",
-  "time": "2026-12-30T19:20:36.000Z",
-  "url": "https://andresblitz.com/dolar-cripto/"
- },
- {
-  "guid": "usdt-ar:2026-12-30T19:20:31.000Z:1747.545",
-  "key": "usdt-ar",
-  "title": "Argentina: USDT P2P (ARS)",
-  "value": 1747.545,
-  "unit": "ARS por USDT",
-  "extra": "brecha +5.59 % vs. Dólar oficial",
-  "source": "CriptoYa (mediana P2P)",
-  "time": "2026-12-30T19:20:31.000Z",
-  "url": "https://andresblitz.com/dolar-cripto/"
- },
- {
-  "guid": "dolar-argentina:2026-12-30T19:05:00.000Z:1655",
-  "key": "dolar-argentina",
-  "title": "Argentina: Dólar oficial",
-  "value": 1655,
-  "unit": "ARS por USD",
-  "source": "dolarapi.com",
-  "time": "2026-12-30T19:05:00.000Z",
-  "url": "https://andresblitz.com/dolar-argentina/"
- },
- {
-  "guid": "dolar-argentina-blue:2026-12-30T19:02:00.000Z:1715",
-  "key": "dolar-argentina-blue",
-  "title": "Argentina: Dólar blue",
-  "value": 1715,
-  "unit": "ARS por USD",
-  "source": "dolarapi.com",
-  "time": "2026-12-30T19:02:00.000Z",
-  "url": "https://andresblitz.com/dolar-argentina/"
- },
- {
-  "guid": "dolar-mexico:2026-12-30T18:00:00.000Z:20.0067",
-  "key": "dolar-mexico",
-  "title": "México: Tipo de cambio FIX (Banxico)",
-  "value": 20.0067,
-  "unit": "MXN por USD",
-  "source": "mx.dolarapi.com (FIX de Banxico)",
-  "time": "2026-12-30T18:00:00.000Z",
-  "url": "https://andresblitz.com/dolar-mexico/"
  }
 ]

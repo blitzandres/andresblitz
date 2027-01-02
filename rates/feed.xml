@@ -6,8 +6,56 @@
 <atom:link href="https://andresblitz.com/rates/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Tipos de cambio de Venezuela, Argentina, Colombia, México, Perú y Chile, bitcoin, USD/CAD y tasas de política monetaria, con fuente y hora de cada dato.</description>
 <language>es</language>
-<lastBuildDate>Fri, 01 Jan 2027 18:27:15 GMT</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 00:00:19 GMT</lastBuildDate>
 <ttl>30</ttl>
+<item>
+<title>Venezuela: USDT P2P (VES): 1.123,5 VES por USDT</title>
+<link>https://andresblitz.com/dolar-cripto/</link>
+<guid isPermaLink="false">usdt-ve:2027-01-02T00:00:19.000Z:1123.5</guid>
+<pubDate>Sat, 02 Jan 2027 00:00:19 GMT</pubDate>
+<description>Venezuela: USDT P2P (VES): 1.123,5 VES por USDT · brecha +26.34 % vs. Tasa BCV. Fuente: CriptoYa (mediana P2P). Dato del 2027-01-02T00:00:19Z.</description>
+<source url="https://andresblitz.com/rates/feed.xml">CriptoYa (mediana P2P)</source>
+</item>
+<item>
+<title>Colombia: USDT P2P (COP): 3.427,2325 COP por USDT</title>
+<link>https://andresblitz.com/dolar-cripto/</link>
+<guid isPermaLink="false">usdt-co:2027-01-02T00:00:10.000Z:3427.2325</guid>
+<pubDate>Sat, 02 Jan 2027 00:00:10 GMT</pubDate>
+<description>Colombia: USDT P2P (COP): 3.427,2325 COP por USDT · brecha -1.14 % vs. TRM. Fuente: CriptoYa (mediana P2P). Dato del 2027-01-02T00:00:10Z.</description>
+<source url="https://andresblitz.com/rates/feed.xml">CriptoYa (mediana P2P)</source>
+</item>
+<item>
+<title>Argentina: USDT P2P (ARS): 1.762,85 ARS por USDT</title>
+<link>https://andresblitz.com/dolar-cripto/</link>
+<guid isPermaLink="false">usdt-ar:2027-01-01T23:59:58.000Z:1762.85</guid>
+<pubDate>Fri, 01 Jan 2027 23:59:58 GMT</pubDate>
+<description>Argentina: USDT P2P (ARS): 1.762,85 ARS por USDT · brecha +6.52 % vs. Dólar oficial. Fuente: CriptoYa (mediana P2P). Dato del 2027-01-01T23:59:58Z.</description>
+<source url="https://andresblitz.com/rates/feed.xml">CriptoYa (mediana P2P)</source>
+</item>
+<item>
+<title>Bitcoin (BTC/USD): 47.379 USD</title>
+<link>https://www.coingecko.com/es/monedas/bitcoin</link>
+<guid isPermaLink="false">bitcoin:2027-01-01T23:59:32.000Z:47379</guid>
+<pubDate>Fri, 01 Jan 2027 23:59:32 GMT</pubDate>
+<description>Bitcoin (BTC/USD): 47.379 USD (-3.96 % en 24 h) · CAD 63263. Fuente: CoinGecko. Dato del 2027-01-01T23:59:32Z.</description>
+<source url="https://andresblitz.com/rates/feed.xml">CoinGecko</source>
+</item>
+<item>
+<title>Argentina: Dólar blue: 1.715 ARS por USD</title>
+<link>https://andresblitz.com/dolar-argentina/</link>
+<guid isPermaLink="false">dolar-argentina-blue:2027-01-01T21:02:00.000Z:1715</guid>
+<pubDate>Fri, 01 Jan 2027 21:02:00 GMT</pubDate>
+<description>Argentina: Dólar blue: 1.715 ARS por USD. Fuente: dolarapi.com. Dato del 2027-01-01T21:02:00Z.</description>
+<source url="https://andresblitz.com/rates/feed.xml">dolarapi.com</source>
+</item>
+<item>
+<title>Chile: Dólar de cierre de mercado: 1.022,55 CLP por USD</title>
+<link>https://andresblitz.com/dolar-chile/</link>
+<guid isPermaLink="false">dolar-chile:2027-01-01T20:06:32.422Z:1022.55</guid>
+<pubDate>Fri, 01 Jan 2027 20:06:32 GMT</pubDate>
+<description>Chile: Dólar de cierre de mercado: 1.022,55 CLP por USD. Fuente: cl.dolarapi.com. Dato del 2027-01-01T20:06:32.422Z.</description>
+<source url="https://andresblitz.com/rates/feed.xml">cl.dolarapi.com</source>
+</item>
 <item>
 <title>Bitcoin (BTC/USD): 49.021 USD</title>
 <link>https://www.coingecko.com/es/monedas/bitcoin</link>
@@ -359,54 +407,6 @@
 <pubDate>Wed, 30 Dec 2026 19:20:37 GMT</pubDate>
 <description>Colombia: USDT P2P (COP): 3.435,75 COP por USDT · brecha +0.47 % vs. TRM. Fuente: CriptoYa (mediana P2P). Dato del 2026-12-30T19:20:37Z.</description>
 <source url="https://andresblitz.com/rates/feed.xml">CriptoYa (mediana P2P)</source>
-</item>
-<item>
-<title>Bitcoin (BTC/USD): 48.291 USD</title>
-<link>https://www.coingecko.com/es/monedas/bitcoin</link>
-<guid isPermaLink="false">bitcoin:2026-12-30T19:20:36.000Z:48291</guid>
-<pubDate>Wed, 30 Dec 2026 19:20:36 GMT</pubDate>
-<description>Bitcoin (BTC/USD): 48.291 USD (+0.95 % en 24 h) · CAD 69680. Fuente: CoinGecko. Dato del 2026-12-30T19:20:36Z.</description>
-<source url="https://andresblitz.com/rates/feed.xml">CoinGecko</source>
-</item>
-<item>
-<title>Venezuela: USDT P2P (VES): 1.113,9005 VES por USDT</title>
-<link>https://andresblitz.com/dolar-cripto/</link>
-<guid isPermaLink="false">usdt-ve:2026-12-30T19:20:36.000Z:1113.9005</guid>
-<pubDate>Wed, 30 Dec 2026 19:20:36 GMT</pubDate>
-<description>Venezuela: USDT P2P (VES): 1.113,9005 VES por USDT · brecha +25.26 % vs. Tasa BCV. Fuente: CriptoYa (mediana P2P). Dato del 2026-12-30T19:20:36Z.</description>
-<source url="https://andresblitz.com/rates/feed.xml">CriptoYa (mediana P2P)</source>
-</item>
-<item>
-<title>Argentina: USDT P2P (ARS): 1.747,545 ARS por USDT</title>
-<link>https://andresblitz.com/dolar-cripto/</link>
-<guid isPermaLink="false">usdt-ar:2026-12-30T19:20:31.000Z:1747.545</guid>
-<pubDate>Wed, 30 Dec 2026 19:20:31 GMT</pubDate>
-<description>Argentina: USDT P2P (ARS): 1.747,545 ARS por USDT · brecha +5.59 % vs. Dólar oficial. Fuente: CriptoYa (mediana P2P). Dato del 2026-12-30T19:20:31Z.</description>
-<source url="https://andresblitz.com/rates/feed.xml">CriptoYa (mediana P2P)</source>
-</item>
-<item>
-<title>Argentina: Dólar oficial: 1.655 ARS por USD</title>
-<link>https://andresblitz.com/dolar-argentina/</link>
-<guid isPermaLink="false">dolar-argentina:2026-12-30T19:05:00.000Z:1655</guid>
-<pubDate>Wed, 30 Dec 2026 19:05:00 GMT</pubDate>
-<description>Argentina: Dólar oficial: 1.655 ARS por USD. Fuente: dolarapi.com. Dato del 2026-12-30T19:05:00Z.</description>
-<source url="https://andresblitz.com/rates/feed.xml">dolarapi.com</source>
-</item>
-<item>
-<title>Argentina: Dólar blue: 1.715 ARS por USD</title>
-<link>https://andresblitz.com/dolar-argentina/</link>
-<guid isPermaLink="false">dolar-argentina-blue:2026-12-30T19:02:00.000Z:1715</guid>
-<pubDate>Wed, 30 Dec 2026 19:02:00 GMT</pubDate>
-<description>Argentina: Dólar blue: 1.715 ARS por USD. Fuente: dolarapi.com. Dato del 2026-12-30T19:02:00Z.</description>
-<source url="https://andresblitz.com/rates/feed.xml">dolarapi.com</source>
-</item>
-<item>
-<title>México: Tipo de cambio FIX (Banxico): 20,0067 MXN por USD</title>
-<link>https://andresblitz.com/dolar-mexico/</link>
-<guid isPermaLink="false">dolar-mexico:2026-12-30T18:00:00.000Z:20.0067</guid>
-<pubDate>Wed, 30 Dec 2026 18:00:00 GMT</pubDate>
-<description>México: Tipo de cambio FIX (Banxico): 20,0067 MXN por USD. Fuente: mx.dolarapi.com (FIX de Banxico). Dato del 2026-12-30T18:00:00Z.</description>
-<source url="https://andresblitz.com/rates/feed.xml">mx.dolarapi.com (FIX de Banxico)</source>
 </item>
 </channel>
 </rss>
